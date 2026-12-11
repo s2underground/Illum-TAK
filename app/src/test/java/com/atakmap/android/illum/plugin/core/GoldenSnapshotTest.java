@@ -1,6 +1,7 @@
 package com.atakmap.android.illum.plugin.core;
 
 import com.atakmap.android.illum.plugin.core.screen.MoonPicture;
+import com.atakmap.android.illum.plugin.core.screen.PaneScreen;
 import com.atakmap.android.illum.plugin.core.screen.TimelinePicture;
 
 import org.junit.BeforeClass;
@@ -19,11 +20,11 @@ import java.util.TimeZone;
  * Refactor step 1: locks everything Illum 1.1.1 computes and shows, for a
  * matrix of places, dates, settings, terrain and time zones, in the golden
  * files under src/test/resources/golden/. Any change to them must be
- * intended and reviewed. What the pane shows comes from {@link PaneSpec},
- * a transcription of the 1.1.1 display code. The timeline and moon
- * pictures come from the core's drawings ({@link DrawingText}); until step
- * 4 they came from a transcription of the 1.1.1 views, and timeline.txt has
- * not changed since.
+ * intended and reviewed. What the pane shows and the timeline and moon
+ * pictures come from the core's screen and drawings ({@link ScreenText},
+ * {@link DrawingText}). Until step 4 they came from transcriptions of the
+ * 1.1.1 Android display code; pane.txt and timeline.txt have not changed
+ * since.
  *
  * <p>Regenerate on purpose with
  * {@code gradle testCivDebugUnitTest -Pillum.golden.update=true} and read
@@ -326,7 +327,7 @@ public class GoldenSnapshotTest {
     }
 
     // ------------------------------------------------------------------
-    // Pane: what IllumPane shows (PaneSpec)
+    // Pane: what IllumPane shows (the core's PaneScreen, see ScreenText)
 
     static Map<String, Object> prefMap(Object... kv) {
         Map<String, Object> m = new HashMap<>();
@@ -337,9 +338,9 @@ public class GoldenSnapshotTest {
         return m;
     }
 
-    static PaneSpec.Case paneCase(String title, Site s, String place, Map<String, ?> p,
+    static ScreenText.Case paneCase(String title, Site s, String place, Map<String, ?> p,
             long firstDay, long selectedDay) {
-        PaneSpec.Case c = new PaneSpec.Case();
+        ScreenText.Case c = new ScreenText.Case();
         c.title = title;
         c.lat = s.lat;
         c.lon = s.lon;
@@ -353,10 +354,10 @@ public class GoldenSnapshotTest {
         return c;
     }
 
-    static java.util.List<PaneSpec.Case> paneCases() {
-        java.util.List<PaneSpec.Case> l = new java.util.ArrayList<>();
+    static java.util.List<ScreenText.Case> paneCases() {
+        java.util.List<ScreenText.Case> l = new java.util.ArrayList<>();
         long d0 = DATES[0];
-        PaneSpec.Case c;
+        ScreenText.Case c;
 
         c = paneCase("My Pos, Washington DC, defaults", DC, "My Pos", prefMap(), d0, d0);
         c.selfLat = DC.lat;
@@ -369,7 +370,7 @@ public class GoldenSnapshotTest {
                 grounds().get("900 m ridge 5 km east"), HorizonProfile.DEFAULT_RADIUS_M);
         c = paneCase("DC point, terrain on, ridge to the east", new Site("ridge", TLAT, TLON),
                 "Map point", prefMap(IllumPrefs.TERRAIN, true), d0, d0);
-        c.terrainStatus = PaneSpec.TerrainStatus.OK;
+        c.terrainStatus = PaneScreen.TerrainStatus.OK;
         c.horizon = ridge;
         c.terrainMillis = 1234;
         l.add(c);
@@ -378,21 +379,21 @@ public class GoldenSnapshotTest {
                 HorizonProfile.DEFAULT_RADIUS_M);
         c = paneCase("DC point, terrain on, partial coverage", new Site("partial", TLAT, TLON),
                 "Map point", prefMap(IllumPrefs.TERRAIN, true), d0, d0);
-        c.terrainStatus = PaneSpec.TerrainStatus.OK;
+        c.terrainStatus = PaneScreen.TerrainStatus.OK;
         c.horizon = partial;
         c.terrainMillis = 87;
         l.add(c);
         c = paneCase("DC, terrain on, no elevation data", DC, "Map point",
                 prefMap(IllumPrefs.TERRAIN, true), d0, d0);
-        c.terrainStatus = PaneSpec.TerrainStatus.NO_DATA;
+        c.terrainStatus = PaneScreen.TerrainStatus.NO_DATA;
         l.add(c);
         c = paneCase("DC, terrain on, elevation read failed", DC, "Map point",
                 prefMap(IllumPrefs.TERRAIN, true), d0, d0);
-        c.terrainStatus = PaneSpec.TerrainStatus.ERROR;
+        c.terrainStatus = PaneScreen.TerrainStatus.ERROR;
         l.add(c);
         c = paneCase("DC, terrain switch off (status ignored)", DC, "Map point", prefMap(), d0,
                 d0);
-        c.terrainStatus = PaneSpec.TerrainStatus.OK;
+        c.terrainStatus = PaneScreen.TerrainStatus.OK;
         c.horizon = ridge;
         l.add(c);
 
@@ -463,9 +464,9 @@ public class GoldenSnapshotTest {
 
     static String paneSnapshot() {
         StringBuilder sb = new StringBuilder();
-        for (PaneSpec.Case c : paneCases()) {
+        for (ScreenText.Case c : paneCases()) {
             sb.append("== ").append(c.title).append('\n');
-            sb.append(PaneSpec.render(c)).append('\n');
+            sb.append(ScreenText.render(c)).append('\n');
         }
         return sb.toString();
     }
@@ -621,7 +622,7 @@ public class GoldenSnapshotTest {
                     PlanSettings.defaults());
             String c = Formats.clockChange(n, z);
             sb.append(s.name).append(' ').append(CivilDate.label((Long) k[1])).append(": ")
-                    .append(c == null ? "none" : PaneSpec.esc(c)).append('\n');
+                    .append(c == null ? "none" : ScreenText.esc(c)).append('\n');
         }
 
         sb.append("== calendar\n");

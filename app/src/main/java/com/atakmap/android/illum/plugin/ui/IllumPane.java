@@ -30,14 +30,22 @@ import com.atakmap.android.illum.plugin.R;
 import com.atakmap.android.illum.plugin.core.CivilDate;
 import com.atakmap.android.illum.plugin.core.DisplayZone;
 import com.atakmap.android.illum.plugin.core.TzMap;
-import com.atakmap.android.illum.plugin.core.Formats;
 import com.atakmap.android.illum.plugin.core.HorizonProfile;
-import com.atakmap.android.illum.plugin.core.ShadowOutlook;
 import com.atakmap.android.illum.plugin.core.IllumPrefs;
-import com.atakmap.android.illum.plugin.core.LightStandard;
 import com.atakmap.android.illum.plugin.core.NightCalculator;
-import com.atakmap.android.illum.plugin.core.NightReport;
 import com.atakmap.android.illum.plugin.core.PlanSettings;
+import com.atakmap.android.illum.plugin.core.screen.Banner;
+import com.atakmap.android.illum.plugin.core.screen.Cells;
+import com.atakmap.android.illum.plugin.core.screen.Ink;
+import com.atakmap.android.illum.plugin.core.screen.Item;
+import com.atakmap.android.illum.plugin.core.screen.NightPlan;
+import com.atakmap.android.illum.plugin.core.screen.PaneScreen;
+import com.atakmap.android.illum.plugin.core.screen.PaneScreen.TerrainStatus;
+import com.atakmap.android.illum.plugin.core.screen.PictureItem;
+import com.atakmap.android.illum.plugin.core.screen.PlanRow;
+import com.atakmap.android.illum.plugin.core.screen.Screen;
+import com.atakmap.android.illum.plugin.core.screen.Styled;
+import com.atakmap.android.illum.plugin.core.screen.Text;
 import com.atakmap.android.maps.MapEvent;
 import com.atakmap.android.maps.MapEventDispatcher;
 import com.atakmap.android.maps.MapItem;
@@ -53,9 +61,6 @@ import com.atakmap.coremap.log.Log;
 import com.atakmap.coremap.maps.coords.GeoPoint;
 import com.atakmap.coremap.maps.coords.GeoPointMetaData;
 
-import java.util.Collections;
-import java.util.List;
-import java.util.Locale;
 import java.util.Map;
 import java.util.TimeZone;
 import java.util.concurrent.ExecutorService;
@@ -63,16 +68,14 @@ import java.util.concurrent.Executors;
 
 /**
  * The Illum pane: location, night card, timeline and the planning grid.
- * All astronomy runs on one background thread; the UI only renders
- * immutable results. UI-thread only unless noted.
+ * All astronomy runs on one background thread; what the pane shows comes
+ * from the core ({@link PaneScreen}) and this class only renders it into
+ * the layout's views. UI-thread only unless noted.
  */
 public final class IllumPane implements SharedPreferences.OnSharedPreferenceChangeListener {
 
     private static final String TAG = "IllumPane";
     public static final String TOOL_KEY = "illum_preferences";
-
-    static final int GREEN = 0xFF2E7D32, AMBER = 0xFFF9A825, RED = 0xFFC62828,
-            GRAY = 0xFF616161;
 
     private final Context plugin;
     private final MapView mapView;
@@ -117,17 +120,10 @@ public final class IllumPane implements SharedPreferences.OnSharedPreferenceChan
         boolean showZulu, allTwilight, terrain;
     }
 
-    /** Outcome of the terrain lookup for a location. */
-    enum TerrainStatus {
-        OFF, OK, NO_DATA, ERROR
-    }
-
     /** Immutable results. */
     static final class Result {
         Inputs in;
-        List<NightReport> plan = Collections.emptyList();
-        NightReport selected;
-        String error;
+        NightPlan plan;
         TerrainStatus terrainStatus = TerrainStatus.OFF;
         HorizonProfile horizon;
         long terrainMillis;
@@ -484,7 +480,7 @@ public final class IllumPane implements SharedPreferences.OnSharedPreferenceChan
         in.selectedDay = selectedDay;
 
         showLocation(in);
-        dateLabel.setText(plugin.getString(R.string.night_of, CivilDate.label(in.selectedDay)));
+        dateLabel.setText(PaneScreen.dateText(in.selectedDay, false));
         bannerSub.setText(R.string.computing);
 
         final int gen = ++generation;
@@ -537,18 +533,13 @@ public final class IllumPane implements SharedPreferences.OnSharedPreferenceChan
                 r.horizon = c.profile;
                 r.terrainMillis = c.millis;
             }
-            r.plan = NightCalculator.range(in.lat, in.lon, in.firstDay, in.nights, in.zone,
-                    in.settings, r.horizon);
-            long idx = in.selectedDay - in.firstDay;
-            if (idx >= 0 && idx < r.plan.size())
-                r.selected = r.plan.get((int) idx);
-            else
-                r.selected = NightCalculator.compute(in.lat, in.lon, in.selectedDay, in.zone,
-                        in.settings, r.horizon);
+            r.plan = NightPlan.compute(in.lat, in.lon, in.firstDay, in.nights, in.selectedDay,
+                    in.zone, in.settings, r.horizon);
         } catch (RuntimeException e) {
-            Log.e(TAG, "illumination computation failed", e);
-            r.error = "Could not compute light data for this location.";
+            r.plan = NightPlan.failed(e);
         }
+        if (r.plan.failure != null)
+            Log.e(TAG, "illumination computation failed", r.plan.failure);
         return r;
     }
 
@@ -605,7 +596,7 @@ public final class IllumPane implements SharedPreferences.OnSharedPreferenceChan
     }
 
     private void showLocation(Inputs in) {
-        locName.setText(placeName.isEmpty() ? "Location" : placeName);
+        locName.setText(PaneScreen.placeText(placeName));
         String coord;
         try {
             CoordinateFormat fmt = CoordinateFormat.find(prefs);
@@ -614,235 +605,131 @@ public final class IllumPane implements SharedPreferences.OnSharedPreferenceChan
             coord = null;
         }
         if (coord == null || coord.isEmpty())
-            coord = String.format(Locale.US, "%.5f, %.5f", in.lat, in.lon);
+            coord = PaneScreen.coordText(in.lat, in.lon);
         locCoord.setText(coord);
     }
 
-    private void render(Result r) {
+    /** Shows the core's screen for a result. */
+    private void render(final Result r) {
         last = r;
         Inputs in = r.in;
-        if (r.error != null || r.selected == null) {
-            setBanner(GRAY, "NO DATA", r.error != null ? r.error : "", Color.WHITE);
-            return;
+        PaneScreen.Input pi = new PaneScreen.Input();
+        pi.lat = in.lat;
+        pi.lon = in.lon;
+        pi.settings = in.settings;
+        pi.zone = in.zone;
+        pi.showZulu = in.showZulu;
+        pi.allTwilight = in.allTwilight;
+        pi.firstDay = in.firstDay;
+        pi.selectedDay = in.selectedDay;
+        pi.plan = r.plan;
+        pi.terrainStatus = r.terrainStatus;
+        pi.horizon = r.horizon;
+        pi.terrainMillis = r.terrainMillis;
+        PaneScreen pane = PaneScreen.build(pi);
+        Screen s = pane.screen;
+
+        Text date = (Text) s.slot("date");
+        if (date != null)
+            dateLabel.setText(date.text);
+        Banner b = (Banner) s.slot("banner");
+        if (b != null) {
+            banner.setBackgroundColor(color(b.background));
+            bannerTitle.setText(b.title);
+            bannerTitle.setTextColor(color(b.text));
+            bannerSub.setText(b.sub);
+            bannerSub.setTextColor(color(b.text));
+            if (b.moon != null)
+                bannerMoon.setPicture(b.moon);
         }
-        NightReport n = r.selected;
-        PlanSettings ps = in.settings;
-        DisplayZone z = in.zone;
+        if (pane.partial)
+            return; // the rest of the pane stays as it was
 
-        dateLabel.setText(plugin.getString(n.epochDay == in.firstDay ? R.string.night_of_tonight
-                : R.string.night_of, CivilDate.label(n.epochDay)));
-
-        // banner
-        String mission = ps.mission == PlanSettings.Mission.NVG ? "NVG ops" : "Concealment";
-        if (n.rating == NightReport.Rating.NONE) {
-            String why = n.noNauticalDarkness && ps.windowMode != PlanSettings.WindowMode.CUSTOM
-                    ? "No nautical darkness tonight (sun never 12° below the horizon)"
-                    : "No rated window tonight";
-            setBanner(GRAY, "NO RATING", why + " · " + ps.standard.label + " · "
-                    + mission, Color.WHITE);
-        } else {
-            int color = colorFor(n.rating);
-            String title = n.rating.name() + " · " + levelText(n.level)
-                    + (n.terrainApplied ? " (terrain)" : "");
-            String sub = Formats.percent(n.hllFraction) + " of " + n.windowLabel + " ("
-                    + Formats.time(n.windowStart, z) + "–" + Formats.time(n.windowEnd, z)
-                    + ") is HLL · " + ps.standard.label + " · " + mission;
-            if (n.terrainApplied)
-                sub += "\nDoctrine (flat terrain): " + n.doctrineRating.name() + " · "
-                        + levelText(n.doctrineLevel) + " · HLL "
-                        + Formats.percent(n.doctrineHllFraction);
-            setBanner(color, title, sub, n.rating == NightReport.Rating.AMBER ? Color.BLACK
-                    : Color.WHITE);
-        }
-
-        bannerMoon.setPhase(n.illumPercent / 100.0, n.waxing, in.lat < 0);
-        renderTimes(n, in);
-        timeline.setData(n, z, ps);
-        renderShadows(n, z);
-        renderNotes(n, in, r);
-        renderPlan(r);
-        standardRef.setText(ps.standard.reference
-                + (ps.sky != PlanSettings.Sky.CLEAR ? " Sky: " + ps.sky.label + "." : "")
-                + (ps.includeNightSky ? " Includes 0.5 mlux starlight/airglow." : ""));
-    }
-
-    private void setBanner(int color, String title, String sub, int textColor) {
-        banner.setBackgroundColor(color);
-        bannerTitle.setText(title);
-        bannerTitle.setTextColor(textColor);
-        bannerSub.setText(sub);
-        bannerSub.setTextColor(textColor);
-    }
-
-    static int colorFor(NightReport.Rating r) {
-        switch (r) {
-            case GREEN:
-                return GREEN;
-            case AMBER:
-                return AMBER;
-            case RED:
-                return RED;
-            default:
-                return GRAY;
-        }
-    }
-
-    static String levelText(NightReport.LightLevel l) {
-        switch (l) {
-            case HLL:
-                return "HLL";
-            case LLL:
-                return "LLL";
-            case MIXED:
-                return "MIXED";
-            default:
-                return "N/A";
-        }
-    }
-
-    private void renderTimes(NightReport n, Inputs in) {
+        timesZone.setText(text(s, "times_zone"));
         timesTable.removeAllViews();
-        DisplayZone z = in.zone;
-        boolean zu = in.showZulu;
-        long ref = n.hasWindow() ? n.windowStart : n.spanStart;
-        timesZone.setText(z.isUtc() ? "Times in Zulu (UTC)"
-                : "Times in " + z.describe(ref) + (zu ? ". Zulu underneath." : "."));
-        addRow("Sunset", time(n.sunset, z, zu), "EENT", time(n.eent, z, zu));
-        addRow("BMNT", time(n.bmnt, z, zu), "Sunrise", time(n.sunrise, z, zu));
-        if (in.allTwilight) {
-            addRow("EECT", time(n.eect, z, zu), "BMCT", time(n.bmct, z, zu));
-            addRow("EEAT", time(n.eeat, z, zu), "BMAT", time(n.bmat, z, zu));
+        planRows.removeAllViews();
+        for (Item it : s.items()) {
+            if (it instanceof Cells)
+                addRow((Cells) it);
+            else if (it instanceof PlanRow)
+                addPlanRow((PlanRow) it);
         }
-        addRow("Moonrise", moon(n, true, z), "Moonset", moon(n, false, z));
-        CharSequence clears = terrainMoon(n, true, z), hides = terrainMoon(n, false, z);
-        if (clears != null || hides != null)
-            addRow("Clears terrain", clears != null ? clears : "--", "Behind terrain",
-                    hides != null ? hides : "--");
-        addRow("Illum", new SpannableStringBuilder(String.format(Locale.US, "%.0f%% %s",
-                n.illumPercent, n.waxing ? "↑" : "↓"))
-                .append(small("\n" + n.phaseName)),
-                "Moon max",
-                Double.isNaN(n.moonMaxAltDeg) ? new SpannableStringBuilder("--")
-                        : n.moonMaxAltDeg < 0
-                                ? new SpannableStringBuilder("down")
-                                        .append(small("\nall window"))
-                        : new SpannableStringBuilder(Formats.altitude(n.moonMaxAltDeg))
-                                .append(small("\n@ " + Formats.time(n.moonMaxAltTime, z))));
-        addRow("Moonlight",
-                Double.isNaN(n.peakMoonLux) || n.peakMoonLux <= 0
-                        ? new SpannableStringBuilder("none")
-                        : new SpannableStringBuilder(Formats.lux(n.peakMoonLux))
-                                .append(small("\npeak @ " + Formats.time(n.peakMoonLuxTime, z))),
-                "Window",
-                n.hasWindow() ? new SpannableStringBuilder(Formats.time(n.windowStart, z)
-                        + "–" + Formats.time(n.windowEnd, z))
-                                .append(small("\n" + n.windowLabel))
-                        : new SpannableStringBuilder("none"));
+        Item pic = s.slot("timeline");
+        if (pic instanceof PictureItem)
+            timeline.setPicture(((PictureItem) pic).picture);
+
+        Text title = (Text) s.slot("shadows_title");
+        int shown = title != null ? View.VISIBLE : View.GONE;
+        shadowTitle.setVisibility(shown);
+        shadowLines.setVisibility(shown);
+        if (title != null) {
+            shadowTitle.setText(title.text);
+            if (title.ink != null)
+                shadowTitle.setTextColor(color(title.ink));
+            shadowLines.setText(text(s, "shadows_lines"));
+        }
+        Text n = (Text) s.slot("notes");
+        notes.setVisibility(n != null ? View.VISIBLE : View.GONE);
+        if (n != null)
+            notes.setText(n.text);
+        planHeader.setText(text(s, "plan_header"));
+        standardRef.setText(text(s, "standard"));
     }
 
-    private static CharSequence time(long t, DisplayZone z, boolean zulu) {
-        SpannableStringBuilder sb = new SpannableStringBuilder(Formats.time(t, z));
-        if (zulu && !z.isUtc() && t != NightReport.NONE)
-            sb.append(small("\n" + Formats.time(t, DisplayZone.ZULU)));
-        return sb;
+    private static String text(Screen s, String slot) {
+        Item it = s.slot(slot);
+        return it instanceof Text ? ((Text) it).text : "";
     }
 
-    private static CharSequence moon(NightReport n, boolean rise, DisplayZone z) {
-        SpannableStringBuilder sb = new SpannableStringBuilder();
-        for (NightReport.MoonEvent e : n.moonEvents) {
-            if (e.rise != rise)
-                continue;
-            if (sb.length() > 0)
-                sb.append("\n");
-            sb.append(Formats.time(e.time, z));
-            sb.append(small(" @" + Formats.degrees(e.azimuthDeg)));
-        }
-        if (sb.length() == 0) {
-            if (n.moonUpAllSpan)
-                sb.append(rise ? "up all night" : "--");
-            else if (n.moonDownAllSpan)
-                sb.append(rise ? "down all night" : "--");
-            else
-                sb.append("--");
-        }
-        return sb;
-    }
-
-    /**
-     * Terrain moon events that differ from the astronomical ones by more than
-     * a few minutes (where the skyline actually matters); null if none.
-     */
-    private static CharSequence terrainMoon(NightReport n, boolean rise, DisplayZone z) {
-        SpannableStringBuilder sb = new SpannableStringBuilder();
-        for (NightReport.MoonEvent t : n.terrainMoonEvents) {
-            if (t.rise != rise)
-                continue;
-            boolean same = false;
-            for (NightReport.MoonEvent e : n.moonEvents)
-                same |= e.rise == rise && Math.abs(e.time - t.time) <= 3 * 60000L;
-            if (same)
-                continue;
-            if (sb.length() > 0)
-                sb.append("\n");
-            sb.append(Formats.time(t.time, z));
-            sb.append(small(" @" + Formats.degrees(t.azimuthDeg)));
-        }
-        return sb.length() == 0 ? null : sb;
-    }
-
-    private void renderShadows(NightReport n, DisplayZone z) {
-        if (!n.hasWindow()) {
-            shadowTitle.setVisibility(View.GONE);
-            shadowLines.setVisibility(View.GONE);
-            return;
-        }
-        shadowTitle.setVisibility(View.VISIBLE);
-        shadowLines.setVisibility(View.VISIBLE);
-        shadowTitle.setText(plugin.getString(R.string.shadows_title, n.shadows.headline()));
-        int color;
-        switch (n.shadows.level) {
-            case HEAVY:
-                color = 0xFFFFB74D;
-                break;
-            case MODERATE:
-                color = 0xFFFFF176;
-                break;
-            case LIGHT:
-                color = 0xFFAED581;
-                break;
+    private static int color(Ink ink) {
+        if (ink == null)
+            return Color.WHITE;
+        if (ink.tone == null)
+            return ink.argb;
+        switch (ink.tone) {
+            case DIM:
+                return 0xFF9E9E9E;
+            case AMBER:
+                return 0xFFF9A825;
+            case RED:
+                return 0xFFC62828;
+            case GREEN:
+                return 0xFF2E7D32;
+            case BLUE:
+                return 0xFF4DD0E1;
             default:
-                color = 0xFFBDBDBD;
-                break;
+                return Color.WHITE;
         }
-        shadowTitle.setTextColor(color);
-        StringBuilder sb = new StringBuilder();
-        for (String line : n.shadows.lines(z)) {
-            if (sb.length() > 0)
-                sb.append('\n');
-            sb.append("\u2022 ").append(line);
-        }
-        shadowLines.setText(sb.toString());
     }
 
-    private static CharSequence small(String s) {
-        SpannableStringBuilder sb = new SpannableStringBuilder(s);
-        sb.setSpan(new RelativeSizeSpan(0.8f), 0, s.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
-        sb.setSpan(new ForegroundColorSpan(0xFFAAAAAA), 0, s.length(),
-                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+    /** A core styled text as Android spans. */
+    private static CharSequence spans(Styled st) {
+        SpannableStringBuilder sb = new SpannableStringBuilder();
+        for (Styled.Run run : st.runs()) {
+            int start = sb.length();
+            sb.append(run.text);
+            int end = sb.length();
+            if (end == start)
+                continue;
+            if (run.relSize != 1f)
+                sb.setSpan(new RelativeSizeSpan(run.relSize), start, end,
+                        Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+            if (run.ink != null)
+                sb.setSpan(new ForegroundColorSpan(color(run.ink)), start, end,
+                        Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        }
         return sb;
     }
 
-    private void addRow(String l1, CharSequence v1, String l2, CharSequence v2) {
+    private void addRow(Cells cells) {
         TableRow row = new TableRow(plugin);
         row.setPadding(0, dp(2), 0, dp(2));
-        row.addView(label(l1));
-        row.addView(value(v1));
-        row.addView(label(l2));
-        row.addView(value(v2));
+        for (Cells.Cell c : cells.cells)
+            row.addView(c.label ? label(spans(c.text)) : value(spans(c.text)));
         timesTable.addView(row);
     }
 
-    private TextView label(String s) {
+    private TextView label(CharSequence s) {
         TextView t = new TextView(plugin);
         t.setText(s);
         t.setTextColor(0xFF9E9E9E);
@@ -864,151 +751,37 @@ public final class IllumPane implements SharedPreferences.OnSharedPreferenceChan
         return Math.round(v * plugin.getResources().getDisplayMetrics().density);
     }
 
-    private void renderNotes(NightReport n, Inputs in, Result r) {
-        StringBuilder sb = new StringBuilder();
-        switch (r.terrainStatus) {
-            case OK: {
-                HorizonProfile h = r.horizon;
-                double[] hi = h.highest();
-                sb.append("\u2022 Terrain on (beyond doctrine): skyline from elevation data within ")
-                        .append(Math.round(h.radiusM / 1000)).append(" km. Highest: ")
-                        .append(String.format(Locale.US, "%.0f\u00b0", hi[0]))
-                        .append(" to the ").append(ShadowOutlook.compass8(hi[1]))
-                        .append(". Bare earth only, for this exact point.")
-                        .append(String.format(Locale.US, " (Elevation read in %.1f s.)",
-                                r.terrainMillis / 1000.0))
-                        .append('\n');
-                if (h.coverage < 0.9)
-                    sb.append("\u2022 Elevation data covers only ")
-                            .append(Formats.percent(h.coverage))
-                            .append(" of the area around this point.\n");
-                break;
-            }
-            case NO_DATA:
-                sb.append("\u2022 Terrain is on, but no elevation data is loaded for this point."
-                        + " Showing doctrine (flat terrain) results.\n");
-                break;
-            case ERROR:
-                sb.append("\u2022 Could not read elevation data. Showing doctrine (flat terrain)"
-                        + " results.\n");
-                break;
-            default:
-                break;
-        }
-        DisplayZone z = in.zone;
-        PlanSettings ps = in.settings;
-        String clocks = Formats.clockChange(n, z);
-        if (clocks != null)
-            sb.append(clocks);
-        if (n.noNauticalDarkness)
-            sb.append("• The sun never gets 12° below the horizon tonight: no EENT/BMNT.\n");
-        else if (n.allNauticalDark)
-            sb.append("• Polar night: nautical darkness all day.\n");
-        if (n.level != NightReport.LightLevel.HLL && !n.hllPeriods.isEmpty()) {
-            sb.append("\u2022 HLL: ");
-            for (int i = 0; i < n.hllPeriods.size(); i++) {
-                NightReport.HllPeriod p = n.hllPeriods.get(i);
-                if (i > 0)
-                    sb.append(", ");
-                sb.append(Formats.time(p.start, z)).append("\u2013")
-                        .append(Formats.time(p.end, z));
-                if (p.twilightOnly)
-                    sb.append(" (twilight)");
-            }
-            sb.append(". The rest of the window is LLL.\n");
-        }
-        if (!Double.isNaN(n.lowMoonFraction) && n.lowMoonFraction >= 0.10
-                && n.level != NightReport.LightLevel.LLL)
-            sb.append("• Moon below ")
-                    .append(String.format(Locale.US, "%.0f", ps.standard.minMoonAltDeg))
-                    .append("° for ").append(Formats.percent(n.lowMoonFraction))
-                    .append(" of the window: long shadows; NVGs degain looking toward the moon.\n");
-        if (ps.standard.method == LightStandard.Method.MOON_RULE)
-            sb.append("• Rated by moon illumination and elevation (")
-                    .append(String.format(Locale.US, "≥%.0f%%, ≥%.0f°",
-                            ps.standard.minIllumPercent, ps.standard.minMoonAltDeg))
-                    .append("); the lux curve is shown for reference.\n");
-        if (sb.length() == 0) {
-            notes.setVisibility(View.GONE);
-        } else {
-            notes.setText(sb.toString().trim());
-            notes.setVisibility(View.VISIBLE);
-        }
-    }
-
-    private void renderPlan(final Result r) {
-        Inputs in = r.in;
-        planHeader.setText(plugin.getString(R.string.plan_header, r.plan.size()) + " · "
-                + "times " + in.zone.suffix(r.selected != null ? r.selected.spanStart
-                        : System.currentTimeMillis())
-                + (r.horizon != null ? " · terrain" : ""));
-        planRows.removeAllViews();
-
-        // column header
-        View head = PluginLayoutInflater.inflate(plugin, R.layout.illum_plan_row, null);
-        setRow(head, plugin.getString(R.string.col_date), plugin.getString(R.string.col_rating),
-                Color.TRANSPARENT, Color.LTGRAY, plugin.getString(R.string.col_illum),
-                plugin.getString(R.string.col_moon), plugin.getString(R.string.col_hll));
-        planRows.addView(head);
-
-        for (final NightReport n : r.plan) {
-            View row = PluginLayoutInflater.inflate(plugin, R.layout.illum_plan_row, null);
-            int color = colorFor(n.rating);
-            String chip = n.rating == NightReport.Rating.NONE ? "N/A" : levelChip(n.level);
-            setRow(row, CivilDate.weekday(n.epochDay) + " " + CivilDate.shortLabel(n.epochDay),
-                    chip, color,
-                    n.rating == NightReport.Rating.AMBER ? Color.BLACK : Color.WHITE,
-                    String.format(Locale.US, "%.0f%%%s", n.illumPercent,
-                            n.waxing ? "↑" : "↓"),
-                    moonSummary(n, in.zone),
-                    Double.isNaN(n.hllFraction) ? "--" : Formats.percent(n.hllFraction));
+    private void addPlanRow(final PlanRow p) {
+        View row = PluginLayoutInflater.inflate(plugin, R.layout.illum_plan_row, null);
+        ((TextView) row.findViewById(R.id.row_date)).setText(p.date);
+        TextView c = row.findViewById(R.id.row_chip);
+        c.setText(p.chip);
+        c.setBackgroundColor(color(p.chipBackground));
+        c.setTextColor(color(p.chipText));
+        c.setGravity(Gravity.CENTER);
+        ((TextView) row.findViewById(R.id.row_illum)).setText(p.illum);
+        ((TextView) row.findViewById(R.id.row_moon)).setText(p.moon);
+        ((TextView) row.findViewById(R.id.row_hll)).setText(p.hll);
+        if (p.miniMoon != null) {
             MoonPhaseView mini = new MoonPhaseView(plugin);
-            mini.setPhase(n.illumPercent / 100.0, n.waxing, in.lat < 0);
+            mini.setPicture(p.miniMoon);
             ((FrameLayout) row.findViewById(R.id.row_moon_holder)).addView(mini,
                     new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
                             ViewGroup.LayoutParams.MATCH_PARENT));
-            if (r.selected != null && n.epochDay == r.selected.epochDay)
-                row.setBackgroundColor(0x33FFFFFF);
+        }
+        if (p.background != null)
+            row.setBackgroundColor(color(p.background));
+        if (!p.header) {
             row.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    selectedDay = n.epochDay;
-                    followTonight = n.epochDay == r.in.firstDay;
+                    selectedDay = p.epochDay;
+                    followTonight = p.tonight;
                     recompute();
                     scroll.smoothScrollTo(0, 0);
                 }
             });
-            planRows.addView(row);
         }
-    }
-
-    private static String levelChip(NightReport.LightLevel l) {
-        return l == NightReport.LightLevel.MIXED ? "MIX" : levelText(l);
-    }
-
-    private static String moonSummary(NightReport n, DisplayZone z) {
-        String rise = "--", set = "--";
-        for (NightReport.MoonEvent e : n.moonEvents) {
-            if (e.rise && "--".equals(rise))
-                rise = Formats.hhmm(e.time, z);
-            if (!e.rise && "--".equals(set))
-                set = Formats.hhmm(e.time, z);
-        }
-        if (n.moonEvents.isEmpty())
-            return n.moonUpAllSpan ? "up all night" : "down all night";
-        return "R " + rise + " / S " + set;
-    }
-
-    private static void setRow(View row, String date, String chip, int chipColor, int chipText,
-            String illum, String moon, String hll) {
-        ((TextView) row.findViewById(R.id.row_date)).setText(date);
-        TextView c = row.findViewById(R.id.row_chip);
-        c.setText(chip);
-        c.setBackgroundColor(chipColor);
-        c.setTextColor(chipText);
-        c.setGravity(Gravity.CENTER);
-        ((TextView) row.findViewById(R.id.row_illum)).setText(illum);
-        ((TextView) row.findViewById(R.id.row_moon)).setText(moon);
-        ((TextView) row.findViewById(R.id.row_hll)).setText(hll);
+        planRows.addView(row);
     }
 }

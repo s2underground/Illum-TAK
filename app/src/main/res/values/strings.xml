@@ -13,18 +13,9 @@
     <string name="next">▶</string>
     <string name="settings">Settings</string>
     <string name="cancel">Cancel</string>
-    <string name="night_of">Night of %1$s</string>
-    <string name="night_of_tonight">Night of %1$s (tonight)</string>
     <string name="computing">Computing…</string>
     <string name="pick_prompt">Tap the map or a marker to get illumination data there. Press Pick again to cancel.</string>
     <string name="no_self">No GPS position yet. Using the map center.</string>
-    <string name="shadows_title">SHADOWS: %1$s</string>
-    <string name="plan_header">%1$d-NIGHT PLAN</string>
-    <string name="col_date">Night</string>
-    <string name="col_rating">Light</string>
-    <string name="col_illum">Illum</string>
-    <string name="col_moon">Rise / Set</string>
-    <string name="col_hll">HLL</string>
     <string name="disclaimer">Clear-sky estimates from the USNO Circular 171 illuminance model (adjusted by the Sky setting). Cloud, terrain, smoke and cultural lighting change real light levels. Not a substitute for official SLAP or weather products.</string>
 
     <!-- Tool preferences -->

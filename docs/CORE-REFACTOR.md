@@ -61,7 +61,7 @@ Two things for 1.2, fixed in their own commits rather than in refactor steps:
 - A zero-length twilight HLL period can appear at the window's end, for
   example DC on the night of 14 Mar 2027: `0622Q–0622Q (twilight)`.
 
-## Step 4: screen model (in progress)
+## Step 4: screen model
 
 ### 4a: pictures as data
 
@@ -81,11 +81,33 @@ Two things for 1.2, fixed in their own commits rather than in refactor steps:
 - `timeline.txt` is now written from the core's drawing ops (test-side
   `DrawingText`, in the same format as step 1). It is byte-for-byte unchanged.
 
+### 4b: the pane as data
+
+- `core/screen` now also holds Blast's generic `Screen`, `Item`, `Text`,
+  `Tone` and `Ink`, copied with the package name changed. `Text` gains an
+  optional exact colour (`inked`), and `Tone` keeps only the generic roles.
+  Illum has no forms, so Blast's form items are not copied. Its buttons are
+  left for step 5.
+- New generic items:
+  - `Styled`: text in runs, such as a time with a smaller grey note;
+  - `Cells`: a table row of label and value cells;
+  - `PictureItem`: a `Picture` in a screen.
+- Illum's own items are `Banner` and `PlanRow`.
+- `PaneScreen.build` makes everything the 1.1.1 `IllumPane.render` used to
+  decide: date line, banner, times table, timeline, shadows, notes, planning
+  grid and standard line. It uses the same words, colours and choices.
+  `NightPlan` computes the grid and the selected night.
+- `IllumPane` keeps the location, map pick, dates, threads and terrain
+  lookup (ports come in step 5). It only puts the screen's items into the
+  layout's views. The texts that moved into the core are removed from
+  `strings.xml`.
+- `pane.txt` is now written from `PaneScreen` (test-side `ScreenText`, in the
+  same format as step 1). It is byte-for-byte unchanged.
+
 ## Next
 
-- **Step 4b, the pane.** Bring Blast's generic `core/screen` items into the
-  core. The pane's banner, times table, shadows, notes, plan rows and standard
-  line become data from the core, and Android only renders them. `pane.txt`
-  must not change. Needs before-screenshots and a device check.
-- **Step 5, ports.**
+- **Step 4 device check.** Compare against before-screenshots on a device.
+- **Step 5, ports**: position, map pick, elevation sampler, settings, clock,
+  time zone map. A controller with an `Outcome`, as in Blast, takes the taps
+  (location buttons, dates, plan rows).
 - **Step 6, desktop harness**, then TAK-X.
