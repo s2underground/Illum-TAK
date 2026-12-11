@@ -1,5 +1,8 @@
 package com.atakmap.android.illum.plugin.core;
 
+import com.atakmap.android.illum.plugin.core.screen.MoonPicture;
+import com.atakmap.android.illum.plugin.core.screen.TimelinePicture;
+
 import org.junit.BeforeClass;
 import org.junit.Test;
 
@@ -16,9 +19,11 @@ import java.util.TimeZone;
  * Refactor step 1: locks everything Illum 1.1.1 computes and shows, for a
  * matrix of places, dates, settings, terrain and time zones, in the golden
  * files under src/test/resources/golden/. Any change to them must be
- * intended and reviewed. What the pane and the timeline show comes from
- * {@link PaneSpec} and {@link TimelineSpec}, transcriptions of the 1.1.1
- * display code.
+ * intended and reviewed. What the pane shows comes from {@link PaneSpec},
+ * a transcription of the 1.1.1 display code. The timeline and moon
+ * pictures come from the core's drawings ({@link DrawingText}); until step
+ * 4 they came from a transcription of the 1.1.1 views, and timeline.txt has
+ * not changed since.
  *
  * <p>Regenerate on purpose with
  * {@code gradle testCivDebugUnitTest -Pillum.golden.update=true} and read
@@ -466,7 +471,7 @@ public class GoldenSnapshotTest {
     }
 
     // ------------------------------------------------------------------
-    // Timeline and moon pictures (TimelineSpec)
+    // Timeline and moon pictures (core drawings, see DrawingText)
 
     static String timelineSnapshot() {
         StringBuilder sb = new StringBuilder();
@@ -496,13 +501,15 @@ public class GoldenSnapshotTest {
             sb.append("== ").append(k[0]).append(' ').append(CivilDate.label(n.epochDay))
                     .append('\n');
             for (int[] wh : sizes)
-                sb.append(TimelineSpec.draw(n, z, (PlanSettings) k[3], wh[0], wh[1], 1f));
+                sb.append(DrawingText.timeline(new TimelinePicture(n, z, (PlanSettings) k[3]), wh[0],
+                        wh[1], 1f));
             // a high-density screen: 320 x 128 dp at 2.625 px/dp
-            sb.append(TimelineSpec.draw(n, z, (PlanSettings) k[3], 840, 336, 2.625f));
+            sb.append(DrawingText.timeline(new TimelinePicture(n, z, (PlanSettings) k[3]), 840, 336,
+                    2.625f));
         }
         sb.append("== too short to draw\n");
         NightReport n = NightCalculator.compute(DC.lat, DC.lon, DATES[0], zoneAt(DC), d);
-        sb.append(TimelineSpec.draw(n, zoneAt(DC), d, 320, 30, 1f));
+        sb.append(DrawingText.timeline(new TimelinePicture(n, zoneAt(DC), d), 320, 30, 1f));
 
         sb.append("== moon pictures\n");
         double[] fr = { 0, 0.004, 0.006, 0.12, 0.25, 0.5, 0.79, 0.994, 0.996, 1 };
@@ -510,11 +517,11 @@ public class GoldenSnapshotTest {
             for (int k = 0; k < 4; k++) {
                 boolean waxing = (k & 1) == 0, south = k >= 2;
                 // banner (56 dp) and plan row (16 dp) at 2 px/dp; a 1 px view
-                sb.append(TimelineSpec.moon(f, waxing, south, 112, 112, 2f));
-                sb.append(TimelineSpec.moon(f, waxing, south, 32, 32, 2f));
+                sb.append(DrawingText.moon(new MoonPicture(f, waxing, south), 112, 112, 2f));
+                sb.append(DrawingText.moon(new MoonPicture(f, waxing, south), 32, 32, 2f));
             }
-        sb.append(TimelineSpec.moon(0.5, true, false, 4, 4, 2f));
-        sb.append(TimelineSpec.moon(0.5, true, false, 60, 40, 0.75f));
+        sb.append(DrawingText.moon(new MoonPicture(0.5, true, false), 4, 4, 2f));
+        sb.append(DrawingText.moon(new MoonPicture(0.5, true, false), 60, 40, 0.75f));
         return sb.toString();
     }
 

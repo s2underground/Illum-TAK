@@ -61,10 +61,31 @@ Two things for 1.2, fixed in their own commits rather than in refactor steps:
 - A zero-length twilight HLL period can appear at the window's end, for
   example DC on the night of 14 Mar 2027: `0622Q–0622Q (twilight)`.
 
+## Step 4: screen model (in progress)
+
+### 4a: pictures as data
+
+- `core/draw` holds a small drawing model, which any host can replay:
+  - `Drawing`: an ordered list of ops (clear, rect, line, polyline, oval,
+    text, shape) in pixels;
+  - `Pen`: colour, fill or stroke, width, dashes, smoothing, text size and
+    alignment;
+  - `Shape`: arcs and lines;
+  - `Picture`: something drawn at whatever size the host asks for.
+- `core/screen/TimelinePicture` and `MoonPicture` are the 1.1.1
+  `TimelineView` and `MoonPhaseView` drawing code, moved into the core
+  unchanged in geometry, colours and order.
+- On Android, `ui/DrawingView` replays a drawing on the Canvas. It knows
+  nothing about what it draws. `TimelineView` and `MoonPhaseView` are now
+  thin subclasses of it.
+- `timeline.txt` is now written from the core's drawing ops (test-side
+  `DrawingText`, in the same format as step 1). It is byte-for-byte unchanged.
+
 ## Next
 
-- **Step 4, screen model.** Bring Blast's generic `core/screen` items into the
-  core. The pane and the timeline and moon pictures become data from the core,
-  and Android only renders them. Needs before-screenshots and a device check.
+- **Step 4b, the pane.** Bring Blast's generic `core/screen` items into the
+  core. The pane's banner, times table, shadows, notes, plan rows and standard
+  line become data from the core, and Android only renders them. `pane.txt`
+  must not change. Needs before-screenshots and a device check.
 - **Step 5, ports.**
 - **Step 6, desktop harness**, then TAK-X.
