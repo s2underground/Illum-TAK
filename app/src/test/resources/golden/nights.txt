@@ -1,0 +1,4826 @@
+== Washington DC Mon 16 NOV 26 | R = UTC−5 (EST), local time at this point
+allNauticalDark=false
+bmat=2026-11-17T10:20:30.037Z
+bmct=2026-11-17T11:24:26.792Z
+bmnt=2026-11-17T10:52:07.394Z
+doctrineHllFraction=0.347222
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:55.306Z
+eect=2026-11-16T22:22:05.599Z
+eent=2026-11-16T22:54:21.062Z
+epochDay=20773
+firstHll=2026-11-16T22:54:21.062Z
+hllFraction=0.347222
+hllPeriods [2]
+  [0]
+    end=2026-11-17T02:59:21.062Z
+    start=2026-11-16T22:54:21.062Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:07.394Z
+    start=2026-11-17T10:49:21.062Z
+    twilightOnly=true
+illumPercent=47.339399
+lastHll=2026-11-17T10:49:21.062Z
+latDeg=38.8895
+level=MIXED
+lonDeg=-77.0353
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.901582
+    rise=true
+    time=2026-11-16T17:36:37.860Z
+  [1]
+    azimuthDeg=250.844503
+    rise=false
+    time=2026-11-17T04:08:43.324Z
+moonMaxAltDeg=34.56535
+moonMaxAltTime=2026-11-16T22:54:21.062Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:21.062Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:21.062Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:14.228Z
+sampleHll=len=289 true=195 crc=78065941
+sampleLux=len=289 first=55793.3828 last=55303.4414 crc=0aebb57d
+sampleMoonAlt=len=289 first=-7.4136 last=-12.3925 crc=7c0db468
+sampleMoonVisible=len=289 true=126 crc=6832a38b
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2295 last=31.9868 crc=aa590388
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [3]
+    [0]
+      end=2026-11-17T01:59:21.062Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391477
+      start=2026-11-16T22:54:21.062Z
+    [1]
+      end=2026-11-17T03:29:21.062Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.902157
+      start=2026-11-17T01:59:21.062Z
+    [2]
+      end=2026-11-17T10:52:07.394Z
+      glare=false
+      kind=NONE
+      moonAzDeg=278.792976
+      start=2026-11-17T03:29:21.062Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:04.945Z
+sunset=2026-11-16T21:53:31.678Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T10:52:07.394Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:21.062Z
+== Washington DC Mon 21 DEC 26 | R = UTC−5 (EST), local time at this point
+allNauticalDark=false
+bmat=2026-12-22T10:47:37.570Z
+bmct=2026-12-22T11:53:37.298Z
+bmnt=2026-12-22T11:20:06.801Z
+doctrineHllFraction=0.953333
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=2026-12-21T23:25:30.055Z
+eect=2026-12-21T22:19:30.235Z
+eent=2026-12-21T22:53:00.788Z
+epochDay=20808
+firstHll=2026-12-21T22:53:00.788Z
+hllFraction=0.953333
+hllPeriods [2]
+  [0]
+    end=2026-12-22T10:43:00.788Z
+    start=2026-12-21T22:53:00.788Z
+    twilightOnly=false
+  [1]
+    end=2026-12-22T11:20:06.801Z
+    start=2026-12-22T11:18:00.788Z
+    twilightOnly=true
+illumPercent=94.713017
+lastHll=2026-12-22T11:18:00.788Z
+latDeg=38.8895
+level=HLL
+lonDeg=-77.0353
+lowMoonFraction=0.233333
+minLux=0.000458
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=57.725386
+    rise=true
+    time=2026-12-21T19:18:52.863Z
+  [1]
+    azimuthDeg=304.748392
+    rise=false
+    time=2026-12-22T10:58:13.679Z
+moonMaxAltDeg=76.522584
+moonMaxAltTime=2026-12-22T03:03:00.788Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.134423
+peakLuxTime=2026-12-22T03:18:00.788Z
+peakMoonLux=0.134423
+peakMoonLuxTime=2026-12-22T03:18:00.788Z
+phaseName="Waxing Gibbous"
+rating=GREEN
+refTime=2026-12-22T05:06:33.794Z
+sampleHll=len=289 true=282 crc=2ee1b8e3
+sampleLux=len=289 first=46437.4023 last=46437.0273 crc=1ceb7b68
+sampleMoonAlt=len=289 first=-19.6477 last=-22.5434 crc=005b58f5
+sampleMoonVisible=len=289 true=188 crc=14a31b7b
+sampleStep=300000
+sampleSunAlt=len=289 first=27.6554 last=27.6552 crc=4997091f
+shadows:
+  castFraction=0.96
+  level=MODERATE
+  longFraction=0.16
+  segments [5]
+    [0]
+      end=2026-12-21T23:38:00.788Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=89.339818
+      start=2026-12-21T22:53:00.788Z
+    [1]
+      end=2026-12-22T06:38:00.788Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=178.757291
+      start=2026-12-21T23:38:00.788Z
+    [2]
+      end=2026-12-22T08:53:00.788Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=278.286791
+      start=2026-12-22T06:38:00.788Z
+    [3]
+      end=2026-12-22T10:53:00.788Z
+      glare=true
+      kind=LONG
+      moonAzDeg=294.738701
+      start=2026-12-22T08:53:00.788Z
+    [4]
+      end=2026-12-22T11:20:06.801Z
+      glare=false
+      kind=NONE
+      moonAzDeg=305.473702
+      start=2026-12-22T10:53:00.788Z
+  terrainFraction=0
+spanEnd=2026-12-22T17:00:00.000Z
+spanStart=2026-12-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T12:23:37.042Z
+sunset=2026-12-21T21:49:30.419Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T11:20:06.801Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T22:53:00.788Z
+== Washington DC Sat 13 MAR 27 | R = UTC−5 (EST), local time at this point
+allNauticalDark=false
+bmat=2027-03-14T09:52:37.937Z
+bmct=2027-03-14T10:54:43.162Z
+bmnt=2027-03-14T10:23:49.952Z
+doctrineHllFraction=0.349593
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-14T00:41:47.509Z
+eect=2027-03-13T23:39:37.193Z
+eent=2027-03-14T00:10:33.205Z
+epochDay=20890
+firstHll=2027-03-14T00:10:33.205Z
+hllFraction=0.349593
+hllPeriods [1]
+  [0]
+    end=2027-03-14T03:45:33.205Z
+    start=2027-03-14T00:10:33.205Z
+    twilightOnly=false
+illumPercent=33.952142
+lastHll=2027-03-14T03:40:33.205Z
+latDeg=38.8895
+level=MIXED
+lonDeg=-77.0353
+lowMoonFraction=0.284553
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=304.124376
+    rise=false
+    time=2027-03-14T05:19:24.046Z
+  [1]
+    azimuthDeg=54.791885
+    rise=true
+    time=2027-03-14T14:34:30.546Z
+moonMaxAltDeg=54.338838
+moonMaxAltTime=2027-03-14T00:10:33.205Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013513
+peakLuxTime=2027-03-14T00:10:33.205Z
+peakMoonLux=0.009149
+peakMoonLuxTime=2027-03-14T00:10:33.205Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-14T05:17:11.578Z
+sampleHll=len=289 true=209 crc=1cafae78
+sampleLux=len=289 first=85299.0703 last=85961.7109 crc=bf17808a
+sampleMoonAlt=len=289 first=33.4514 last=23.844 crc=b2759e6f
+sampleMoonVisible=len=289 true=178 crc=6033ac3f
+sampleStep=300000
+sampleSunAlt=len=289 first=48.0913 last=48.4903 crc=f95200d0
+shadows:
+  castFraction=0.406504
+  level=LIGHT
+  longFraction=0.105691
+  segments [4]
+    [0]
+      end=2027-03-14T01:00:33.205Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=263.048374
+      start=2027-03-14T00:10:33.205Z
+    [1]
+      end=2027-03-14T03:15:33.205Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=277.602624
+      start=2027-03-14T01:00:33.205Z
+    [2]
+      end=2027-03-14T04:20:33.205Z
+      glare=true
+      kind=LONG
+      moonAzDeg=290.864032
+      start=2027-03-14T03:15:33.205Z
+    [3]
+      end=2027-03-14T10:23:49.952Z
+      glare=false
+      kind=NONE
+      moonAzDeg=324.969688
+      start=2027-03-14T04:20:33.205Z
+  terrainFraction=0
+spanEnd=2027-03-14T17:00:00.000Z
+spanStart=2027-03-13T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T11:21:14.972Z
+sunset=2027-03-13T23:13:02.509Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T10:23:49.952Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-14T00:10:33.205Z
+== Washington DC Mon 21 JUN 27 | Q = UTC−4 (EDT, daylight saving), local time at this point
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.016Z
+bmct=2027-06-22T09:11:10.394Z
+bmnt=2027-06-22T08:30:42.855Z
+doctrineHllFraction=0.802469
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:57.960Z
+eect=2027-06-22T01:08:59.583Z
+eent=2027-06-22T01:49:27.140Z
+epochDay=20990
+firstHll=2027-06-22T01:49:27.140Z
+hllFraction=0.802469
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:27.140Z
+    start=2027-06-22T01:49:27.140Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:42.855Z
+    start=2027-06-22T03:14:27.140Z
+    twilightOnly=false
+illumPercent=91.055861
+lastHll=2027-06-22T08:29:27.140Z
+latDeg=38.8895
+level=MIXED
+lonDeg=-77.0353
+lowMoonFraction=0.604938
+minLux=0.000047
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961147
+    rise=true
+    time=2027-06-22T02:43:17.835Z
+  [1]
+    azimuthDeg=246.297384
+    rise=false
+    time=2027-06-22T12:51:20.538Z
+moonMaxAltDeg=31.305018
+moonMaxAltTime=2027-06-22T07:49:27.140Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041646
+peakLuxTime=2027-06-22T08:29:27.140Z
+peakMoonLux=0.039532
+peakMoonLuxTime=2027-06-22T07:44:27.140Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:04.997Z
+sampleHll=len=289 true=274 crc=33329cd0
+sampleLux=len=289 first=117539.0859 last=117531.3672 crc=6c667bc4
+sampleMoonAlt=len=289 first=-56.3552 last=-46.0245 crc=01aa77bc
+sampleMoonVisible=len=289 true=122 crc=4a9eaa6a
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4032 last=74.3926 crc=6ffd06bc
+shadows:
+  castFraction=0.82716
+  level=MODERATE
+  longFraction=0.308642
+  segments [3]
+    [0]
+      end=2027-06-22T02:59:27.140Z
+      glare=false
+      kind=NONE
+      moonAzDeg=112.442129
+      start=2027-06-22T01:49:27.140Z
+    [1]
+      end=2027-06-22T05:04:27.140Z
+      glare=true
+      kind=LONG
+      moonAzDeg=128.308054
+      start=2027-06-22T02:59:27.140Z
+    [2]
+      end=2027-06-22T08:30:42.855Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139094
+      start=2027-06-22T05:04:27.140Z
+  terrainFraction=0
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:15.583Z
+sunset=2027-06-22T00:36:54.393Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-22T08:30:42.855Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:27.140Z
+== Southern Iran Mon 16 NOV 26 | C* = UTC+3:30 (IRST), local time at this point
+allNauticalDark=false
+bmat=2026-11-17T01:19:38.127Z
+bmct=2026-11-17T02:16:02.685Z
+bmnt=2026-11-17T01:47:38.376Z
+doctrineHllFraction=0.34058
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T14:46:13.781Z
+eect=2026-11-16T13:49:53.782Z
+eent=2026-11-16T14:18:15.583Z
+epochDay=20773
+firstHll=2026-11-16T14:18:15.583Z
+hllFraction=0.34058
+hllPeriods [1]
+  [0]
+    end=2026-11-16T18:13:15.583Z
+    start=2026-11-16T14:18:15.583Z
+    twilightOnly=false
+illumPercent=43.799068
+lastHll=2026-11-16T18:08:15.583Z
+latDeg=28
+level=MIXED
+lonDeg=55.5
+lowMoonFraction=0.23913
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.170949
+    rise=true
+    time=2026-11-16T08:14:19.193Z
+  [1]
+    azimuthDeg=251.184835
+    rise=false
+    time=2026-11-16T19:15:44.704Z
+moonMaxAltDeg=43.136171
+moonMaxAltTime=2026-11-16T14:18:15.583Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.014724
+peakLuxTime=2026-11-16T14:18:15.583Z
+peakMoonLux=0.01036
+peakMoonLuxTime=2026-11-16T14:18:15.583Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2026-11-16T20:02:56.979Z
+sampleHll=len=289 true=198 crc=8240a110
+sampleLux=len=289 first=76876.6562 last=76432.5 crc=0cd4a773
+sampleMoonAlt=len=289 first=-3.7081 last=-10.6088 crc=d14048be
+sampleMoonVisible=len=289 true=133 crc=fa4bc199
+sampleStep=300000
+sampleSunAlt=len=289 first=43.2309 last=42.9841 crc=6c34111a
+shadows:
+  castFraction=0.376812
+  level=LIGHT
+  longFraction=0.101449
+  segments [3]
+    [0]
+      end=2026-11-16T17:28:15.583Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=216.842236
+      start=2026-11-16T14:18:15.583Z
+    [1]
+      end=2026-11-16T18:38:15.583Z
+      glare=true
+      kind=LONG
+      moonAzDeg=241.181601
+      start=2026-11-16T17:28:15.583Z
+    [2]
+      end=2026-11-17T01:47:38.376Z
+      glare=false
+      kind=NONE
+      moonAzDeg=270.093337
+      start=2026-11-16T18:38:15.583Z
+  terrainFraction=0
+spanEnd=2026-11-17T08:00:00.000Z
+spanStart=2026-11-16T08:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T02:40:55.251Z
+sunset=2026-11-16T13:25:03.780Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T01:47:38.376Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T14:18:15.583Z
+== Southern Iran Mon 21 DEC 26 | C* = UTC+3:30 (IRST), local time at this point
+allNauticalDark=false
+bmat=2026-12-22T01:41:37.530Z
+bmct=2026-12-22T02:39:40.160Z
+bmnt=2026-12-22T02:10:22.237Z
+doctrineHllFraction=0.887324
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-12-21T14:50:51.442Z
+eect=2026-12-21T13:52:48.795Z
+eent=2026-12-21T14:22:06.717Z
+epochDay=20808
+firstHll=2026-12-21T14:22:06.717Z
+hllFraction=0.887324
+hllPeriods [1]
+  [0]
+    end=2026-12-22T00:52:06.717Z
+    start=2026-12-21T14:22:06.717Z
+    twilightOnly=false
+illumPercent=92.577557
+lastHll=2026-12-22T00:47:06.717Z
+latDeg=28
+level=MIXED
+lonDeg=55.5
+lowMoonFraction=0.21831
+minLux=0.000002
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=63.370791
+    rise=true
+    time=2026-12-21T10:41:19.439Z
+  [1]
+    azimuthDeg=298.985231
+    rise=false
+    time=2026-12-22T01:06:54.595Z
+moonMaxAltDeg=86.404031
+moonMaxAltTime=2026-12-21T17:52:06.717Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.121212
+peakLuxTime=2026-12-21T18:02:06.717Z
+peakMoonLux=0.121212
+peakMoonLuxTime=2026-12-21T18:02:06.717Z
+phaseName="Waxing Gibbous"
+rating=AMBER
+refTime=2026-12-21T20:16:14.477Z
+sampleHll=len=289 true=273 crc=02387c83
+sampleLux=len=289 first=67958.7578 last=67940.9375 crc=0171846e
+sampleMoonAlt=len=289 first=-28.0171 last=-32.2435 crc=380ede8d
+sampleMoonVisible=len=289 true=173 crc=1d1d7b76
+sampleStep=300000
+sampleSunAlt=len=289 first=38.4192 last=38.4099 crc=6fa194df
+shadows:
+  castFraction=0.901408
+  level=LIGHT
+  longFraction=0.140845
+  segments [4]
+    [0]
+      end=2026-12-21T21:22:06.717Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=183.540483
+      start=2026-12-21T14:22:06.717Z
+    [1]
+      end=2026-12-21T23:22:06.717Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=282.895296
+      start=2026-12-21T21:22:06.717Z
+    [2]
+      end=2026-12-22T01:02:06.717Z
+      glare=true
+      kind=LONG
+      moonAzDeg=292.691271
+      start=2026-12-21T23:22:06.717Z
+    [3]
+      end=2026-12-22T02:10:22.237Z
+      glare=false
+      kind=NONE
+      moonAzDeg=301.962884
+      start=2026-12-22T01:02:06.717Z
+  terrainFraction=0
+spanEnd=2026-12-22T08:00:00.000Z
+spanStart=2026-12-21T08:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T03:05:28.207Z
+sunset=2026-12-21T13:27:00.766Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T02:10:22.237Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T14:22:06.717Z
+== Southern Iran Sat 13 MAR 27 | C* = UTC+3:30 (IRST), local time at this point
+allNauticalDark=false
+bmat=2027-03-14T01:11:24.712Z
+bmct=2027-03-14T02:05:51.515Z
+bmnt=2027-03-14T01:38:40.888Z
+doctrineHllFraction=0.256
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-13T15:43:06.190Z
+eect=2027-03-13T14:48:36.219Z
+eent=2027-03-13T15:15:48.567Z
+epochDay=20890
+firstHll=2027-03-13T15:15:48.567Z
+hllFraction=0.256
+hllPeriods [1]
+  [0]
+    end=2027-03-13T17:55:48.567Z
+    start=2027-03-13T15:15:48.567Z
+    twilightOnly=false
+illumPercent=30.14214
+lastHll=2027-03-13T17:50:48.567Z
+latDeg=28
+level=MIXED
+lonDeg=55.5
+lowMoonFraction=0.248
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=298.418494
+    rise=false
+    time=2027-03-13T19:31:15.594Z
+  [1]
+    azimuthDeg=60.256606
+    rise=true
+    time=2027-03-14T05:59:33.952Z
+moonMaxAltDeg=51.118005
+moonMaxAltTime=2027-03-13T15:15:48.567Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.01131
+peakLuxTime=2027-03-13T15:15:48.567Z
+peakMoonLux=0.006945
+peakMoonLuxTime=2027-03-13T15:15:48.567Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-13T20:27:14.727Z
+sampleHll=len=289 true=196 crc=4f09a5ad
+sampleLux=len=289 first=100749.6016 last=101283.5547 crc=c6a46c85
+sampleMoonAlt=len=289 first=33.548 last=22.6679 crc=1868c28e
+sampleMoonVisible=len=289 true=164 crc=e574231c
+sampleStep=300000
+sampleSunAlt=len=289 first=58.3278 last=58.7277 crc=0d157f52
+shadows:
+  castFraction=0.32
+  level=LIGHT
+  longFraction=0.08
+  segments [4]
+    [0]
+      end=2027-03-13T15:45:48.567Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=275.573942
+      start=2027-03-13T15:15:48.567Z
+    [1]
+      end=2027-03-13T17:45:48.567Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=282.110012
+      start=2027-03-13T15:45:48.567Z
+    [2]
+      end=2027-03-13T18:35:48.567Z
+      glare=true
+      kind=LONG
+      moonAzDeg=289.627534
+      start=2027-03-13T17:45:48.567Z
+    [3]
+      end=2027-03-14T01:38:40.888Z
+      glare=false
+      kind=NONE
+      moonAzDeg=321.351513
+      start=2027-03-13T18:35:48.567Z
+  terrainFraction=0
+spanEnd=2027-03-14T08:00:00.000Z
+spanStart=2027-03-13T08:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T02:29:15.275Z
+sunset=2027-03-13T14:25:10.701Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T01:38:40.888Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-13T15:15:48.567Z
+== Southern Iran Mon 21 JUN 27 | C* = UTC+3:30 (IRST), local time at this point
+allNauticalDark=false
+bmat=2027-06-21T23:48:58.063Z
+bmct=2027-06-22T00:55:36.959Z
+bmnt=2027-06-22T00:23:16.993Z
+doctrineHllFraction=0.836735
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-21T16:50:45.089Z
+eect=2027-06-21T15:44:06.175Z
+eent=2027-06-21T16:16:26.141Z
+epochDay=20990
+firstHll=2027-06-21T16:16:26.141Z
+hllFraction=0.836735
+hllPeriods [2]
+  [0]
+    end=2027-06-21T16:21:26.141Z
+    start=2027-06-21T16:16:26.141Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T00:23:16.993Z
+    start=2027-06-21T17:41:26.141Z
+    twilightOnly=false
+illumPercent=92.93436
+lastHll=2027-06-22T00:21:26.141Z
+latDeg=28
+level=MIXED
+lonDeg=55.5
+lowMoonFraction=0.357143
+minLux=0.000004
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=114.358535
+    rise=true
+    time=2027-06-21T17:15:48.512Z
+  [1]
+    azimuthDeg=247.564005
+    rise=false
+    time=2027-06-22T04:03:05.640Z
+moonMaxAltDeg=40.820323
+moonMaxAltTime=2027-06-21T22:41:26.141Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.058622
+peakLuxTime=2027-06-21T22:31:26.141Z
+peakMoonLux=0.058622
+peakMoonLuxTime=2027-06-21T22:31:26.141Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-21T20:19:51.567Z
+sampleHll=len=289 true=273 crc=af437207
+sampleLux=len=289 first=122493.875 last=122481.7266 crc=1088d9ed
+sampleMoonAlt=len=289 first=-60.6519 last=-49.8174 crc=bf64c7bd
+sampleMoonVisible=len=289 true=129 crc=a127bfd7
+sampleStep=300000
+sampleSunAlt=len=289 first=83.6297 last=83.5942 crc=6e49ba38
+shadows:
+  castFraction=0.857143
+  level=MODERATE
+  longFraction=0.214286
+  segments [3]
+    [0]
+      end=2027-06-21T17:26:26.141Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.197474
+      start=2027-06-21T16:16:26.141Z
+    [1]
+      end=2027-06-21T19:11:26.141Z
+      glare=true
+      kind=LONG
+      moonAzDeg=121.785643
+      start=2027-06-21T17:26:26.141Z
+    [2]
+      end=2027-06-22T00:23:16.993Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.873768
+      start=2027-06-21T19:11:26.141Z
+  terrainFraction=0
+spanEnd=2027-06-22T08:00:00.000Z
+spanStart=2027-06-21T08:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T01:22:21.712Z
+sunset=2027-06-21T15:17:21.419Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-22T00:23:16.993Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-21T16:16:26.141Z
+== Sydney Mon 16 NOV 26 | L = UTC+11 (AEDT, daylight saving), local time at this point
+allNauticalDark=false
+bmat=2026-11-16T17:05:57.814Z
+bmct=2026-11-16T18:14:58.525Z
+bmnt=2026-11-16T17:41:34.325Z
+doctrineHllFraction=0.42268
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T10:13:36.053Z
+eect=2026-11-16T09:04:35.215Z
+eent=2026-11-16T09:37:59.505Z
+epochDay=20773
+firstHll=2026-11-16T09:37:59.505Z
+hllFraction=0.42268
+hllPeriods [2]
+  [0]
+    end=2026-11-16T12:57:59.505Z
+    start=2026-11-16T09:37:59.505Z
+    twilightOnly=false
+  [1]
+    end=2026-11-16T17:41:34.325Z
+    start=2026-11-16T17:37:59.505Z
+    twilightOnly=true
+illumPercent=41.274567
+lastHll=2026-11-16T17:37:59.505Z
+latDeg=-33.8688
+level=MIXED
+lonDeg=151.2093
+lowMoonFraction=0.309278
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=248.875047
+    rise=false
+    time=2026-11-16T14:08:47.461Z
+  [1]
+    azimuthDeg=108.553055
+    rise=true
+    time=2026-11-17T00:57:38.065Z
+moonMaxAltDeg=53.518329
+moonMaxAltTime=2026-11-16T09:37:59.505Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.016046
+peakLuxTime=2026-11-16T09:37:59.505Z
+peakMoonLux=0.011681
+peakMoonLuxTime=2026-11-16T09:37:59.505Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2026-11-16T13:39:46.915Z
+sampleHll=len=289 true=233 crc=797ab6ad
+sampleLux=len=289 first=117376.6172 last=117560.2188 crc=5ed13d8e
+sampleMoonAlt=len=289 first=22.3851 last=11.2518 crc=61eaedab
+sampleMoonVisible=len=289 true=159 crc=e919056f
+sampleStep=300000
+sampleSunAlt=len=289 first=74.1819 last=74.4321 crc=f282d356
+shadows:
+  castFraction=0.474227
+  level=LIGHT
+  longFraction=0.123711
+  segments [4]
+    [0]
+      end=2026-11-16T10:22:59.505Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=282.442477
+      start=2026-11-16T09:37:59.505Z
+    [1]
+      end=2026-11-16T12:27:59.505Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=269.572049
+      start=2026-11-16T10:22:59.505Z
+    [2]
+      end=2026-11-16T13:27:59.505Z
+      glare=true
+      kind=LONG
+      moonAzDeg=258.415999
+      start=2026-11-16T12:27:59.505Z
+    [3]
+      end=2026-11-16T17:41:34.325Z
+      glare=false
+      kind=NONE
+      moonAzDeg=236.58377
+      start=2026-11-16T13:27:59.505Z
+  terrainFraction=0
+spanEnd=2026-11-17T02:00:00.000Z
+spanStart=2026-11-16T02:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-16T18:42:32.956Z
+sunset=2026-11-16T08:37:00.656Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-16T17:41:34.325Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T09:37:59.505Z
+== Sydney Mon 21 DEC 26 | L = UTC+11 (AEDT, daylight saving), local time at this point
+allNauticalDark=false
+bmat=2026-12-21T16:56:42.859Z
+bmct=2026-12-21T18:11:57.159Z
+bmnt=2026-12-21T17:36:02.904Z
+doctrineHllFraction=0.777778
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-12-21T10:49:49.571Z
+eect=2026-12-21T09:34:35.288Z
+eent=2026-12-21T10:10:29.524Z
+epochDay=20808
+firstHll=2026-12-21T10:10:29.524Z
+hllFraction=0.777778
+hllPeriods [2]
+  [0]
+    end=2026-12-21T15:55:29.524Z
+    start=2026-12-21T10:10:29.524Z
+    twilightOnly=false
+  [1]
+    end=2026-12-21T17:36:02.904Z
+    start=2026-12-21T17:35:29.524Z
+    twilightOnly=true
+illumPercent=90.842506
+lastHll=2026-12-21T17:35:29.524Z
+latDeg=-33.8688
+level=MIXED
+lonDeg=151.2093
+lowMoonFraction=0.522222
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=62.257129
+    rise=true
+    time=2026-12-21T06:05:51.131Z
+  [1]
+    azimuthDeg=299.757359
+    rise=false
+    time=2026-12-21T16:12:59.817Z
+moonMaxAltDeg=31.813303
+moonMaxAltTime=2026-12-21T11:10:29.524Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.049857
+peakLuxTime=2026-12-21T10:10:29.524Z
+peakMoonLux=0.049002
+peakMoonLuxTime=2026-12-21T11:15:29.524Z
+phaseName="Waxing Gibbous"
+rating=AMBER
+refTime=2026-12-21T13:53:16.214Z
+sampleHll=len=289 true=269 crc=0a090f61
+sampleLux=len=289 first=120696.8203 last=120705.8359 crc=dbee9d1d
+sampleMoonAlt=len=289 first=-47.5202 last=-60.9179 crc=b2008a8e
+sampleMoonVisible=len=289 true=121 crc=da808429
+sampleStep=300000
+sampleSunAlt=len=289 first=79.4554 last=79.4728 crc=78f1d123
+shadows:
+  castFraction=0.788889
+  level=MODERATE
+  longFraction=0.277778
+  segments [3]
+    [0]
+      end=2026-12-21T14:00:29.524Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=347.50771
+      start=2026-12-21T10:10:29.524Z
+    [1]
+      end=2026-12-21T16:05:29.524Z
+      glare=true
+      kind=LONG
+      moonAzDeg=310.260183
+      start=2026-12-21T14:00:29.524Z
+    [2]
+      end=2026-12-21T17:36:02.904Z
+      glare=false
+      kind=NONE
+      moonAzDeg=295.00363
+      start=2026-12-21T16:05:29.524Z
+  terrainFraction=0
+spanEnd=2026-12-22T02:00:00.000Z
+spanStart=2026-12-21T02:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-21T18:41:07.189Z
+sunset=2026-12-21T09:05:25.258Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-21T17:36:02.904Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T10:10:29.524Z
+== Sydney Sat 13 MAR 27 | L = UTC+11 (AEDT, daylight saving), local time at this point
+allNauticalDark=false
+bmat=2027-03-13T18:28:56.690Z
+bmct=2027-03-13T19:28:05.256Z
+bmnt=2027-03-13T18:58:45.209Z
+doctrineHllFraction=0.025424
+doctrineLevel=LLL
+doctrineRating=RED
+eeat=2027-03-13T09:40:49.080Z
+eect=2027-03-13T08:41:43.462Z
+eent=2027-03-13T09:11:01.898Z
+epochDay=20890
+firstHll=2027-03-13T09:11:01.898Z
+hllFraction=0.025424
+hllPeriods [2]
+  [0]
+    end=2027-03-13T09:21:01.898Z
+    start=2027-03-13T09:11:01.898Z
+    twilightOnly=true
+  [1]
+    end=2027-03-13T18:58:45.209Z
+    start=2027-03-13T18:56:01.898Z
+    twilightOnly=true
+illumPercent=27.486585
+lastHll=2027-03-13T18:56:01.898Z
+latDeg=-33.8688
+level=LLL
+lonDeg=151.2093
+lowMoonFraction=0.152542
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=299.129583
+    rise=false
+    time=2027-03-13T10:42:30.465Z
+  [1]
+    azimuthDeg=58.502499
+    rise=true
+    time=2027-03-14T01:42:06.955Z
+moonMaxAltDeg=14.168229
+moonMaxAltTime=2027-03-13T09:11:01.898Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.00559
+peakLuxTime=2027-03-13T09:11:01.898Z
+peakMoonLux=0.001225
+peakMoonLuxTime=2027-03-13T09:11:01.898Z
+phaseName="Waxing Crescent"
+rating=RED
+refTime=2027-03-13T14:04:53.553Z
+sampleHll=len=289 true=173 crc=e11a97bf
+sampleLux=len=289 first=101879.7578 last=101362.9688 crc=8a2602c2
+sampleMoonAlt=len=289 first=13.3667 last=2.1514 crc=5cc4f940
+sampleMoonVisible=len=289 true=109 crc=dc672112
+sampleStep=300000
+sampleSunAlt=len=289 first=59.1793 last=58.7876 crc=1a2b42b3
+shadows:
+  castFraction=0.025424
+  level=LIGHT
+  longFraction=0.025424
+  segments [2]
+    [0]
+      end=2027-03-13T09:26:01.898Z
+      glare=true
+      kind=LONG
+      moonAzDeg=311.948238
+      start=2027-03-13T09:11:01.898Z
+    [1]
+      end=2027-03-13T18:58:45.209Z
+      glare=false
+      kind=NONE
+      moonAzDeg=274.885242
+      start=2027-03-13T09:26:01.898Z
+  terrainFraction=0
+spanEnd=2027-03-14T02:00:00.000Z
+spanStart=2027-03-13T02:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-13T19:53:07.069Z
+sunset=2027-03-13T08:16:43.298Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-13T18:58:45.209Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-13T09:11:01.898Z
+== Sydney Mon 21 JUN 27 | K = UTC+10 (AEST), local time at this point
+allNauticalDark=false
+bmat=2027-06-21T19:30:40.511Z
+bmct=2027-06-21T20:32:24.056Z
+bmnt=2027-06-21T20:01:09.258Z
+doctrineHllFraction=0.90411
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=2027-06-21T08:23:15.089Z
+eect=2027-06-21T07:21:31.561Z
+eent=2027-06-21T07:52:46.341Z
+epochDay=20990
+firstHll=2027-06-21T07:52:46.341Z
+hllFraction=0.90411
+hllPeriods [2]
+  [0]
+    end=2027-06-21T07:57:46.341Z
+    start=2027-06-21T07:52:46.341Z
+    twilightOnly=true
+  [1]
+    end=2027-06-21T20:01:09.258Z
+    start=2027-06-21T09:07:46.341Z
+    twilightOnly=false
+illumPercent=94.162489
+lastHll=2027-06-21T19:57:46.341Z
+latDeg=-33.8688
+level=HLL
+lonDeg=151.2093
+lowMoonFraction=0.212329
+minLux=0.00002
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=117.380803
+    rise=true
+    time=2027-06-21T08:44:32.176Z
+  [1]
+    azimuthDeg=245.225517
+    rise=false
+    time=2027-06-21T23:13:02.161Z
+moonMaxAltDeg=77.4263
+moonMaxAltTime=2027-06-21T16:02:46.341Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.104128
+peakLuxTime=2027-06-21T15:52:46.341Z
+peakMoonLux=0.104128
+peakMoonLuxTime=2027-06-21T15:52:46.341Z
+phaseName="Waning Gibbous"
+rating=GREEN
+refTime=2027-06-21T13:56:57.799Z
+sampleHll=len=289 true=275 crc=29306e5c
+sampleLux=len=289 first=56720.543 last=56721.7891 crc=dfca9ff8
+sampleMoonAlt=len=289 first=-29.1989 last=-27.3821 crc=68444460
+sampleMoonVisible=len=289 true=174 crc=b48ca1d6
+sampleStep=300000
+sampleSunAlt=len=289 first=32.6899 last=32.6905 crc=e0963a57
+shadows:
+  castFraction=0.917808
+  level=LIGHT
+  longFraction=0.143836
+  segments [5]
+    [0]
+      end=2027-06-21T08:52:46.341Z
+      glare=false
+      kind=NONE
+      moonAzDeg=121.143659
+      start=2027-06-21T07:52:46.341Z
+    [1]
+      end=2027-06-21T10:37:46.341Z
+      glare=true
+      kind=LONG
+      moonAzDeg=109.833802
+      start=2027-06-21T08:52:46.341Z
+    [2]
+      end=2027-06-21T12:42:46.341Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=95.950969
+      start=2027-06-21T10:37:46.341Z
+    [3]
+      end=2027-06-21T19:22:46.341Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=4.819628
+      start=2027-06-21T12:42:46.341Z
+    [4]
+      end=2027-06-21T20:01:09.258Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=271.71138
+      start=2027-06-21T19:22:46.341Z
+  terrainFraction=0
+spanEnd=2027-06-22T02:00:00.000Z
+spanStart=2027-06-21T02:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-21T21:00:07.790Z
+sunset=2027-06-21T06:53:47.809Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-21T20:01:09.258Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-21T07:52:46.341Z
+== Longyearbyen Mon 16 NOV 26 | A = UTC+1 (CET), local time at this point
+allNauticalDark=false
+bmat=2026-11-17T04:53:30.671Z
+bmct=NONE
+bmnt=2026-11-17T07:02:35.922Z
+doctrineHllFraction=0.03
+doctrineLevel=LLL
+doctrineRating=RED
+eeat=2026-11-16T16:33:36.419Z
+eect=NONE
+eent=2026-11-16T14:26:12.445Z
+epochDay=20773
+firstHll=2026-11-16T14:26:12.445Z
+hllFraction=0.03
+hllPeriods [2]
+  [0]
+    end=2026-11-16T14:41:12.445Z
+    start=2026-11-16T14:26:12.445Z
+    twilightOnly=true
+  [1]
+    end=2026-11-17T07:02:35.922Z
+    start=2026-11-17T06:51:12.445Z
+    twilightOnly=true
+illumPercent=44.871743
+lastHll=2026-11-17T07:01:12.445Z
+latDeg=78.2232
+level=LLL
+lonDeg=15.6267
+lowMoonFraction=0
+minLux=0
+moonDownAllSpan=true
+moonEvents [0]
+moonMaxAltDeg=-6.142477
+moonMaxAltTime=2026-11-16T16:41:12.445Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.004365
+peakLuxTime=2026-11-16T14:26:12.445Z
+peakMoonLux=0
+peakMoonLuxTime=2026-11-16T16:46:12.445Z
+phaseName="Waxing Crescent"
+rating=RED
+refTime=2026-11-16T22:44:24.183Z
+sampleHll=len=289 true=96 crc=5f97e24a
+sampleLux=len=289 first=0.9641 last=0.7397 crc=ffd44c52
+sampleMoonAlt=len=289 first=-16.3806 last=-13.8969 crc=161a1667
+sampleMoonVisible=len=289 true=0 crc=7d05a1dc
+sampleStep=300000
+sampleSunAlt=len=289 first=-7.0521 last=-7.2969 crc=172172c9
+shadows:
+  castFraction=0
+  level=NONE
+  longFraction=0
+  segments [1]
+    [0]
+      end=2026-11-17T07:02:35.922Z
+      glare=false
+      kind=NONE
+      moonAzDeg=267.470852
+      start=2026-11-16T14:26:12.445Z
+  terrainFraction=0
+spanEnd=2026-11-17T11:00:00.000Z
+spanStart=2026-11-16T11:00:00.000Z
+sunDownAllSpan=true
+sunUpAllSpan=false
+sunrise=NONE
+sunset=NONE
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T07:02:35.922Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T14:26:12.445Z
+== Longyearbyen Mon 21 DEC 26 | A = UTC+1 (CET), local time at this point
+allNauticalDark=false
+bmat=2026-12-22T06:37:35.226Z
+bmct=NONE
+bmnt=2026-12-22T09:58:45.648Z
+doctrineHllFraction=1
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=2026-12-21T15:13:58.924Z
+eect=NONE
+eent=2026-12-21T11:52:45.810Z
+epochDay=20808
+firstHll=2026-12-21T11:52:45.810Z
+hllFraction=1
+hllPeriods [1]
+  [0]
+    end=2026-12-22T09:58:45.648Z
+    start=2026-12-21T11:52:45.810Z
+    twilightOnly=false
+illumPercent=93.253616
+lastHll=2026-12-22T09:57:45.810Z
+latDeg=78.2232
+level=HLL
+lonDeg=15.6267
+lowMoonFraction=0.642857
+minLux=0.022183
+moonDownAllSpan=false
+moonEvents [0]
+moonMaxAltDeg=35.828595
+moonMaxAltTime=2026-12-21T20:47:45.810Z
+moonUpAllSpan=true
+noNauticalDarkness=false
+peakLux=0.064822
+peakLuxTime=2026-12-21T21:22:45.810Z
+peakMoonLux=0.064822
+peakMoonLuxTime=2026-12-21T21:22:45.810Z
+phaseName="Waxing Gibbous"
+rating=GREEN
+refTime=2026-12-21T22:55:45.729Z
+sampleHll=len=289 true=289 crc=612ac602
+sampleLux=len=289 first=0.0217 last=0.0319 crc=fc99abc4
+sampleMoonAlt=len=289 first=13.4645 last=14.845 crc=2887e602
+sampleMoonVisible=len=289 true=289 crc=612ac602
+sampleStep=300000
+sampleSunAlt=len=289 first=-11.6623 last=-11.6611 crc=1ceb87b5
+shadows:
+  castFraction=1
+  level=MODERATE
+  longFraction=0.327068
+  segments [3]
+    [0]
+      end=2026-12-21T13:32:45.810Z
+      glare=false
+      kind=LONG
+      moonAzDeg=60.930878
+      start=2026-12-21T11:52:45.810Z
+    [1]
+      end=2026-12-22T04:27:45.810Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=185.498186
+      start=2026-12-21T13:32:45.810Z
+    [2]
+      end=2026-12-22T09:58:45.648Z
+      glare=true
+      kind=LONG
+      moonAzDeg=334.155332
+      start=2026-12-22T04:27:45.810Z
+  terrainFraction=0
+spanEnd=2026-12-22T11:00:00.000Z
+spanStart=2026-12-21T11:00:00.000Z
+sunDownAllSpan=true
+sunUpAllSpan=false
+sunrise=NONE
+sunset=NONE
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T09:58:45.648Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T11:52:45.810Z
+== Longyearbyen Sat 13 MAR 27 | A = UTC+1 (CET), local time at this point
+allNauticalDark=false
+bmat=NONE
+bmct=2027-03-14T03:59:04.178Z
+bmnt=2027-03-14T01:36:09.661Z
+doctrineHllFraction=1
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=NONE
+eect=2027-03-13T18:11:30.004Z
+eent=2027-03-13T20:35:03.011Z
+epochDay=20890
+firstHll=2027-03-13T20:35:03.011Z
+hllFraction=1
+hllPeriods [1]
+  [0]
+    end=2027-03-14T01:36:09.661Z
+    start=2027-03-13T20:35:03.011Z
+    twilightOnly=false
+illumPercent=31.265728
+lastHll=2027-03-14T01:35:03.011Z
+latDeg=78.2232
+level=HLL
+lonDeg=15.6267
+lowMoonFraction=1
+minLux=0.002712
+moonDownAllSpan=false
+moonEvents [0]
+moonMaxAltDeg=25.7394
+moonMaxAltTime=2027-03-13T20:35:03.011Z
+moonUpAllSpan=true
+noNauticalDarkness=false
+peakLux=0.008106
+peakLuxTime=2027-03-13T20:35:03.011Z
+peakMoonLux=0.003741
+peakMoonLuxTime=2027-03-13T20:35:03.011Z
+phaseName="Waxing Crescent"
+rating=GREEN
+refTime=2027-03-13T23:05:36.336Z
+sampleHll=len=289 true=289 crc=612ac602
+sampleLux=len=289 first=9196.3057 last=9828.9707 crc=9dcfc6e9
+sampleMoonAlt=len=289 first=28.6242 last=28.5765 crc=93240c7f
+sampleMoonVisible=len=289 true=289 crc=612ac602
+sampleStep=300000
+sampleSunAlt=len=289 first=8.8506 last=9.2453 crc=2eb1e416
+shadows:
+  castFraction=1
+  level=HEAVY
+  longFraction=0.590164
+  segments [2]
+    [0]
+      end=2027-03-13T22:40:03.011Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=279.357212
+      start=2027-03-13T20:35:03.011Z
+    [1]
+      end=2027-03-14T01:36:09.661Z
+      glare=true
+      kind=LONG
+      moonAzDeg=313.540305
+      start=2027-03-13T22:40:03.011Z
+  terrainFraction=0
+spanEnd=2027-03-14T11:00:00.000Z
+spanStart=2027-03-13T11:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T05:40:46.425Z
+sunset=2027-03-13T16:28:47.241Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T01:36:09.661Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-13T20:35:03.011Z
+== Longyearbyen Mon 21 JUN 27 | B = UTC+2 (CEST, daylight saving), local time at this point
+allNauticalDark=false
+bmat=NONE
+bmct=NONE
+bmnt=NONE
+doctrineHllFraction=NaN
+doctrineLevel=NONE
+doctrineRating=NONE
+eeat=NONE
+eect=NONE
+eent=NONE
+epochDay=20990
+firstHll=NONE
+hllFraction=NaN
+hllPeriods [0]
+illumPercent=92.38847
+lastHll=NONE
+latDeg=78.2232
+level=NONE
+lonDeg=15.6267
+lowMoonFraction=NaN
+minLux=NaN
+moonDownAllSpan=true
+moonEvents [0]
+moonMaxAltDeg=NaN
+moonMaxAltTime=NONE
+moonUpAllSpan=false
+noNauticalDarkness=true
+peakLux=NaN
+peakLuxTime=NONE
+peakMoonLux=NaN
+peakMoonLuxTime=NONE
+phaseName="Waning Gibbous"
+rating=NONE
+refTime=2027-06-21T23:00:00.000Z
+sampleHll=len=289 true=289 crc=612ac602
+sampleLux=len=289 first=61744.1914 last=61739.2383 crc=17505a23
+sampleMoonAlt=len=289 first=-33.1354 last=-28.1342 crc=f7e2fe79
+sampleMoonVisible=len=289 true=0 crc=7d05a1dc
+sampleStep=300000
+sampleSunAlt=len=289 first=35.214 last=35.2115 crc=1a01ae7f
+shadows:
+  castFraction=0
+  level=NONE
+  longFraction=0
+  segments [0]
+  terrainFraction=0
+spanEnd=2027-06-22T11:00:00.000Z
+spanStart=2027-06-21T11:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=true
+sunrise=NONE
+sunset=NONE
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=NONE
+windowLabel="EENT–BMNT"
+windowStart=NONE
+== Ushuaia Mon 16 NOV 26 | P = UTC−3 (ART), local time at this point
+allNauticalDark=false
+bmat=NONE
+bmct=2026-11-17T07:26:43.810Z
+bmnt=2026-11-17T06:16:33.136Z
+doctrineHllFraction=0.583333
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=NONE
+eect=2026-11-17T01:08:54.438Z
+eent=2026-11-17T02:19:06.193Z
+epochDay=20773
+firstHll=2026-11-17T02:19:06.193Z
+hllFraction=0.583333
+hllPeriods [2]
+  [0]
+    end=2026-11-17T04:29:06.193Z
+    start=2026-11-17T02:19:06.193Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T06:16:33.136Z
+    start=2026-11-17T06:09:06.193Z
+    twilightOnly=true
+illumPercent=47.101549
+lastHll=2026-11-17T06:14:06.193Z
+latDeg=-54.8019
+level=MIXED
+lonDeg=-68.303
+lowMoonFraction=0.875
+minLux=0.000552
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=244.627499
+    rise=false
+    time=2026-11-17T05:50:48.402Z
+  [1]
+    azimuthDeg=111.605503
+    rise=true
+    time=2026-11-17T15:31:38.958Z
+moonMaxAltDeg=28.760401
+moonMaxAltTime=2026-11-17T02:19:06.193Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.012423
+peakLuxTime=2026-11-17T02:19:06.193Z
+peakMoonLux=0.008058
+peakMoonLuxTime=2026-11-17T02:19:06.193Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:17:49.664Z
+sampleHll=len=289 true=269 crc=3ce43f78
+sampleLux=len=289 first=93386.1406 last=93760.9141 crc=5f5d237f
+sampleMoonAlt=len=289 first=21.0044 last=10.9471 crc=87ffa450
+sampleMoonVisible=len=289 true=173 crc=3e6541cc
+sampleStep=300000
+sampleSunAlt=len=289 first=53.174 last=53.4224 crc=5d5cb5c7
+shadows:
+  castFraction=0.666667
+  level=MODERATE
+  longFraction=0.395833
+  segments [3]
+    [0]
+      end=2026-11-17T03:24:06.193Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=280.127004
+      start=2026-11-17T02:19:06.193Z
+    [1]
+      end=2026-11-17T04:59:06.193Z
+      glare=true
+      kind=LONG
+      moonAzDeg=264.229272
+      start=2026-11-17T03:24:06.193Z
+    [2]
+      end=2026-11-17T06:16:33.136Z
+      glare=false
+      kind=NONE
+      moonAzDeg=247.89003
+      start=2026-11-17T04:59:06.193Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T08:14:05.790Z
+sunset=2026-11-17T00:21:31.304Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T06:16:33.136Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-17T02:19:06.193Z
+== Ushuaia Mon 21 DEC 26 | P = UTC−3 (ART), local time at this point
+allNauticalDark=false
+bmat=NONE
+bmct=2026-12-22T06:54:25.034Z
+bmnt=NONE
+doctrineHllFraction=NaN
+doctrineLevel=NONE
+doctrineRating=NONE
+eeat=NONE
+eect=2026-12-22T02:08:50.245Z
+eent=NONE
+epochDay=20808
+firstHll=NONE
+hllFraction=NaN
+hllPeriods [0]
+illumPercent=94.688589
+lastHll=NONE
+latDeg=-54.8019
+level=NONE
+lonDeg=-68.303
+lowMoonFraction=NaN
+minLux=NaN
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=42.084089
+    rise=true
+    time=2026-12-21T23:08:21.131Z
+  [1]
+    azimuthDeg=319.726599
+    rise=false
+    time=2026-12-22T05:39:50.834Z
+moonMaxAltDeg=NaN
+moonMaxAltTime=NONE
+moonUpAllSpan=false
+noNauticalDarkness=true
+peakLux=NaN
+peakLuxTime=NONE
+peakMoonLux=NaN
+peakMoonLuxTime=NONE
+phaseName="Waxing Gibbous"
+rating=NONE
+refTime=2026-12-22T05:00:00.000Z
+sampleHll=len=289 true=289 crc=612ac602
+sampleLux=len=289 first=100558.1641 last=100575.3125 crc=729305ea
+sampleMoonAlt=len=289 first=-46.3488 last=-55.7906 crc=fd6e46e1
+sampleMoonVisible=len=289 true=78 crc=abe169ee
+sampleStep=300000
+sampleSunAlt=len=289 first=58.1854 last=58.1981 crc=74985b86
+shadows:
+  castFraction=0
+  level=NONE
+  longFraction=0
+  segments [0]
+  terrainFraction=0
+spanEnd=2026-12-22T17:00:00.000Z
+spanStart=2026-12-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T07:51:54.466Z
+sunset=2026-12-22T01:11:20.812Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=NONE
+windowLabel="EENT–BMNT"
+windowStart=NONE
+== Ushuaia Sat 13 MAR 27 | P = UTC−3 (ART), local time at this point
+allNauticalDark=false
+bmat=2027-03-14T08:14:55.961Z
+bmct=2027-03-14T09:45:51.589Z
+bmnt=2027-03-14T09:02:02.469Z
+doctrineHllFraction=0.019231
+doctrineLevel=LLL
+doctrineRating=RED
+eeat=2027-03-14T01:10:59.901Z
+eect=2027-03-13T23:40:12.550Z
+eent=2027-03-14T00:23:57.074Z
+epochDay=20890
+firstHll=2027-03-14T00:23:57.074Z
+hllFraction=0.019231
+hllPeriods [2]
+  [0]
+    end=2027-03-14T00:28:57.074Z
+    start=2027-03-14T00:23:57.074Z
+    twilightOnly=true
+  [1]
+    end=2027-03-14T09:02:02.469Z
+    start=2027-03-14T08:58:57.074Z
+    twilightOnly=true
+illumPercent=33.70214
+lastHll=2027-03-14T08:58:57.074Z
+latDeg=-54.8019
+level=LLL
+lonDeg=-68.303
+lowMoonFraction=0
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=43.324294
+    rise=true
+    time=2027-03-13T17:29:13.553Z
+  [1]
+    azimuthDeg=318.516872
+    rise=false
+    time=2027-03-14T00:09:25.950Z
+moonMaxAltDeg=-2.22415
+moonMaxAltTime=2027-03-14T00:23:57.074Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.004378
+peakLuxTime=2027-03-14T00:23:57.074Z
+peakMoonLux=0.000013
+peakMoonLuxTime=2027-03-14T00:23:57.074Z
+phaseName="Waxing Crescent"
+rating=RED
+refTime=2027-03-14T04:42:59.771Z
+sampleHll=len=289 true=187 crc=cd29011c
+sampleLux=len=289 first=66967.2969 last=66203.0547 crc=53b92c4a
+sampleMoonAlt=len=289 first=-3.6973 last=-12.2273 crc=76182332
+sampleMoonVisible=len=289 true=80 crc=aeca7292
+sampleStep=300000
+sampleSunAlt=len=289 first=37.9008 last=37.5031 crc=241bbe41
+shadows:
+  castFraction=0
+  level=NONE
+  longFraction=0
+  segments [1]
+    [0]
+      end=2027-03-14T09:02:02.469Z
+      glare=false
+      kind=NONE
+      moonAzDeg=268.438545
+      start=2027-03-14T00:23:57.074Z
+  terrainFraction=0
+spanEnd=2027-03-14T17:00:00.000Z
+spanStart=2027-03-13T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T10:22:16.312Z
+sunset=2027-03-13T23:03:52.772Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T09:02:02.469Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-14T00:23:57.074Z
+== Ushuaia Mon 21 JUN 27 | P = UTC−3 (ART), local time at this point
+allNauticalDark=false
+bmat=2027-06-22T10:42:07.431Z
+bmct=2027-06-22T12:13:45.501Z
+bmnt=2027-06-22T11:26:21.984Z
+doctrineHllFraction=0.884848
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-21T22:28:09.284Z
+eect=2027-06-21T20:56:30.810Z
+eent=2027-06-21T21:43:54.566Z
+epochDay=20990
+firstHll=2027-06-21T21:43:54.566Z
+hllFraction=0.884848
+hllPeriods [2]
+  [0]
+    end=2027-06-21T21:48:54.566Z
+    start=2027-06-21T21:43:54.566Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T11:26:21.984Z
+    start=2027-06-21T23:23:54.566Z
+    twilightOnly=false
+illumPercent=91.185879
+lastHll=2027-06-22T11:23:54.566Z
+latDeg=-54.8019
+level=MIXED
+lonDeg=-68.303
+lowMoonFraction=0.278788
+minLux=0.000055
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=127.224658
+    rise=true
+    time=2027-06-21T22:45:42.726Z
+  [1]
+    azimuthDeg=238.172556
+    rise=false
+    time=2027-06-22T15:09:48.802Z
+moonMaxAltDeg=53.82008
+moonMaxAltTime=2027-06-22T07:03:54.566Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.069733
+peakLuxTime=2027-06-22T06:53:54.566Z
+peakMoonLux=0.069733
+peakMoonLuxTime=2027-06-22T06:53:54.566Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T04:35:08.275Z
+sampleHll=len=289 true=270 crc=78fab04c
+sampleLux=len=289 first=13847.002 last=13860.4648 crc=3864f6b0
+sampleMoonAlt=len=289 first=-11.654 last=-12.2729 crc=f13494d2
+sampleMoonVisible=len=289 true=196 crc=1fcdf2f4
+sampleStep=300000
+sampleSunAlt=len=289 first=11.5775 last=11.585 crc=2c3e9774
+shadows:
+  castFraction=0.90303
+  level=MODERATE
+  longFraction=0.181818
+  segments [5]
+    [0]
+      end=2027-06-21T23:03:54.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=132.622055
+      start=2027-06-21T21:43:54.566Z
+    [1]
+      end=2027-06-22T01:33:54.566Z
+      glare=true
+      kind=LONG
+      moonAzDeg=110.123657
+      start=2027-06-21T23:03:54.566Z
+    [2]
+      end=2027-06-22T04:43:54.566Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=76.213141
+      start=2027-06-22T01:33:54.566Z
+    [3]
+      end=2027-06-22T09:28:54.566Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=1.642892
+      start=2027-06-22T04:43:54.566Z
+    [4]
+      end=2027-06-22T11:26:21.984Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=295.918016
+      start=2027-06-22T09:28:54.566Z
+  terrainFraction=0
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T12:58:59.839Z
+sunset=2027-06-21T20:11:16.143Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-22T11:26:21.984Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-21T21:43:54.566Z
+== Open Pacific Mon 16 NOV 26 | W = UTC−10, military time zone at this longitude
+allNauticalDark=false
+bmat=2026-11-17T14:42:04.574Z
+bmct=2026-11-17T15:33:13.477Z
+bmnt=2026-11-17T15:07:35.995Z
+doctrineHllFraction=0.438462
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-17T04:47:50.241Z
+eect=2026-11-17T03:56:43.773Z
+eent=2026-11-17T04:22:19.955Z
+epochDay=20773
+firstHll=2026-11-17T04:22:19.955Z
+hllFraction=0.438462
+hllPeriods [2]
+  [0]
+    end=2026-11-17T09:02:19.955Z
+    start=2026-11-17T04:22:19.955Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T15:07:35.995Z
+    start=2026-11-17T15:07:19.955Z
+    twilightOnly=true
+illumPercent=49.305622
+lastHll=2026-11-17T15:07:19.955Z
+latDeg=10
+level=MIXED
+lonDeg=-150
+lowMoonFraction=0.2
+minLux=0
+moonDownAllSpan=false
+moonEvents [1]
+  [0]
+    azimuthDeg=256.213231
+    rise=false
+    time=2026-11-17T09:49:52.152Z
+moonMaxAltDeg=63.683347
+moonMaxAltTime=2026-11-17T04:22:19.955Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.02274
+peakLuxTime=2026-11-17T04:22:19.955Z
+peakMoonLux=0.018375
+peakMoonLuxTime=2026-11-17T04:22:19.955Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T09:44:57.975Z
+sampleHll=len=289 true=217 crc=a97291bb
+sampleLux=len=289 first=104024.1406 last=103729.1797 crc=c7aea654
+sampleMoonAlt=len=289 first=1.2451 last=-7.9205 crc=c43b91f7
+sampleMoonVisible=len=289 true=142 crc=153a0746
+sampleStep=300000
+sampleSunAlt=len=289 first=60.8508 last=60.6162 crc=01705890
+shadows:
+  castFraction=0.461538
+  level=LIGHT
+  longFraction=0.092308
+  segments [4]
+    [0]
+      end=2026-11-17T06:27:19.955Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=222.720083
+      start=2026-11-17T04:22:19.955Z
+    [1]
+      end=2026-11-17T08:22:19.955Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=245.671059
+      start=2026-11-17T06:27:19.955Z
+    [2]
+      end=2026-11-17T09:22:19.955Z
+      glare=true
+      kind=LONG
+      moonAzDeg=252.832298
+      start=2026-11-17T08:22:19.955Z
+    [3]
+      end=2026-11-17T15:07:35.995Z
+      glare=false
+      kind=NONE
+      moonAzDeg=260.872426
+      start=2026-11-17T09:22:19.955Z
+  terrainFraction=0
+spanEnd=2026-11-17T22:00:00.000Z
+spanStart=2026-11-16T22:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T15:55:23.939Z
+sunset=2026-11-17T03:34:34.611Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T15:07:35.995Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-17T04:22:19.955Z
+== Open Pacific Mon 21 DEC 26 | W = UTC−10, military time zone at this longitude
+allNauticalDark=false
+bmat=2026-12-22T14:57:01.609Z
+bmct=2026-12-22T15:49:38.896Z
+bmnt=2026-12-22T15:23:16.755Z
+doctrineHllFraction=0.930769
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=2026-12-22T05:00:01.399Z
+eect=2026-12-22T04:07:24.038Z
+eent=2026-12-22T04:33:46.216Z
+epochDay=20808
+firstHll=2026-12-22T04:33:46.216Z
+hllFraction=0.930769
+hllPeriods [1]
+  [0]
+    end=2026-12-22T14:38:46.216Z
+    start=2026-12-22T04:33:46.216Z
+    twilightOnly=false
+illumPercent=95.746721
+lastHll=2026-12-22T14:33:46.216Z
+latDeg=10
+level=HLL
+lonDeg=-150
+lowMoonFraction=0.215385
+minLux=0.000054
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=64.138134
+    rise=true
+    time=2026-12-22T01:33:51.197Z
+  [1]
+    azimuthDeg=297.186452
+    rise=false
+    time=2026-12-22T14:46:02.758Z
+moonMaxAltDeg=73.526857
+moonMaxAltTime=2026-12-22T08:08:46.216Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.142796
+peakLuxTime=2026-12-22T08:18:46.216Z
+peakMoonLux=0.142796
+peakMoonLuxTime=2026-12-22T08:18:46.216Z
+phaseName="Waxing Gibbous"
+rating=GREEN
+refTime=2026-12-22T09:58:31.485Z
+sampleHll=len=289 true=279 crc=75c05074
+sampleLux=len=289 first=98323.2812 last=98331.1797 crc=fffa7a8d
+sampleMoonAlt=len=289 first=-42.4354 last=-49.2878 crc=72305a84
+sampleMoonVisible=len=289 true=159 crc=b600a8be
+sampleStep=300000
+sampleSunAlt=len=289 first=56.5597 last=56.5653 crc=8cbf490a
+shadows:
+  castFraction=0.938462
+  level=LIGHT
+  longFraction=0.146154
+  segments [5]
+    [0]
+      end=2026-12-22T05:08:46.216Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=64.095215
+      start=2026-12-22T04:33:46.216Z
+    [1]
+      end=2026-12-22T11:13:46.216Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=0.333468
+      start=2026-12-22T05:08:46.216Z
+    [2]
+      end=2026-12-22T13:08:46.216Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=295.338681
+      start=2026-12-22T11:13:46.216Z
+    [3]
+      end=2026-12-22T14:43:46.216Z
+      glare=true
+      kind=LONG
+      moonAzDeg=295.485084
+      start=2026-12-22T13:08:46.216Z
+    [4]
+      end=2026-12-22T15:23:16.755Z
+      glare=false
+      kind=NONE
+      moonAzDeg=297.758622
+      start=2026-12-22T14:43:46.216Z
+  terrainFraction=0
+spanEnd=2026-12-22T22:00:00.000Z
+spanStart=2026-12-21T22:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T16:12:29.459Z
+sunset=2026-12-22T03:44:33.457Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T15:23:16.755Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-22T04:33:46.216Z
+== Open Pacific Sat 13 MAR 27 | W = UTC−10, military time zone at this longitude
+allNauticalDark=false
+bmat=2027-03-14T14:57:49.380Z
+bmct=2027-03-14T15:46:32.934Z
+bmnt=2027-03-14T15:22:11.075Z
+doctrineHllFraction=0.301587
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-14T05:20:36.630Z
+eect=2027-03-14T04:31:51.904Z
+eent=2027-03-14T04:56:14.404Z
+epochDay=20890
+firstHll=2027-03-14T04:56:14.404Z
+hllFraction=0.301587
+hllPeriods [2]
+  [0]
+    end=2027-03-14T08:01:14.404Z
+    start=2027-03-14T04:56:14.404Z
+    twilightOnly=false
+  [1]
+    end=2027-03-14T15:22:11.075Z
+    start=2027-03-14T15:21:14.404Z
+    twilightOnly=true
+illumPercent=36.108199
+lastHll=2027-03-14T15:21:14.404Z
+latDeg=10
+level=MIXED
+lonDeg=-150
+lowMoonFraction=0.222222
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=296.747269
+    rise=false
+    time=2027-03-14T09:07:53.446Z
+  [1]
+    azimuthDeg=62.415438
+    rise=true
+    time=2027-03-14T20:56:45.293Z
+moonMaxAltDeg=53.187127
+moonMaxAltTime=2027-03-14T04:56:14.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.014413
+peakLuxTime=2027-03-14T04:56:14.404Z
+peakMoonLux=0.010048
+peakMoonLuxTime=2027-03-14T04:56:14.404Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-14T10:09:12.739Z
+sampleHll=len=289 true=201 crc=f0178d77
+sampleLux=len=289 first=119323.7969 last=119568.9219 crc=a8a4413f
+sampleMoonAlt=len=289 first=25.3478 last=12.5644 crc=16d621f5
+sampleMoonVisible=len=289 true=147 crc=d617efe9
+sampleStep=300000
+sampleSunAlt=len=289 first=77.0464 last=77.4469 crc=82fcbf79
+shadows:
+  castFraction=0.333333
+  level=LIGHT
+  longFraction=0.087302
+  segments [4]
+    [0]
+      end=2027-03-14T05:36:14.404Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=299.117261
+      start=2027-03-14T04:56:14.404Z
+    [1]
+      end=2027-03-14T07:31:14.404Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=294.799908
+      start=2027-03-14T05:36:14.404Z
+    [2]
+      end=2027-03-14T08:26:14.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=294.64243
+      start=2027-03-14T07:31:14.404Z
+    [3]
+      end=2027-03-14T15:22:11.075Z
+      glare=false
+      kind=NONE
+      moonAzDeg=310.471881
+      start=2027-03-14T08:26:14.404Z
+  terrainFraction=0
+spanEnd=2027-03-14T22:00:00.000Z
+spanStart=2027-03-13T22:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T16:07:32.278Z
+sunset=2027-03-14T04:10:51.918Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T15:22:11.075Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-14T04:56:14.404Z
+== Open Pacific Mon 21 JUN 27 | W = UTC−10, military time zone at this longitude
+allNauticalDark=false
+bmat=2027-06-22T14:23:04.981Z
+bmct=2027-06-22T15:17:43.612Z
+bmnt=2027-06-22T14:50:37.600Z
+doctrineHllFraction=0.801724
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T05:40:53.127Z
+eect=2027-06-22T04:46:14.459Z
+eent=2027-06-22T05:13:20.490Z
+epochDay=20990
+firstHll=2027-06-22T05:13:20.490Z
+hllFraction=0.801724
+hllPeriods [2]
+  [0]
+    end=2027-06-22T05:18:20.490Z
+    start=2027-06-22T05:13:20.490Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T14:50:37.600Z
+    start=2027-06-22T07:13:20.490Z
+    twilightOnly=false
+illumPercent=89.93634
+lastHll=2027-06-22T14:48:20.490Z
+latDeg=10
+level=MIXED
+lonDeg=-150
+lowMoonFraction=0.241379
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=109.521881
+    rise=true
+    time=2027-06-22T06:48:45.501Z
+  [1]
+    azimuthDeg=252.568727
+    rise=false
+    time=2027-06-22T18:42:37.259Z
+moonMaxAltDeg=61.378906
+moonMaxAltTime=2027-06-22T12:48:20.490Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.072835
+peakLuxTime=2027-06-22T12:38:20.490Z
+peakMoonLux=0.072835
+peakMoonLuxTime=2027-06-22T12:38:20.490Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T10:01:59.045Z
+sampleHll=len=289 true=267 crc=dd2408f7
+sampleLux=len=289 first=119014.3047 last=119016.7891 crc=5ab8358a
+sampleMoonAlt=len=289 first=-55.6248 last=-46.1431 crc=191403a3
+sampleMoonVisible=len=289 true=143 crc=3dde7d26
+sampleStep=300000
+sampleSunAlt=len=289 first=76.5556 last=76.5595 crc=0f581c93
+shadows:
+  castFraction=0.818966
+  level=LIGHT
+  longFraction=0.146552
+  segments [4]
+    [0]
+      end=2027-06-22T06:58:20.490Z
+      glare=false
+      kind=NONE
+      moonAzDeg=108.03796
+      start=2027-06-22T05:13:20.490Z
+    [1]
+      end=2027-06-22T08:23:20.490Z
+      glare=true
+      kind=LONG
+      moonAzDeg=111.897422
+      start=2027-06-22T06:58:20.490Z
+    [2]
+      end=2027-06-22T10:23:20.490Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=120.182947
+      start=2027-06-22T08:23:20.490Z
+    [3]
+      end=2027-06-22T14:50:37.600Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=174.372502
+      start=2027-06-22T10:23:20.490Z
+  terrainFraction=0
+spanEnd=2027-06-22T22:00:00.000Z
+spanStart=2027-06-21T22:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T15:40:47.944Z
+sunset=2027-06-22T04:23:10.108Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-22T14:50:37.600Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T05:13:20.490Z
+== Kabul Mon 16 NOV 26 | D* = UTC+4:30 (AFT), local time at this point
+allNauticalDark=false
+bmat=2026-11-17T00:31:06.603Z
+bmct=2026-11-17T01:31:30.480Z
+bmnt=2026-11-17T01:01:01.861Z
+doctrineHllFraction=0.316901
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T13:45:09.511Z
+eect=2026-11-16T12:44:51.493Z
+eent=2026-11-16T13:15:16.872Z
+epochDay=20773
+firstHll=2026-11-16T13:15:16.872Z
+hllFraction=0.316901
+hllPeriods [2]
+  [0]
+    end=2026-11-16T16:55:16.872Z
+    start=2026-11-16T13:15:16.872Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T01:01:01.861Z
+    start=2026-11-17T01:00:16.872Z
+    twilightOnly=true
+illumPercent=43.436173
+lastHll=2026-11-17T01:00:16.872Z
+latDeg=34.5553
+level=MIXED
+lonDeg=69.2075
+lowMoonFraction=0.274648
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=112.95241
+    rise=true
+    time=2026-11-16T07:30:57.997Z
+  [1]
+    azimuthDeg=249.487021
+    rise=false
+    time=2026-11-16T18:07:20.853Z
+moonMaxAltDeg=36.652236
+moonMaxAltTime=2026-11-16T13:15:16.872Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.012925
+peakLuxTime=2026-11-16T13:15:16.872Z
+peakMoonLux=0.008561
+peakMoonLuxTime=2026-11-16T13:15:16.872Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2026-11-16T19:08:09.366Z
+sampleHll=len=289 true=192 crc=1bb56d4f
+sampleLux=len=289 first=64567.6211 last=64085.6367 crc=6b728467
+sampleMoonAlt=len=289 first=-6.6393 last=-12.5651 crc=8a081b2a
+sampleMoonVisible=len=289 true=127 crc=95429ccd
+sampleStep=300000
+sampleSunAlt=len=289 first=36.6576 last=36.4097 crc=54a8c921
+shadows:
+  castFraction=0.352113
+  level=LIGHT
+  longFraction=0.105634
+  segments [3]
+    [0]
+      end=2026-11-16T16:10:16.872Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=211.463217
+      start=2026-11-16T13:15:16.872Z
+    [1]
+      end=2026-11-16T17:25:16.872Z
+      glare=true
+      kind=LONG
+      moonAzDeg=236.958299
+      start=2026-11-16T16:10:16.872Z
+    [2]
+      end=2026-11-17T01:01:01.861Z
+      glare=false
+      kind=NONE
+      moonAzDeg=274.407404
+      start=2026-11-16T17:25:16.872Z
+  terrainFraction=0
+spanEnd=2026-11-17T07:00:00.000Z
+spanStart=2026-11-16T07:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T01:58:21.771Z
+sunset=2026-11-16T12:18:03.663Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T01:01:01.861Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T13:15:16.872Z
+== Kabul Mon 21 DEC 26 | D* = UTC+4:30 (AFT), local time at this point
+allNauticalDark=false
+bmat=2026-12-22T00:56:09.423Z
+bmct=2026-12-22T01:58:24.628Z
+bmnt=2026-12-22T01:26:53.094Z
+doctrineHllFraction=0.897959
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-12-21T13:46:37.694Z
+eect=2026-12-21T12:44:22.509Z
+eent=2026-12-21T13:15:54.024Z
+epochDay=20808
+firstHll=2026-12-21T13:15:54.024Z
+hllFraction=0.897959
+hllPeriods [2]
+  [0]
+    end=2026-12-22T00:10:54.024Z
+    start=2026-12-21T13:15:54.024Z
+    twilightOnly=false
+  [1]
+    end=2026-12-22T01:26:53.094Z
+    start=2026-12-22T01:25:54.024Z
+    twilightOnly=true
+illumPercent=92.338633
+lastHll=2026-12-22T01:25:54.024Z
+latDeg=34.5553
+level=MIXED
+lonDeg=69.2075
+lowMoonFraction=0.22449
+minLux=0.000006
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=61.550282
+    rise=true
+    time=2026-12-21T09:28:10.438Z
+  [1]
+    azimuthDeg=301.175644
+    rise=false
+    time=2026-12-22T00:27:57.071Z
+moonMaxAltDeg=79.597665
+moonMaxAltTime=2026-12-21T16:55:54.024Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.11715
+peakLuxTime=2026-12-21T17:05:54.024Z
+peakMoonLux=0.11715
+peakMoonLuxTime=2026-12-21T17:05:54.024Z
+phaseName="Waxing Gibbous"
+rating=AMBER
+refTime=2026-12-21T19:21:23.559Z
+sampleHll=len=289 true=274 crc=32a9942c
+sampleLux=len=289 first=54908.8633 last=54886.875 crc=4ac67615
+sampleMoonAlt=len=289 first=-23.4314 last=-26.5958 crc=3f40ed71
+sampleMoonVisible=len=289 true=180 crc=b49fec30
+sampleStep=300000
+sampleSunAlt=len=289 first=31.7916 last=31.7807 crc=5d2c9c37
+shadows:
+  castFraction=0.904762
+  level=LIGHT
+  longFraction=0.142857
+  segments [5]
+    [0]
+      end=2026-12-21T13:30:54.024Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=89.47059
+      start=2026-12-21T13:15:54.024Z
+    [1]
+      end=2026-12-21T20:25:54.024Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=182.414569
+      start=2026-12-21T13:30:54.024Z
+    [2]
+      end=2026-12-21T22:35:54.024Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=279.090977
+      start=2026-12-21T20:25:54.024Z
+    [3]
+      end=2026-12-22T00:20:54.024Z
+      glare=true
+      kind=LONG
+      moonAzDeg=293.156034
+      start=2026-12-21T22:35:54.024Z
+    [4]
+      end=2026-12-22T01:26:53.094Z
+      glare=false
+      kind=NONE
+      moonAzDeg=304.404021
+      start=2026-12-22T00:20:54.024Z
+  terrainFraction=0
+spanEnd=2026-12-22T07:00:00.000Z
+spanStart=2026-12-21T07:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T02:26:25.005Z
+sunset=2026-12-21T12:16:22.131Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T01:26:53.094Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T13:15:54.024Z
+== Kabul Sat 13 MAR 27 | D* = UTC+4:30 (AFT), local time at this point
+allNauticalDark=false
+bmat=2027-03-14T00:12:17.374Z
+bmct=2027-03-14T01:10:48.055Z
+bmnt=2027-03-14T00:41:38.537Z
+doctrineHllFraction=0.266129
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-13T14:52:29.239Z
+eect=2027-03-13T13:53:54.328Z
+eent=2027-03-13T14:23:06.153Z
+epochDay=20890
+firstHll=2027-03-13T14:23:06.153Z
+hllFraction=0.266129
+hllPeriods [1]
+  [0]
+    end=2027-03-13T17:08:06.153Z
+    start=2027-03-13T14:23:06.153Z
+    twilightOnly=false
+illumPercent=29.755954
+lastHll=2027-03-13T17:03:06.153Z
+latDeg=34.5553
+level=MIXED
+lonDeg=69.2075
+lowMoonFraction=0.258065
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=300.556699
+    rise=false
+    time=2027-03-13T18:52:01.187Z
+  [1]
+    azimuthDeg=58.043588
+    rise=true
+    time=2027-03-14T04:43:50.702Z
+moonMaxAltDeg=50.267061
+moonMaxAltTime=2027-03-13T14:23:06.153Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.011051
+peakLuxTime=2027-03-13T14:23:06.153Z
+peakMoonLux=0.006686
+peakMoonLuxTime=2027-03-13T14:23:06.153Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-13T19:32:22.345Z
+sampleHll=len=289 true=199 crc=43affe0a
+sampleLux=len=289 first=91085.8281 last=91707.3906 crc=2c79007b
+sampleMoonAlt=len=289 first=33.8084 last=23.9852 crc=a5107794
+sampleMoonVisible=len=289 true=171 crc=1b5805b6
+sampleStep=300000
+sampleSunAlt=len=289 first=51.677 last=52.0771 crc=870b52be
+shadows:
+  castFraction=0.330645
+  level=LIGHT
+  longFraction=0.080645
+  segments [4]
+    [0]
+      end=2027-03-13T14:53:06.153Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=268.286648
+      start=2027-03-13T14:23:06.153Z
+    [1]
+      end=2027-03-13T16:58:06.153Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=278.645673
+      start=2027-03-13T14:53:06.153Z
+    [2]
+      end=2027-03-13T17:48:06.153Z
+      glare=true
+      kind=LONG
+      moonAzDeg=288.637352
+      start=2027-03-13T16:58:06.153Z
+    [3]
+      end=2027-03-14T00:41:38.537Z
+      glare=false
+      kind=NONE
+      moonAzDeg=323.794117
+      start=2027-03-13T17:48:06.153Z
+  terrainFraction=0
+spanEnd=2027-03-14T07:00:00.000Z
+spanStart=2027-03-13T07:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T01:35:52.687Z
+sunset=2027-03-13T13:28:47.296Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T00:41:38.537Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-13T14:23:06.153Z
+== Kabul Mon 21 JUN 27 | D* = UTC+4:30 (AFT), local time at this point
+allNauticalDark=false
+bmat=2027-06-21T22:24:55.064Z
+bmct=2027-06-21T23:41:26.250Z
+bmnt=2027-06-21T23:05:01.069Z
+doctrineHllFraction=0.840909
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-21T16:25:07.479Z
+eect=2027-06-21T15:08:36.292Z
+eent=2027-06-21T15:45:01.473Z
+epochDay=20990
+firstHll=2027-06-21T15:45:01.473Z
+hllFraction=0.840909
+hllPeriods [2]
+  [0]
+    end=2027-06-21T15:50:01.473Z
+    start=2027-06-21T15:45:01.473Z
+    twilightOnly=true
+  [1]
+    end=2027-06-21T23:05:01.069Z
+    start=2027-06-21T17:00:01.473Z
+    twilightOnly=false
+illumPercent=93.116959
+lastHll=2027-06-21T23:00:01.473Z
+latDeg=34.5553
+level=MIXED
+lonDeg=69.2075
+lowMoonFraction=0.488636
+minLux=0.000046
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=116.381218
+    rise=true
+    time=2027-06-21T16:34:31.371Z
+  [1]
+    azimuthDeg=245.598256
+    rise=false
+    time=2027-06-22T02:52:18.490Z
+moonMaxAltDeg=34.056365
+moonMaxAltTime=2027-06-21T21:45:01.473Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.048581
+peakLuxTime=2027-06-21T21:40:01.473Z
+peakMoonLux=0.048581
+peakMoonLuxTime=2027-06-21T21:40:01.473Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-21T19:25:01.271Z
+sampleHll=len=289 true=275 crc=ac7e07e8
+sampleLux=len=289 first=119676.9219 last=119663.7031 crc=cff9cf6a
+sampleMoonAlt=len=289 first=-59.1013 last=-48.4671 crc=beaa9069
+sampleMoonVisible=len=289 true=124 crc=fbba496f
+sampleStep=300000
+sampleSunAlt=len=289 first=77.6269 last=77.6048 crc=69d0e688
+shadows:
+  castFraction=0.863636
+  level=MODERATE
+  longFraction=0.272727
+  segments [3]
+    [0]
+      end=2027-06-21T16:45:01.473Z
+      glare=false
+      kind=NONE
+      moonAzDeg=113.1377
+      start=2027-06-21T15:45:01.473Z
+    [1]
+      end=2027-06-21T18:45:01.473Z
+      glare=true
+      kind=LONG
+      moonAzDeg=125.979957
+      start=2027-06-21T16:45:01.473Z
+    [2]
+      end=2027-06-21T23:05:01.069Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=166.179451
+      start=2027-06-21T18:45:01.473Z
+  terrainFraction=0
+spanEnd=2027-06-22T07:00:00.000Z
+spanStart=2027-06-21T07:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T00:10:56.642Z
+sunset=2027-06-21T14:39:05.918Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-21T23:05:01.069Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-21T15:45:01.473Z
+== New Delhi Mon 16 NOV 26 | E* = UTC+5:30 (IST), local time at this point
+allNauticalDark=false
+bmat=2026-11-16T23:53:21.973Z
+bmct=2026-11-17T00:50:05.245Z
+bmnt=2026-11-17T00:21:31.231Z
+doctrineHllFraction=0.330935
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T13:18:48.670Z
+eect=2026-11-16T12:22:10.050Z
+eent=2026-11-16T12:50:41.536Z
+epochDay=20773
+firstHll=2026-11-16T12:50:41.536Z
+hllFraction=0.330935
+hllPeriods [2]
+  [0]
+    end=2026-11-16T16:35:41.536Z
+    start=2026-11-16T12:50:41.536Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T00:21:31.231Z
+    start=2026-11-17T00:20:41.536Z
+    twilightOnly=true
+illumPercent=43.224189
+lastHll=2026-11-17T00:20:41.536Z
+latDeg=28.6139
+level=MIXED
+lonDeg=77.209
+lowMoonFraction=0.23741
+minLux=0
+moonDownAllSpan=false
+moonEvents [1]
+  [0]
+    azimuthDeg=250.733445
+    rise=false
+    time=2026-11-16T17:44:33.329Z
+moonMaxAltDeg=42.174782
+moonMaxAltTime=2026-11-16T12:50:41.536Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.014234
+peakLuxTime=2026-11-16T12:50:41.536Z
+peakMoonLux=0.00987
+peakMoonLuxTime=2026-11-16T12:50:41.536Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2026-11-16T18:36:06.383Z
+sampleHll=len=289 true=197 crc=32785614
+sampleLux=len=289 first=75148.5859 last=74712.9453 crc=cf58afac
+sampleMoonAlt=len=289 first=1.8502 last=-4.7028 crc=cd3e19ba
+sampleMoonVisible=len=289 true=129 crc=b2cc8084
+sampleStep=300000
+sampleSunAlt=len=289 first=42.2752 last=42.0363 crc=3ece8b7d
+shadows:
+  castFraction=0.366906
+  level=LIGHT
+  longFraction=0.100719
+  segments [3]
+    [0]
+      end=2026-11-16T15:55:41.536Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=216.850152
+      start=2026-11-16T12:50:41.536Z
+    [1]
+      end=2026-11-16T17:05:41.536Z
+      glare=true
+      kind=LONG
+      moonAzDeg=240.34979
+      start=2026-11-16T15:55:41.536Z
+    [2]
+      end=2026-11-17T00:21:31.231Z
+      glare=false
+      kind=NONE
+      moonAzDeg=270.438863
+      start=2026-11-16T17:05:41.536Z
+  terrainFraction=0
+spanEnd=2026-11-17T07:00:00.000Z
+spanStart=2026-11-16T07:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T01:15:07.076Z
+sunset=2026-11-16T11:57:10.855Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T00:21:31.231Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T12:50:41.536Z
+== New Delhi Mon 21 DEC 26 | E* = UTC+5:30 (IST), local time at this point
+allNauticalDark=false
+bmat=2026-12-22T00:15:38.221Z
+bmct=2026-12-22T01:14:00.773Z
+bmnt=2026-12-22T00:44:32.303Z
+doctrineHllFraction=0.888112
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-12-21T13:23:06.849Z
+eect=2026-12-21T12:24:44.315Z
+eent=2026-12-21T12:54:12.767Z
+epochDay=20808
+firstHll=2026-12-21T12:54:12.767Z
+hllFraction=0.888112
+hllPeriods [2]
+  [0]
+    end=2026-12-21T23:24:12.767Z
+    start=2026-12-21T12:54:12.767Z
+    twilightOnly=false
+  [1]
+    end=2026-12-22T00:44:32.303Z
+    start=2026-12-22T00:44:12.767Z
+    twilightOnly=true
+illumPercent=92.197658
+lastHll=2026-12-22T00:44:12.767Z
+latDeg=28.6139
+level=MIXED
+lonDeg=77.209
+lowMoonFraction=0.20979
+minLux=0.000001
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=63.49225
+    rise=true
+    time=2026-12-21T09:10:05.648Z
+  [1]
+    azimuthDeg=298.952063
+    rise=false
+    time=2026-12-21T23:37:21.841Z
+moonMaxAltDeg=85.551357
+moonMaxAltTime=2026-12-21T16:19:12.767Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.11837
+peakLuxTime=2026-12-21T16:34:12.767Z
+peakMoonLux=0.11837
+peakMoonLuxTime=2026-12-21T16:34:12.767Z
+phaseName="Waxing Gibbous"
+rating=AMBER
+refTime=2026-12-21T18:49:22.535Z
+sampleHll=len=289 true=272 crc=9fdfa4bd
+sampleLux=len=289 first=66935 last=66945.1641 crc=3a089e0c
+sampleMoonAlt=len=289 first=-23.3775 last=-28.7901 crc=fb489b8a
+sampleMoonVisible=len=289 true=173 crc=dbbd40fc
+sampleStep=300000
+sampleSunAlt=len=289 first=37.884 last=37.8893 crc=71f03835
+shadows:
+  castFraction=0.895105
+  level=LIGHT
+  longFraction=0.146853
+  segments [4]
+    [0]
+      end=2026-12-21T19:49:12.767Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=176.106675
+      start=2026-12-21T12:54:12.767Z
+    [1]
+      end=2026-12-21T21:49:12.767Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=282.072198
+      start=2026-12-21T19:49:12.767Z
+    [2]
+      end=2026-12-21T23:34:12.767Z
+      glare=true
+      kind=LONG
+      moonAzDeg=292.675653
+      start=2026-12-21T21:49:12.767Z
+    [3]
+      end=2026-12-22T00:44:32.303Z
+      glare=false
+      kind=NONE
+      moonAzDeg=302.825987
+      start=2026-12-21T23:34:12.767Z
+  terrainFraction=0
+spanEnd=2026-12-22T07:00:00.000Z
+spanStart=2026-12-21T07:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T01:39:59.203Z
+sunset=2026-12-21T11:58:45.887Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T00:44:32.303Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T12:54:12.767Z
+== New Delhi Sat 13 MAR 27 | E* = UTC+5:30 (IST), local time at this point
+allNauticalDark=false
+bmat=2027-03-13T23:44:18.700Z
+bmct=2027-03-14T00:39:04.874Z
+bmnt=2027-03-14T00:11:44.762Z
+doctrineHllFraction=0.256
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-13T14:16:33.337Z
+eect=2027-03-13T13:21:43.883Z
+eent=2027-03-13T13:49:05.790Z
+epochDay=20890
+firstHll=2027-03-13T13:49:05.790Z
+hllFraction=0.256
+hllPeriods [2]
+  [0]
+    end=2027-03-13T16:24:05.790Z
+    start=2027-03-13T13:49:05.790Z
+    twilightOnly=false
+  [1]
+    end=2027-03-14T00:11:44.762Z
+    start=2027-03-14T00:09:05.790Z
+    twilightOnly=true
+illumPercent=29.531851
+lastHll=2027-03-14T00:09:05.790Z
+latDeg=28.6139
+level=MIXED
+lonDeg=77.209
+lowMoonFraction=0.24
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=298.380971
+    rise=false
+    time=2027-03-13T18:02:02.432Z
+  [1]
+    azimuthDeg=60.242809
+    rise=true
+    time=2027-03-14T04:27:57.236Z
+moonMaxAltDeg=50.358784
+moonMaxAltTime=2027-03-13T13:49:05.790Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.010963
+peakLuxTime=2027-03-13T13:49:05.790Z
+peakMoonLux=0.006598
+peakMoonLuxTime=2027-03-13T13:49:05.790Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-13T19:00:25.276Z
+sampleHll=len=289 true=196 crc=d7a6039e
+sampleLux=len=289 first=100845.4375 last=101371.2891 crc=043091c5
+sampleMoonAlt=len=289 first=39.9773 last=29.0125 crc=1110171e
+sampleMoonVisible=len=289 true=164 crc=752c268b
+sampleStep=300000
+sampleSunAlt=len=289 first=58.3992 last=58.7938 crc=26a02cc0
+shadows:
+  castFraction=0.312
+  level=LIGHT
+  longFraction=0.072
+  segments [4]
+    [0]
+      end=2027-03-13T14:19:05.790Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=274.904369
+      start=2027-03-13T13:49:05.790Z
+    [1]
+      end=2027-03-13T16:19:05.790Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=281.797821
+      start=2027-03-13T14:19:05.790Z
+    [2]
+      end=2027-03-13T17:04:05.790Z
+      glare=true
+      kind=LONG
+      moonAzDeg=289.614627
+      start=2027-03-13T16:19:05.790Z
+    [3]
+      end=2027-03-14T00:11:44.762Z
+      glare=false
+      kind=NONE
+      moonAzDeg=321.140413
+      start=2027-03-13T17:04:05.790Z
+  terrainFraction=0
+spanEnd=2027-03-14T07:00:00.000Z
+spanStart=2027-03-13T07:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T01:02:36.747Z
+sunset=2027-03-13T12:58:10.199Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T00:11:44.762Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-13T13:49:05.790Z
+== New Delhi Mon 21 JUN 27 | E* = UTC+5:30 (IST), local time at this point
+allNauticalDark=false
+bmat=2027-06-21T22:19:43.895Z
+bmct=2027-06-21T23:27:06.515Z
+bmnt=2027-06-21T22:54:27.964Z
+doctrineHllFraction=0.845361
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-21T15:26:17.315Z
+eect=2027-06-21T14:18:54.694Z
+eent=2027-06-21T14:51:33.246Z
+epochDay=20990
+firstHll=2027-06-21T14:51:33.246Z
+hllFraction=0.845361
+hllPeriods [2]
+  [0]
+    end=2027-06-21T14:56:33.246Z
+    start=2027-06-21T14:51:33.246Z
+    twilightOnly=true
+  [1]
+    end=2027-06-21T22:54:27.964Z
+    start=2027-06-21T16:11:33.246Z
+    twilightOnly=false
+illumPercent=93.22252
+lastHll=2027-06-21T22:51:33.246Z
+latDeg=28.6139
+level=MIXED
+lonDeg=77.209
+lowMoonFraction=0.360825
+minLux=0.000007
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=114.757652
+    rise=true
+    time=2027-06-21T15:48:03.754Z
+  [1]
+    azimuthDeg=247.141668
+    rise=false
+    time=2027-06-22T02:31:43.097Z
+moonMaxAltDeg=39.969684
+moonMaxAltTime=2027-06-21T21:11:33.246Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.058284
+peakLuxTime=2027-06-21T21:01:33.246Z
+peakMoonLux=0.058284
+peakMoonLuxTime=2027-06-21T21:01:33.246Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-21T18:53:00.605Z
+sampleHll=len=289 true=275 crc=92f04fc6
+sampleLux=len=289 first=122799.7109 last=122803.5547 crc=ad7f9d64
+sampleMoonAlt=len=289 first=-66.8366 last=-56.0202 crc=cf016289
+sampleMoonVisible=len=289 true=129 crc=46bad31d
+sampleStep=300000
+sampleSunAlt=len=289 first=84.5833 last=84.5962 crc=6fc5db6c
+shadows:
+  castFraction=0.865979
+  level=MODERATE
+  longFraction=0.226804
+  segments [3]
+    [0]
+      end=2027-06-21T15:56:33.246Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.833419
+      start=2027-06-21T14:51:33.246Z
+    [1]
+      end=2027-06-21T17:46:33.246Z
+      glare=true
+      kind=LONG
+      moonAzDeg=122.033325
+      start=2027-06-21T15:56:33.246Z
+    [2]
+      end=2027-06-21T22:54:27.964Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.994448
+      start=2027-06-21T17:46:33.246Z
+  terrainFraction=0
+spanEnd=2027-06-22T07:00:00.000Z
+spanStart=2027-06-21T07:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-21T23:54:04.105Z
+sunset=2027-06-21T13:51:57.103Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-21T22:54:27.964Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-21T14:51:33.246Z
+== Kathmandu Mon 16 NOV 26 | E* = UTC+5:45 (NPT), local time at this point
+allNauticalDark=false
+bmat=2026-11-16T23:20:00.264Z
+bmct=2026-11-17T00:16:15.923Z
+bmnt=2026-11-16T23:47:56.265Z
+doctrineHllFraction=0.326087
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T12:47:14.077Z
+eect=2026-11-16T11:51:02.941Z
+eent=2026-11-16T12:19:20.128Z
+epochDay=20773
+firstHll=2026-11-16T12:19:20.128Z
+hllFraction=0.326087
+hllPeriods [1]
+  [0]
+    end=2026-11-16T16:04:20.128Z
+    start=2026-11-16T12:19:20.128Z
+    twilightOnly=false
+illumPercent=43.009641
+lastHll=2026-11-16T15:59:20.128Z
+latDeg=27.7172
+level=MIXED
+lonDeg=85.324
+lowMoonFraction=0.23913
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.528418
+    rise=true
+    time=2026-11-16T06:11:42.053Z
+  [1]
+    azimuthDeg=250.784771
+    rise=false
+    time=2026-11-16T17:12:19.095Z
+moonMaxAltDeg=42.868259
+moonMaxAltTime=2026-11-16T12:19:20.128Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.014308
+peakLuxTime=2026-11-16T12:19:20.128Z
+peakMoonLux=0.009944
+peakMoonLuxTime=2026-11-16T12:19:20.128Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2026-11-16T18:03:38.196Z
+sampleHll=len=289 true=197 crc=539f8237
+sampleLux=len=289 first=77416 last=76972.6016 crc=604f543f
+sampleMoonAlt=len=289 first=-3.1766 last=-10.1347 crc=26ad0aa5
+sampleMoonVisible=len=289 true=132 crc=f12ce81d
+sampleStep=300000
+sampleSunAlt=len=289 first=43.5317 last=43.2843 crc=850844a4
+shadows:
+  castFraction=0.369565
+  level=LIGHT
+  longFraction=0.101449
+  segments [3]
+    [0]
+      end=2026-11-16T15:24:20.128Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=217.660181
+      start=2026-11-16T12:19:20.128Z
+    [1]
+      end=2026-11-16T16:34:20.128Z
+      glare=true
+      kind=LONG
+      moonAzDeg=240.780311
+      start=2026-11-16T15:24:20.128Z
+    [2]
+      end=2026-11-16T23:47:56.265Z
+      glare=false
+      kind=NONE
+      moonAzDeg=269.893448
+      start=2026-11-16T16:34:20.128Z
+  terrainFraction=0
+spanEnd=2026-11-17T06:00:00.000Z
+spanStart=2026-11-16T06:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T00:41:04.058Z
+sunset=2026-11-16T11:26:17.352Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-16T23:47:56.265Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T12:19:20.128Z
+== Kathmandu Mon 21 DEC 26 | E* = UTC+5:45 (NPT), local time at this point
+allNauticalDark=false
+bmat=2026-12-21T23:41:53.038Z
+bmct=2026-12-22T00:39:46.751Z
+bmnt=2026-12-22T00:10:33.553Z
+doctrineHllFraction=0.880282
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-12-21T12:51:55.492Z
+eect=2026-12-21T11:54:01.799Z
+eent=2026-12-21T12:23:14.979Z
+epochDay=20808
+firstHll=2026-12-21T12:23:14.979Z
+hllFraction=0.880282
+hllPeriods [2]
+  [0]
+    end=2026-12-21T22:43:14.979Z
+    start=2026-12-21T12:23:14.979Z
+    twilightOnly=false
+  [1]
+    end=2026-12-22T00:10:33.553Z
+    start=2026-12-22T00:08:14.979Z
+    twilightOnly=true
+illumPercent=92.053557
+lastHll=2026-12-22T00:08:14.979Z
+latDeg=27.7172
+level=MIXED
+lonDeg=85.324
+lowMoonFraction=0.211268
+minLux=0.000001
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=63.826699
+    rise=true
+    time=2026-12-21T08:38:37.207Z
+  [1]
+    azimuthDeg=298.6023
+    rise=false
+    time=2026-12-21T23:00:56.496Z
+moonMaxAltDeg=86.381861
+moonMaxAltTime=2026-12-21T15:48:14.979Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.117585
+peakLuxTime=2026-12-21T15:58:14.979Z
+peakMoonLux=0.117585
+peakMoonLuxTime=2026-12-21T15:58:14.979Z
+phaseName="Waxing Gibbous"
+rating=AMBER
+refTime=2026-12-21T18:16:54.266Z
+sampleHll=len=289 true=272 crc=55fd349a
+sampleLux=len=289 first=68472.8203 last=68453 crc=d54a8825
+sampleMoonAlt=len=289 first=-27.9199 last=-32.2669 crc=fb5ae2eb
+sampleMoonVisible=len=289 true=173 crc=4b66f3f0
+sampleStep=300000
+sampleSunAlt=len=289 first=38.6892 last=38.6788 crc=6b729cc4
+shadows:
+  castFraction=0.894366
+  level=LIGHT
+  longFraction=0.140845
+  segments [4]
+    [0]
+      end=2026-12-21T19:18:14.979Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=185.372058
+      start=2026-12-21T12:23:14.979Z
+    [1]
+      end=2026-12-21T21:18:14.979Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=282.817339
+      start=2026-12-21T19:18:14.979Z
+    [2]
+      end=2026-12-21T22:58:14.979Z
+      glare=true
+      kind=LONG
+      moonAzDeg=292.565155
+      start=2026-12-21T21:18:14.979Z
+    [3]
+      end=2026-12-22T00:10:33.553Z
+      glare=false
+      kind=NONE
+      moonAzDeg=302.431511
+      start=2026-12-21T22:58:14.979Z
+  terrainFraction=0
+spanEnd=2026-12-22T06:00:00.000Z
+spanStart=2026-12-21T06:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T01:05:30.128Z
+sunset=2026-12-21T11:28:18.439Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T00:10:33.553Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T12:23:14.979Z
+== Kathmandu Sat 13 MAR 27 | E* = UTC+5:45 (NPT), local time at this point
+allNauticalDark=false
+bmat=2027-03-13T23:12:21.493Z
+bmct=2027-03-14T00:06:39.398Z
+bmnt=2027-03-13T23:39:33.091Z
+doctrineHllFraction=0.24
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-13T13:43:36.859Z
+eect=2027-03-13T12:49:15.788Z
+eent=2027-03-13T13:16:23.816Z
+epochDay=20890
+firstHll=2027-03-13T13:16:23.816Z
+hllFraction=0.24
+hllPeriods [1]
+  [0]
+    end=2027-03-13T15:46:23.816Z
+    start=2027-03-13T13:16:23.816Z
+    twilightOnly=false
+illumPercent=29.304851
+lastHll=2027-03-13T15:41:23.816Z
+latDeg=27.7172
+level=MIXED
+lonDeg=85.324
+lowMoonFraction=0.24
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=298.037174
+    rise=false
+    time=2027-03-13T17:25:49.208Z
+  [1]
+    azimuthDeg=60.57356
+    rise=true
+    time=2027-03-14T03:56:43.517Z
+moonMaxAltDeg=50.048313
+moonMaxAltTime=2027-03-13T13:16:23.816Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.010832
+peakLuxTime=2027-03-13T13:16:23.816Z
+peakMoonLux=0.006468
+peakMoonLuxTime=2027-03-13T13:16:23.816Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-13T18:27:58.453Z
+sampleHll=len=289 true=195 crc=dace4d3d
+sampleLux=len=289 first=101024.9375 last=101555.8125 crc=b5ec7c3a
+sampleMoonAlt=len=289 first=34.2162 last=23.3638 crc=b818cd83
+sampleMoonVisible=len=289 true=163 crc=7cbc0313
+sampleStep=300000
+sampleSunAlt=len=289 first=58.5335 last=58.9333 crc=64e93765
+shadows:
+  castFraction=0.304
+  level=LIGHT
+  longFraction=0.072
+  segments [4]
+    [0]
+      end=2027-03-13T13:41:23.816Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=275.906669
+      start=2027-03-13T13:16:23.816Z
+    [1]
+      end=2027-03-13T15:41:23.816Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=281.949764
+      start=2027-03-13T13:41:23.816Z
+    [2]
+      end=2027-03-13T16:26:23.816Z
+      glare=true
+      kind=LONG
+      moonAzDeg=289.416424
+      start=2027-03-13T15:41:23.816Z
+    [3]
+      end=2027-03-13T23:39:33.091Z
+      glare=false
+      kind=NONE
+      moonAzDeg=321.034513
+      start=2027-03-13T16:26:23.816Z
+  terrainFraction=0
+spanEnd=2027-03-14T06:00:00.000Z
+spanStart=2027-03-13T06:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T00:29:59.532Z
+sunset=2027-03-13T12:25:53.915Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-13T23:39:33.091Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-13T13:16:23.816Z
+== Kathmandu Mon 21 JUN 27 | E* = UTC+5:45 (NPT), local time at this point
+allNauticalDark=false
+bmat=2027-06-21T21:50:43.935Z
+bmct=2027-06-21T22:57:03.348Z
+bmnt=2027-06-21T22:24:51.694Z
+doctrineHllFraction=0.846939
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-21T14:50:21.486Z
+eect=2027-06-21T13:44:02.074Z
+eent=2027-06-21T14:16:13.726Z
+epochDay=20990
+firstHll=2027-06-21T14:16:13.726Z
+hllFraction=0.846939
+hllPeriods [2]
+  [0]
+    end=2027-06-21T14:21:13.726Z
+    start=2027-06-21T14:16:13.726Z
+    twilightOnly=true
+  [1]
+    end=2027-06-21T22:24:51.694Z
+    start=2027-06-21T15:36:13.726Z
+    twilightOnly=false
+illumPercent=93.3288
+lastHll=2027-06-21T22:21:13.726Z
+latDeg=27.7172
+level=MIXED
+lonDeg=85.324
+lowMoonFraction=0.357143
+minLux=0.000007
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=114.633274
+    rise=true
+    time=2027-06-21T15:12:50.955Z
+  [1]
+    azimuthDeg=247.247043
+    rise=false
+    time=2027-06-22T01:59:47.392Z
+moonMaxAltDeg=40.791179
+moonMaxAltTime=2027-06-21T20:36:13.726Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.059914
+peakLuxTime=2027-06-21T20:31:13.726Z
+peakMoonLux=0.059914
+peakMoonLuxTime=2027-06-21T20:31:13.726Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-21T18:20:32.710Z
+sampleHll=len=289 true=274 crc=c1f7e495
+sampleLux=len=289 first=122522.0391 last=122509.5859 crc=4ef4326d
+sampleMoonAlt=len=289 first=-61.416 last=-50.5797 crc=47e5b4e2
+sampleMoonVisible=len=289 true=129 crc=ea0b5a4a
+sampleStep=300000
+sampleSunAlt=len=289 first=83.7126 last=83.6758 crc=0a1df3c4
+shadows:
+  castFraction=0.867347
+  level=MODERATE
+  longFraction=0.214286
+  segments [3]
+    [0]
+      end=2027-06-21T15:21:13.726Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.787797
+      start=2027-06-21T14:16:13.726Z
+    [1]
+      end=2027-06-21T17:06:13.726Z
+      glare=true
+      kind=LONG
+      moonAzDeg=121.703979
+      start=2027-06-21T15:21:13.726Z
+    [2]
+      end=2027-06-21T22:24:51.694Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.307722
+      start=2027-06-21T17:06:13.726Z
+  terrainFraction=0
+spanEnd=2027-06-22T06:00:00.000Z
+spanStart=2027-06-21T06:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-21T23:23:42.335Z
+sunset=2027-06-21T13:17:23.068Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-21T22:24:51.694Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-21T14:16:13.726Z
+== St. John's NL Mon 16 NOV 26 | P* = UTC−3:30 (NST), local time at this point
+allNauticalDark=false
+bmat=2026-11-17T08:51:07.335Z
+bmct=2026-11-17T10:05:04.696Z
+bmnt=2026-11-17T09:27:31.710Z
+doctrineHllFraction=0.295302
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T21:40:50.179Z
+eect=2026-11-16T20:27:03.604Z
+eent=2026-11-16T21:04:30.455Z
+epochDay=20773
+firstHll=2026-11-16T21:04:30.455Z
+hllFraction=0.295302
+hllPeriods [2]
+  [0]
+    end=2026-11-17T00:39:30.455Z
+    start=2026-11-16T21:04:30.455Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T09:27:31.710Z
+    start=2026-11-17T09:24:30.455Z
+    twilightOnly=true
+illumPercent=46.686821
+lastHll=2026-11-17T09:24:30.455Z
+latDeg=47.5615
+level=MIXED
+lonDeg=-52.7126
+lowMoonFraction=0.402685
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.887745
+    rise=true
+    time=2026-11-16T16:19:09.232Z
+  [1]
+    azimuthDeg=247.10994
+    rise=false
+    time=2026-11-17T02:07:55.899Z
+moonMaxAltDeg=25.494447
+moonMaxAltTime=2026-11-16T21:14:30.455Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.010717
+peakLuxTime=2026-11-16T21:04:30.455Z
+peakMoonLux=0.006383
+peakMoonLuxTime=2026-11-16T21:19:30.455Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T03:16:01.082Z
+sampleHll=len=289 true=184 crc=38419048
+sampleLux=len=289 first=36431.1523 last=35939.9453 crc=92e0cc58
+sampleMoonAlt=len=289 first=-3.7196 last=-6.8607 crc=c010bebd
+sampleMoonVisible=len=289 true=118 crc=c3a89485
+sampleStep=300000
+sampleSunAlt=len=289 first=22.8481 last=22.6127 crc=0b2a64fc
+shadows:
+  castFraction=0.342282
+  level=MODERATE
+  longFraction=0.161074
+  segments [3]
+    [0]
+      end=2026-11-16T23:19:30.455Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=195.712508
+      start=2026-11-16T21:04:30.455Z
+    [1]
+      end=2026-11-17T01:19:30.455Z
+      glare=true
+      kind=LONG
+      moonAzDeg=225.002581
+      start=2026-11-16T23:19:30.455Z
+    [2]
+      end=2026-11-17T09:27:31.710Z
+      glare=false
+      kind=NONE
+      moonAzDeg=281.941174
+      start=2026-11-17T01:19:30.455Z
+  terrainFraction=0
+spanEnd=2026-11-17T16:00:00.000Z
+spanStart=2026-11-16T16:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T10:38:52.058Z
+sunset=2026-11-16T19:53:23.310Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T09:27:31.710Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T21:04:30.455Z
+== St. John's NL Mon 21 DEC 26 | P* = UTC−3:30 (NST), local time at this point
+allNauticalDark=false
+bmat=2026-12-22T09:23:37.775Z
+bmct=2026-12-22T10:40:29.158Z
+bmnt=2026-12-22T10:01:10.228Z
+doctrineHllFraction=0.968153
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=2026-12-21T21:34:50.889Z
+eect=2026-12-21T20:17:59.378Z
+eent=2026-12-21T20:57:18.363Z
+epochDay=20808
+firstHll=2026-12-21T20:57:18.363Z
+hllFraction=0.968153
+hllPeriods [2]
+  [0]
+    end=2026-12-22T09:32:18.363Z
+    start=2026-12-21T20:57:18.363Z
+    twilightOnly=false
+  [1]
+    end=2026-12-22T10:01:10.228Z
+    start=2026-12-22T09:57:18.363Z
+    twilightOnly=true
+illumPercent=94.345512
+lastHll=2026-12-22T09:57:18.363Z
+latDeg=47.5615
+level=HLL
+lonDeg=-52.7126
+lowMoonFraction=0.261146
+minLux=0.001368
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=52.547317
+    rise=true
+    time=2026-12-21T17:04:33.494Z
+  [1]
+    azimuthDeg=310.897986
+    rise=false
+    time=2026-12-22T09:54:30.638Z
+moonMaxAltDeg=67.508066
+moonMaxAltTime=2026-12-22T01:22:18.363Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.122853
+peakLuxTime=2026-12-22T01:42:18.363Z
+peakMoonLux=0.122853
+peakMoonLuxTime=2026-12-22T01:42:18.363Z
+phaseName="Waxing Gibbous"
+rating=GREEN
+refTime=2026-12-22T03:29:14.295Z
+sampleHll=len=289 true=284 crc=c83518c5
+sampleLux=len=289 first=27736.0781 last=27763.2539 crc=e91b2fc0
+sampleMoonAlt=len=289 first=-8.5534 last=-11.8618 crc=86b1102d
+sampleMoonVisible=len=289 true=202 crc=5681ead1
+sampleStep=300000
+sampleSunAlt=len=289 first=18.6587 last=18.672 crc=27d6ebde
+shadows:
+  castFraction=0.980892
+  level=MODERATE
+  longFraction=0.178344
+  segments [4]
+    [0]
+      end=2026-12-21T22:02:18.363Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=96.462716
+      start=2026-12-21T20:57:18.363Z
+    [1]
+      end=2026-12-22T04:52:18.363Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=179.744631
+      start=2026-12-21T22:02:18.363Z
+    [2]
+      end=2026-12-22T07:27:18.363Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=273.321427
+      start=2026-12-22T04:52:18.363Z
+    [3]
+      end=2026-12-22T10:01:10.228Z
+      glare=true
+      kind=LONG
+      moonAzDeg=296.968058
+      start=2026-12-22T07:27:18.363Z
+  terrainFraction=0
+spanEnd=2026-12-22T16:00:00.000Z
+spanStart=2026-12-21T16:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T11:16:31.890Z
+sunset=2026-12-21T19:41:56.554Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T10:01:10.228Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T20:57:18.363Z
+== St. John's NL Sat 13 MAR 27 | P* = UTC−3:30 (NST), local time at this point
+allNauticalDark=false
+bmat=2027-03-14T08:03:31.257Z
+bmct=2027-03-14T09:15:43.990Z
+bmnt=2027-03-14T08:39:59.587Z
+doctrineHllFraction=0.371901
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-13T23:16:11.400Z
+eect=2027-03-13T22:03:51.124Z
+eent=2027-03-13T22:39:39.683Z
+epochDay=20890
+firstHll=2027-03-13T22:39:39.683Z
+hllFraction=0.371901
+hllPeriods [2]
+  [0]
+    end=2027-03-14T02:19:39.683Z
+    start=2027-03-13T22:39:39.683Z
+    twilightOnly=false
+  [1]
+    end=2027-03-14T08:39:59.587Z
+    start=2027-03-14T08:39:39.683Z
+    twilightOnly=true
+illumPercent=33.241764
+lastHll=2027-03-14T08:39:39.683Z
+latDeg=47.5615
+level=MIXED
+lonDeg=-52.7126
+lowMoonFraction=0.330579
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=310.108888
+    rise=false
+    time=2027-03-14T04:14:57.536Z
+  [1]
+    azimuthDeg=48.651045
+    rise=true
+    time=2027-03-14T12:15:07.919Z
+moonMaxAltDeg=50.126999
+moonMaxAltTime=2027-03-13T22:39:39.683Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.012582
+peakLuxTime=2027-03-13T22:39:39.683Z
+peakMoonLux=0.008218
+peakMoonLuxTime=2027-03-13T22:39:39.683Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-14T03:39:49.635Z
+sampleHll=len=289 true=213 crc=550514df
+sampleLux=len=289 first=69848.5312 last=70578.8516 crc=bcf05bfe
+sampleMoonAlt=len=289 first=40.4892 last=32.5375 crc=4194750f
+sampleMoonVisible=len=289 true=192 crc=eb3115c2
+sampleStep=300000
+sampleSunAlt=len=289 first=39.4157 last=39.8038 crc=78bb7ded
+shadows:
+  castFraction=0.438017
+  level=LIGHT
+  longFraction=0.123967
+  segments [4]
+    [0]
+      end=2027-03-13T23:14:39.683Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=253.829456
+      start=2027-03-13T22:39:39.683Z
+    [1]
+      end=2027-03-14T01:49:39.683Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=272.540536
+      start=2027-03-13T23:14:39.683Z
+    [2]
+      end=2027-03-14T03:04:39.683Z
+      glare=true
+      kind=LONG
+      moonAzDeg=291.517717
+      start=2027-03-14T01:49:39.683Z
+    [3]
+      end=2027-03-14T08:39:59.587Z
+      glare=false
+      kind=NONE
+      moonAzDeg=328.054386
+      start=2027-03-14T03:04:39.683Z
+  terrainFraction=0
+spanEnd=2027-03-14T16:00:00.000Z
+spanStart=2027-03-13T16:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T09:46:19.769Z
+sunset=2027-03-13T21:33:10.895Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T08:39:59.587Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-13T22:39:39.683Z
+== St. John's NL Mon 21 JUN 27 | O* = UTC−2:30 (NDT, daylight saving), local time at this point
+allNauticalDark=false
+bmat=2027-06-22T04:25:57.503Z
+bmct=2027-06-22T06:52:46.103Z
+bmnt=2027-06-22T05:56:27.220Z
+doctrineHllFraction=0.844828
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:39:35.856Z
+eect=2027-06-22T00:12:47.275Z
+eent=2027-06-22T01:09:06.138Z
+epochDay=20990
+firstHll=2027-06-22T01:09:06.138Z
+hllFraction=0.844828
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:19:06.138Z
+    start=2027-06-22T01:09:06.138Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T05:56:27.220Z
+    start=2027-06-22T02:04:06.138Z
+    twilightOnly=false
+illumPercent=91.415743
+lastHll=2027-06-22T05:54:06.138Z
+latDeg=47.5615
+level=MIXED
+lonDeg=-52.7126
+lowMoonFraction=0.896552
+minLux=0.000924
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=120.657331
+    rise=true
+    time=2027-06-22T01:30:15.517Z
+  [1]
+    azimuthDeg=241.786062
+    rise=false
+    time=2027-06-22T10:45:35.732Z
+moonMaxAltDeg=22.229024
+moonMaxAltTime=2027-06-22T05:54:06.138Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.029716
+peakLuxTime=2027-06-22T05:54:06.138Z
+peakMoonLux=0.026272
+peakMoonLuxTime=2027-06-22T05:54:06.138Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T03:32:46.679Z
+sampleHll=len=289 true=280 crc=39de21e1
+sampleLux=len=289 first=109201.8281 last=109207.9609 crc=4f17172d
+sampleMoonAlt=len=289 first=-57.8152 last=-48.9962 crc=36a7145f
+sampleMoonVisible=len=289 true=111 crc=72346edb
+sampleStep=300000
+sampleSunAlt=len=289 first=65.2666 last=65.2722 crc=68eadc54
+shadows:
+  castFraction=0.87931
+  level=HEAVY
+  longFraction=0.637931
+  segments [3]
+    [0]
+      end=2027-06-22T01:44:06.138Z
+      glare=false
+      kind=NONE
+      moonAzDeg=119.569213
+      start=2027-06-22T01:09:06.138Z
+    [1]
+      end=2027-06-22T04:49:06.138Z
+      glare=true
+      kind=LONG
+      moonAzDeg=140.511513
+      start=2027-06-22T01:44:06.138Z
+    [2]
+      end=2027-06-22T05:56:27.220Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=168.953522
+      start=2027-06-22T04:49:06.138Z
+  terrainFraction=0
+spanEnd=2027-06-22T16:00:00.000Z
+spanStart=2027-06-21T16:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T07:33:27.264Z
+sunset=2027-06-21T23:32:06.112Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-22T05:56:27.220Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:09:06.138Z
+== Phoenix Mon 16 NOV 26 | T = UTC−7 (MST), local time at this point
+allNauticalDark=false
+bmat=2026-11-17T12:35:35.256Z
+bmct=2026-11-17T13:35:15.077Z
+bmnt=2026-11-17T13:05:09.218Z
+doctrineHllFraction=0.368794
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-17T01:51:06.566Z
+eect=2026-11-17T00:51:32.330Z
+eent=2026-11-17T01:21:35.130Z
+epochDay=20773
+firstHll=2026-11-17T01:21:35.130Z
+hllFraction=0.368794
+hllPeriods [1]
+  [0]
+    end=2026-11-17T05:41:35.130Z
+    start=2026-11-17T01:21:35.130Z
+    twilightOnly=false
+illumPercent=48.282459
+lastHll=2026-11-17T05:36:35.130Z
+latDeg=33.4484
+level=MIXED
+lonDeg=-112.074
+lowMoonFraction=0.255319
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=109.834337
+    rise=true
+    time=2026-11-16T19:49:02.550Z
+  [1]
+    azimuthDeg=252.831143
+    rise=false
+    time=2026-11-17T06:43:55.792Z
+moonMaxAltDeg=40.528956
+moonMaxAltTime=2026-11-17T01:21:35.130Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.016077
+peakLuxTime=2026-11-17T01:21:35.130Z
+peakMoonLux=0.011715
+peakMoonLuxTime=2026-11-17T01:26:35.130Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T07:13:22.174Z
+sampleHll=len=289 true=201 crc=15a2c3f5
+sampleLux=len=289 first=66351.2656 last=65877.4062 crc=55b0d06c
+sampleMoonAlt=len=289 first=-10.3949 last=-16.4041 crc=10b4b2e6
+sampleMoonVisible=len=289 true=131 crc=8e599110
+sampleStep=300000
+sampleSunAlt=len=289 first=37.5801 last=37.3342 crc=851febf6
+shadows:
+  castFraction=0.404255
+  level=MODERATE
+  longFraction=0.106383
+  segments [3]
+    [0]
+      end=2026-11-17T04:51:35.130Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=211.696953
+      start=2026-11-17T01:21:35.130Z
+    [1]
+      end=2026-11-17T06:06:35.130Z
+      glare=true
+      kind=LONG
+      moonAzDeg=241.429129
+      start=2026-11-17T04:51:35.130Z
+    [2]
+      end=2026-11-17T13:05:09.218Z
+      glare=false
+      kind=NONE
+      moonAzDeg=275.413464
+      start=2026-11-17T06:06:35.130Z
+  terrainFraction=0
+spanEnd=2026-11-17T19:00:00.000Z
+spanStart=2026-11-16T19:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T14:01:44.780Z
+sunset=2026-11-17T00:25:05.886Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T13:05:09.218Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-17T01:21:35.130Z
+== Phoenix Mon 21 DEC 26 | T = UTC−7 (MST), local time at this point
+allNauticalDark=false
+bmat=2026-12-22T12:59:56.327Z
+bmct=2026-12-22T14:01:22.149Z
+bmnt=2026-12-22T13:30:16.744Z
+doctrineHllFraction=0.952055
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=2026-12-22T01:53:35.688Z
+eect=2026-12-22T00:52:09.775Z
+eent=2026-12-22T01:23:15.217Z
+epochDay=20808
+firstHll=2026-12-22T01:23:15.217Z
+hllFraction=0.952055
+hllPeriods [2]
+  [0]
+    end=2026-12-22T12:53:15.217Z
+    start=2026-12-22T01:23:15.217Z
+    twilightOnly=false
+  [1]
+    end=2026-12-22T13:30:16.744Z
+    start=2026-12-22T13:28:15.217Z
+    twilightOnly=true
+illumPercent=95.22244
+lastHll=2026-12-22T13:28:15.217Z
+latDeg=33.4484
+level=HLL
+lonDeg=-112.074
+lowMoonFraction=0.219178
+minLux=0.000355
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=59.655994
+    rise=true
+    time=2026-12-21T22:00:47.395Z
+  [1]
+    azimuthDeg=302.373001
+    rise=false
+    time=2026-12-22T13:06:49.139Z
+moonMaxAltDeg=82.323887
+moonMaxAltTime=2026-12-22T05:33:15.217Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.143085
+peakLuxTime=2026-12-22T05:43:15.217Z
+peakMoonLux=0.143085
+peakMoonLuxTime=2026-12-22T05:43:15.217Z
+phaseName="Waxing Gibbous"
+rating=GREEN
+refTime=2026-12-22T07:26:45.980Z
+sampleHll=len=289 true=282 crc=ecc52a1e
+sampleLux=len=289 first=56870.8945 last=56851.0742 crc=0cc92471
+sampleMoonAlt=len=289 first=-26.6319 last=-29.0303 crc=70abd3ef
+sampleMoonVisible=len=289 true=181 crc=ad6c1eb2
+sampleStep=300000
+sampleSunAlt=len=289 first=32.7647 last=32.7548 crc=8e331186
+shadows:
+  castFraction=0.958904
+  level=MODERATE
+  longFraction=0.150685
+  segments [5]
+    [0]
+      end=2026-12-22T02:03:15.217Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=84.009262
+      start=2026-12-22T01:23:15.217Z
+    [1]
+      end=2026-12-22T09:08:15.217Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=184.174016
+      start=2026-12-22T02:03:15.217Z
+    [2]
+      end=2026-12-22T11:13:15.217Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=281.906341
+      start=2026-12-22T09:08:15.217Z
+    [3]
+      end=2026-12-22T13:03:15.217Z
+      glare=true
+      kind=LONG
+      moonAzDeg=294.493586
+      start=2026-12-22T11:13:15.217Z
+    [4]
+      end=2026-12-22T13:30:16.744Z
+      glare=false
+      kind=NONE
+      moonAzDeg=303.23245
+      start=2026-12-22T13:03:15.217Z
+  terrainFraction=0
+spanEnd=2026-12-22T19:00:00.000Z
+spanStart=2026-12-21T19:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T14:28:56.507Z
+sunset=2026-12-22T00:24:35.362Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T13:30:16.744Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-22T01:23:15.217Z
+== Phoenix Sat 13 MAR 27 | T = UTC−7 (MST), local time at this point
+allNauticalDark=false
+bmat=2027-03-14T12:17:35.648Z
+bmct=2027-03-14T13:15:20.387Z
+bmnt=2027-03-14T12:46:33.466Z
+doctrineHllFraction=0.346774
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-14T02:57:10.562Z
+eect=2027-03-14T01:59:21.812Z
+eent=2027-03-14T02:28:10.913Z
+epochDay=20890
+firstHll=2027-03-14T02:28:10.913Z
+hllFraction=0.346774
+hllPeriods [1]
+  [0]
+    end=2027-03-14T06:03:10.913Z
+    start=2027-03-14T02:28:10.913Z
+    twilightOnly=false
+illumPercent=34.982474
+lastHll=2027-03-14T05:58:10.913Z
+latDeg=33.4484
+level=MIXED
+lonDeg=-112.074
+lowMoonFraction=0.258065
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=301.823859
+    rise=false
+    time=2027-03-14T07:27:53.866Z
+  [1]
+    azimuthDeg=57.215232
+    rise=true
+    time=2027-03-14T17:18:41.236Z
+moonMaxAltDeg=56.758505
+moonMaxAltTime=2027-03-14T02:28:10.913Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.014379
+peakLuxTime=2027-03-14T02:28:10.913Z
+peakMoonLux=0.010015
+peakMoonLuxTime=2027-03-14T02:28:10.913Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-14T07:37:22.189Z
+sampleHll=len=289 true=209 crc=3a3c61c7
+sampleLux=len=289 first=92639.9766 last=93248.6328 crc=feef783b
+sampleMoonAlt=len=289 first=27.74 last=17.3742 crc=e8a76118
+sampleMoonVisible=len=289 true=171 crc=8d3f1b48
+sampleStep=300000
+sampleSunAlt=len=289 first=52.6834 last=53.0832 crc=6232d81e
+shadows:
+  castFraction=0.403226
+  level=LIGHT
+  longFraction=0.104839
+  segments [4]
+    [0]
+      end=2027-03-14T03:28:10.913Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=269.811386
+      start=2027-03-14T02:28:10.913Z
+    [1]
+      end=2027-03-14T05:33:10.913Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=281.029499
+      start=2027-03-14T03:28:10.913Z
+    [2]
+      end=2027-03-14T06:38:10.913Z
+      glare=true
+      kind=LONG
+      moonAzDeg=291.449691
+      start=2027-03-14T05:33:10.913Z
+    [3]
+      end=2027-03-14T12:46:33.466Z
+      glare=false
+      kind=NONE
+      moonAzDeg=322.48128
+      start=2027-03-14T06:38:10.913Z
+  terrainFraction=0
+spanEnd=2027-03-14T19:00:00.000Z
+spanStart=2027-03-13T19:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T13:40:05.501Z
+sunset=2027-03-14T01:34:34.446Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T12:46:33.466Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-14T02:28:10.913Z
+== Phoenix Mon 21 JUN 27 | T = UTC−7 (MST), local time at this point
+allNauticalDark=false
+bmat=2027-06-22T10:35:45.986Z
+bmct=2027-06-22T11:50:13.814Z
+bmnt=2027-06-22T11:14:38.475Z
+doctrineHllFraction=0.8
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T04:24:45.103Z
+eect=2027-06-22T03:10:17.275Z
+eent=2027-06-22T03:45:52.614Z
+epochDay=20990
+firstHll=2027-06-22T03:45:52.614Z
+hllFraction=0.8
+hllPeriods [2]
+  [0]
+    end=2027-06-22T03:50:52.614Z
+    start=2027-06-22T03:45:52.614Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T11:14:38.475Z
+    start=2027-06-22T05:20:52.614Z
+    twilightOnly=false
+illumPercent=90.525674
+lastHll=2027-06-22T11:10:52.614Z
+latDeg=33.4484
+level=MIXED
+lonDeg=-112.074
+lowMoonFraction=0.422222
+minLux=0.000002
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=113.660595
+    rise=true
+    time=2027-06-22T04:53:44.532Z
+  [1]
+    azimuthDeg=248.547006
+    rise=false
+    time=2027-06-22T15:28:53.101Z
+moonMaxAltDeg=37.205132
+moonMaxAltTime=2027-06-22T10:10:52.614Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.046911
+peakLuxTime=2027-06-22T10:05:52.614Z
+peakMoonLux=0.046911
+peakMoonLuxTime=2027-06-22T10:05:52.614Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T07:30:15.544Z
+sampleHll=len=289 true=271 crc=9340fc3a
+sampleLux=len=289 first=119898.7422 last=119881.0703 crc=b8995dc0
+sampleMoonAlt=len=289 first=-52.9536 last=-42.2145 crc=b8e7a778
+sampleMoonVisible=len=289 true=127 crc=86154cb0
+sampleStep=300000
+sampleSunAlt=len=289 first=78.004 last=77.9736 crc=1ab98449
+shadows:
+  castFraction=0.822222
+  level=MODERATE
+  longFraction=0.244444
+  segments [3]
+    [0]
+      end=2027-06-22T05:05:52.614Z
+      glare=false
+      kind=NONE
+      moonAzDeg=109.466548
+      start=2027-06-22T03:45:52.614Z
+    [1]
+      end=2027-06-22T06:55:52.614Z
+      glare=true
+      kind=LONG
+      moonAzDeg=122.4552
+      start=2027-06-22T05:05:52.614Z
+    [2]
+      end=2027-06-22T11:14:38.475Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=160.833856
+      start=2027-06-22T06:55:52.614Z
+  terrainFraction=0
+spanEnd=2027-06-22T19:00:00.000Z
+spanStart=2027-06-21T19:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T12:19:11.229Z
+sunset=2027-06-22T02:41:19.860Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-22T11:14:38.475Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T03:45:52.614Z
+== Quito Mon 16 NOV 26 | R = UTC−5 (ECT), local time at this point
+allNauticalDark=false
+bmat=2026-11-17T09:42:13.711Z
+bmct=2026-11-17T10:33:10.327Z
+bmnt=2026-11-17T10:07:44.217Z
+doctrineHllFraction=0.435484
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-17T00:15:16.085Z
+eect=2026-11-16T23:24:21.190Z
+eent=2026-11-16T23:49:46.366Z
+epochDay=20773
+firstHll=2026-11-16T23:49:46.366Z
+hllFraction=0.435484
+hllPeriods [1]
+  [0]
+    end=2026-11-17T04:19:46.366Z
+    start=2026-11-16T23:49:46.366Z
+    twilightOnly=false
+illumPercent=47.376479
+lastHll=2026-11-17T04:14:46.366Z
+latDeg=-0.1807
+level=MIXED
+lonDeg=-78.4678
+lowMoonFraction=0.209677
+minLux=0
+moonDownAllSpan=false
+moonEvents [1]
+  [0]
+    azimuthDeg=255.460655
+    rise=false
+    time=2026-11-17T05:05:24.306Z
+moonMaxAltDeg=69.399855
+moonMaxAltTime=2026-11-16T23:49:46.366Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.022365
+peakLuxTime=2026-11-16T23:49:46.366Z
+peakMoonLux=0.018
+peakMoonLuxTime=2026-11-16T23:49:46.366Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:58:45.291Z
+sampleHll=len=289 true=218 crc=04f2df20
+sampleLux=len=289 first=115096.3828 last=114887.2969 crc=dc7480eb
+sampleMoonAlt=len=289 first=2.8955 last=-7.3228 crc=01f0b58d
+sampleMoonVisible=len=289 true=146 crc=dd9ecd82
+sampleStep=300000
+sampleSunAlt=len=289 first=71.3205 last=71.0772 crc=843de518
+shadows:
+  castFraction=0.459677
+  level=LIGHT
+  longFraction=0.08871
+  segments [4]
+    [0]
+      end=2026-11-17T01:49:46.366Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=238.711522
+      start=2026-11-16T23:49:46.366Z
+    [1]
+      end=2026-11-17T03:39:46.366Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=251.879074
+      start=2026-11-17T01:49:46.366Z
+    [2]
+      end=2026-11-17T04:34:46.366Z
+      glare=true
+      kind=LONG
+      moonAzDeg=254.817301
+      start=2026-11-17T03:39:46.366Z
+    [3]
+      end=2026-11-17T10:07:44.217Z
+      glare=false
+      kind=NONE
+      moonAzDeg=253.325341
+      start=2026-11-17T04:34:46.366Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T10:55:02.681Z
+sunset=2026-11-16T23:02:29.716Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T10:07:44.217Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T23:49:46.366Z
+== Quito Mon 21 DEC 26 | R = UTC−5 (ECT), local time at this point
+allNauticalDark=false
+bmat=2026-12-22T09:53:19.959Z
+bmct=2026-12-22T10:45:55.819Z
+bmnt=2026-12-22T10:19:41.532Z
+doctrineHllFraction=0.894309
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-12-22T00:31:15.794Z
+eect=2026-12-21T23:38:39.899Z
+eent=2026-12-22T00:04:54.203Z
+epochDay=20808
+firstHll=2026-12-22T00:04:54.203Z
+hllFraction=0.894309
+hllPeriods [1]
+  [0]
+    end=2026-12-22T09:14:54.203Z
+    start=2026-12-22T00:04:54.203Z
+    twilightOnly=false
+illumPercent=94.734319
+lastHll=2026-12-22T09:09:54.203Z
+latDeg=-0.1807
+level=MIXED
+lonDeg=-78.4678
+lowMoonFraction=0.227642
+minLux=0.000003
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=65.108976
+    rise=true
+    time=2026-12-21T20:55:40.327Z
+  [1]
+    azimuthDeg=296.314485
+    rise=false
+    time=2026-12-22T09:25:13.741Z
+moonMaxAltDeg=63.718936
+moonMaxAltTime=2026-12-22T03:09:54.203Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.121483
+peakLuxTime=2026-12-22T03:19:54.203Z
+peakMoonLux=0.121483
+peakMoonLuxTime=2026-12-22T03:19:54.203Z
+phaseName="Waxing Gibbous"
+rating=AMBER
+refTime=2026-12-22T05:12:17.867Z
+sampleHll=len=289 true=276 crc=fdb6a76f
+sampleLux=len=289 first=110580.5 last=110567.2656 crc=6f0029b5
+sampleMoonAlt=len=289 first=-49.9927 last=-58.4332 crc=a5e7e6b4
+sampleMoonVisible=len=289 true=150 crc=766bf8c4
+sampleStep=300000
+sampleSunAlt=len=289 first=66.56 last=66.5473 crc=dfda668f
+shadows:
+  castFraction=0.910569
+  level=MODERATE
+  longFraction=0.154472
+  segments [5]
+    [0]
+      end=2026-12-22T00:34:54.203Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=54.612887
+      start=2026-12-22T00:04:54.203Z
+    [1]
+      end=2026-12-22T05:49:54.203Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=0.204194
+      start=2026-12-22T00:34:54.203Z
+    [2]
+      end=2026-12-22T07:49:54.203Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=302.140863
+      start=2026-12-22T05:49:54.203Z
+    [3]
+      end=2026-12-22T09:24:54.203Z
+      glare=true
+      kind=LONG
+      moonAzDeg=296.797315
+      start=2026-12-22T07:49:54.203Z
+    [4]
+      end=2026-12-22T10:19:41.532Z
+      glare=false
+      kind=NONE
+      moonAzDeg=296.447992
+      start=2026-12-22T09:24:54.203Z
+  terrainFraction=0
+spanEnd=2026-12-22T17:00:00.000Z
+spanStart=2026-12-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T11:08:28.455Z
+sunset=2026-12-21T23:16:07.262Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T10:19:41.532Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-22T00:04:54.203Z
+== Quito Sat 13 MAR 27 | R = UTC−5 (ECT), local time at this point
+allNauticalDark=false
+bmat=2027-03-14T10:11:02.062Z
+bmct=2027-03-14T10:59:04.618Z
+bmnt=2027-03-14T10:35:03.395Z
+doctrineHllFraction=0.232
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-14T00:35:22.218Z
+eect=2027-03-13T23:47:19.333Z
+eent=2027-03-14T00:11:20.739Z
+epochDay=20890
+firstHll=2027-03-14T00:11:20.739Z
+hllFraction=0.232
+hllPeriods [1]
+  [0]
+    end=2027-03-14T02:36:20.739Z
+    start=2027-03-14T00:11:20.739Z
+    twilightOnly=false
+illumPercent=33.996122
+lastHll=2027-03-14T02:31:20.739Z
+latDeg=-0.1807
+level=MIXED
+lonDeg=-78.4678
+lowMoonFraction=0.224
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=295.841237
+    rise=false
+    time=2027-03-14T03:48:52.533Z
+  [1]
+    azimuthDeg=63.113242
+    rise=true
+    time=2027-03-14T16:20:36.977Z
+moonMaxAltDeg=44.971352
+moonMaxAltTime=2027-03-14T00:11:20.739Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.012058
+peakLuxTime=2027-03-14T00:11:20.739Z
+peakMoonLux=0.007693
+peakMoonLuxTime=2027-03-14T00:11:20.739Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-14T05:23:12.067Z
+sampleHll=len=289 true=193 crc=66d3ecb1
+sampleLux=len=289 first=122482.9609 last=122555.8906 crc=c8abf736
+sampleMoonAlt=len=289 first=20.5223 last=7.5943 crc=d3740685
+sampleMoonVisible=len=289 true=138 crc=1a1b46de
+sampleStep=300000
+sampleSunAlt=len=289 first=83.5977 last=83.8135 crc=6c476481
+shadows:
+  castFraction=0.28
+  level=LIGHT
+  longFraction=0.08
+  segments [3]
+    [0]
+      end=2027-03-14T02:16:20.739Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=301.399627
+      start=2027-03-14T00:11:20.739Z
+    [1]
+      end=2027-03-14T03:06:20.739Z
+      glare=true
+      kind=LONG
+      moonAzDeg=296.861686
+      start=2027-03-14T02:16:20.739Z
+    [2]
+      end=2027-03-14T10:35:03.395Z
+      glare=false
+      kind=NONE
+      moonAzDeg=303.47022
+      start=2027-03-14T03:06:20.739Z
+  terrainFraction=0
+spanEnd=2027-03-14T17:00:00.000Z
+spanStart=2027-03-13T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T11:19:45.616Z
+sunset=2027-03-13T23:26:38.153Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T10:35:03.395Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-14T00:11:20.739Z
+== Quito Mon 21 JUN 27 | R = UTC−5 (ECT), local time at this point
+allNauticalDark=false
+bmat=2027-06-22T09:57:27.445Z
+bmct=2027-06-22T10:50:00.575Z
+bmnt=2027-06-22T10:23:47.388Z
+doctrineHllFraction=0.822581
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T00:34:09.874Z
+eect=2027-06-21T23:41:36.724Z
+eent=2027-06-22T00:07:49.930Z
+epochDay=20990
+firstHll=2027-06-22T00:07:49.930Z
+hllFraction=0.822581
+hllPeriods [2]
+  [0]
+    end=2027-06-22T00:12:49.930Z
+    start=2027-06-22T00:07:49.930Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T10:23:47.388Z
+    start=2027-06-22T02:02:49.930Z
+    twilightOnly=false
+illumPercent=91.034468
+lastHll=2027-06-22T10:22:49.930Z
+latDeg=-0.1807
+level=MIXED
+lonDeg=-78.4678
+lowMoonFraction=0.217742
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=110.033034
+    rise=true
+    time=2027-06-22T01:38:54.913Z
+  [1]
+    azimuthDeg=252.026574
+    rise=false
+    time=2027-06-22T14:00:54.775Z
+moonMaxAltDeg=70.857688
+moonMaxAltTime=2027-06-22T07:52:49.930Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.084054
+peakLuxTime=2027-06-22T07:42:49.930Z
+peakMoonLux=0.084054
+peakMoonLuxTime=2027-06-22T07:42:49.930Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:15:48.659Z
+sampleHll=len=289 true=268 crc=219772f0
+sampleLux=len=289 first=110072.2109 last=110067.6953 crc=54b62f61
+sampleMoonAlt=len=289 first=-49.6211 last=-41.5806 crc=e6c433e7
+sampleMoonVisible=len=289 true=149 crc=b9a81193
+sampleStep=300000
+sampleSunAlt=len=289 first=66.0762 last=66.0719 crc=d101bc5f
+shadows:
+  castFraction=0.83871
+  level=LIGHT
+  longFraction=0.137097
+  segments [4]
+    [0]
+      end=2027-06-22T01:47:49.930Z
+      glare=false
+      kind=NONE
+      moonAzDeg=110.540756
+      start=2027-06-22T00:07:49.930Z
+    [1]
+      end=2027-06-22T03:12:49.930Z
+      glare=true
+      kind=LONG
+      moonAzDeg=110.270894
+      start=2027-06-22T01:47:49.930Z
+    [2]
+      end=2027-06-22T05:02:49.930Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=113.424017
+      start=2027-06-22T03:12:49.930Z
+    [3]
+      end=2027-06-22T10:23:47.388Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=174.928329
+      start=2027-06-22T05:02:49.930Z
+  terrainFraction=0
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T11:12:32.699Z
+sunset=2027-06-21T23:19:04.581Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-22T10:23:47.388Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T00:07:49.930Z
+== London Mon 16 NOV 26 | Z = UTC+0, local time at this point
+allNauticalDark=false
+bmat=2026-11-17T05:24:12.053Z
+bmct=2026-11-17T06:44:35.856Z
+bmnt=2026-11-17T06:03:39.606Z
+doctrineHllFraction=0.243421
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T18:07:06.442Z
+eect=2026-11-16T16:46:56.188Z
+eent=2026-11-16T17:27:44.638Z
+epochDay=20773
+firstHll=2026-11-16T17:27:44.638Z
+hllFraction=0.243421
+hllPeriods [2]
+  [0]
+    end=2026-11-16T20:27:44.638Z
+    start=2026-11-16T17:27:44.638Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T06:03:39.606Z
+    start=2026-11-17T06:02:44.638Z
+    twilightOnly=true
+illumPercent=45.280269
+lastHll=2026-11-17T06:02:44.638Z
+latDeg=51.5074
+level=MIXED
+lonDeg=-0.1278
+lowMoonFraction=0.375
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=119.352215
+    rise=true
+    time=2026-11-16T12:59:02.568Z
+  [1]
+    azimuthDeg=243.726681
+    rise=false
+    time=2026-11-16T22:15:31.483Z
+moonMaxAltDeg=20.822414
+moonMaxAltTime=2026-11-16T17:37:44.638Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.00895
+peakLuxTime=2026-11-16T17:27:44.638Z
+peakMoonLux=0.00461
+peakMoonLuxTime=2026-11-16T17:42:44.638Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-16T23:45:42.122Z
+sampleHll=len=289 true=175 crc=b3d5df92
+sampleLux=len=289 first=29703.2266 last=29200.9043 crc=70f5ca7c
+sampleMoonAlt=len=289 first=-9.0887 last=-11.7852 crc=8765d2cb
+sampleMoonVisible=len=289 true=112 crc=258d3dbb
+sampleStep=300000
+sampleSunAlt=len=289 first=19.6128 last=19.3697 crc=b70b4a07
+shadows:
+  castFraction=0.296053
+  level=MODERATE
+  longFraction=0.217105
+  segments [3]
+    [0]
+      end=2026-11-16T18:27:44.638Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=185.209601
+      start=2026-11-16T17:27:44.638Z
+    [1]
+      end=2026-11-16T21:12:44.638Z
+      glare=true
+      kind=LONG
+      moonAzDeg=212.934796
+      start=2026-11-16T18:27:44.638Z
+    [2]
+      end=2026-11-17T06:03:39.606Z
+      glare=false
+      kind=NONE
+      moonAzDeg=282.532416
+      start=2026-11-16T21:12:44.638Z
+  terrainFraction=0
+spanEnd=2026-11-17T12:00:00.000Z
+spanStart=2026-11-16T12:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T07:21:50.658Z
+sunset=2026-11-16T16:09:50.798Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-11-17T06:03:39.606Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T17:27:44.638Z
+== London Mon 21 DEC 26 | Z = UTC+0, local time at this point
+allNauticalDark=false
+bmat=2026-12-22T05:59:52.409Z
+bmct=2026-12-22T07:23:53.852Z
+bmnt=2026-12-22T06:40:41.610Z
+doctrineHllFraction=0.968944
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=2026-12-21T17:57:46.964Z
+eect=2026-12-21T16:33:45.428Z
+eent=2026-12-21T17:16:57.726Z
+epochDay=20808
+firstHll=2026-12-21T17:16:57.726Z
+hllFraction=0.968944
+hllPeriods [2]
+  [0]
+    end=2026-12-22T06:11:57.726Z
+    start=2026-12-21T17:16:57.726Z
+    twilightOnly=false
+  [1]
+    end=2026-12-22T06:40:41.610Z
+    start=2026-12-22T06:36:57.726Z
+    twilightOnly=true
+illumPercent=93.513034
+lastHll=2026-12-22T06:36:57.726Z
+latDeg=51.5074
+level=HLL
+lonDeg=-0.1278
+lowMoonFraction=0.279503
+minLux=0.001447
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=49.891032
+    rise=true
+    time=2026-12-21T13:08:55.335Z
+  [1]
+    azimuthDeg=314.541117
+    rise=false
+    time=2026-12-22T06:35:45.199Z
+moonMaxAltDeg=63.035854
+moonMaxAltTime=2026-12-21T21:46:57.726Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.111213
+peakLuxTime=2026-12-21T22:01:57.726Z
+peakMoonLux=0.111213
+peakMoonLuxTime=2026-12-21T22:01:57.726Z
+phaseName="Waxing Gibbous"
+rating=GREEN
+refTime=2026-12-21T23:58:49.668Z
+sampleHll=len=289 true=284 crc=df0c2087
+sampleLux=len=289 first=20456.1523 last=20458.9785 crc=dadaea6c
+sampleMoonAlt=len=289 first=-8.0327 last=-9.8902 crc=42b23adb
+sampleMoonVisible=len=289 true=210 crc=e31c7a66
+sampleStep=300000
+sampleSunAlt=len=289 first=15.0548 last=15.0563 crc=1d79e437
+shadows:
+  castFraction=0.981366
+  level=MODERATE
+  longFraction=0.192547
+  segments [4]
+    [0]
+      end=2026-12-21T18:31:57.726Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=101.056296
+      start=2026-12-21T17:16:57.726Z
+    [1]
+      end=2026-12-22T01:01:57.726Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=179.388836
+      start=2026-12-21T18:31:57.726Z
+    [2]
+      end=2026-12-22T03:51:57.726Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=269.312712
+      start=2026-12-22T01:01:57.726Z
+    [3]
+      end=2026-12-22T06:40:41.610Z
+      glare=true
+      kind=LONG
+      moonAzDeg=298.493639
+      start=2026-12-22T03:51:57.726Z
+  terrainFraction=0
+spanEnd=2026-12-22T12:00:00.000Z
+spanStart=2026-12-21T12:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-12-22T08:04:14.139Z
+sunset=2026-12-21T15:53:25.087Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2026-12-22T06:40:41.610Z
+windowLabel="EENT–BMNT"
+windowStart=2026-12-21T17:16:57.726Z
+== London Sat 13 MAR 27 | Z = UTC+0, local time at this point
+allNauticalDark=false
+bmat=2027-03-14T04:25:38.973Z
+bmct=2027-03-14T05:44:24.173Z
+bmnt=2027-03-14T05:05:34.157Z
+doctrineHllFraction=0.352941
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-03-13T19:53:22.284Z
+eect=2027-03-13T18:34:27.928Z
+eent=2027-03-13T19:13:23.036Z
+epochDay=20890
+firstHll=2027-03-13T19:13:23.036Z
+hllFraction=0.352941
+hllPeriods [2]
+  [0]
+    end=2027-03-13T22:38:23.036Z
+    start=2027-03-13T19:13:23.036Z
+    twilightOnly=false
+  [1]
+    end=2027-03-14T05:05:34.157Z
+    start=2027-03-14T05:03:23.036Z
+    twilightOnly=true
+illumPercent=31.722617
+lastHll=2027-03-14T05:03:23.036Z
+latDeg=51.5074
+level=MIXED
+lonDeg=-0.1278
+lowMoonFraction=0.378151
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=313.6012
+    rise=false
+    time=2027-03-14T00:56:16.253Z
+  [1]
+    azimuthDeg=44.949448
+    rise=true
+    time=2027-03-14T08:14:50.341Z
+moonMaxAltDeg=46.576452
+moonMaxAltTime=2027-03-13T19:13:23.036Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.011412
+peakLuxTime=2027-03-13T19:13:23.036Z
+peakMoonLux=0.007048
+peakMoonLuxTime=2027-03-13T19:13:23.036Z
+phaseName="Waxing Crescent"
+rating=AMBER
+refTime=2027-03-14T00:09:28.596Z
+sampleHll=len=289 true=212 crc=449a4e3c
+sampleLux=len=289 first=62397.7109 last=63174.5078 crc=633474f9
+sampleMoonAlt=len=289 first=36.2054 last=29.4183 crc=176d5334
+sampleMoonVisible=len=289 true=202 crc=35c27a79
+sampleStep=300000
+sampleSunAlt=len=289 first=35.5464 last=35.9428 crc=a7e98598
+shadows:
+  castFraction=0.436975
+  level=MODERATE
+  longFraction=0.12605
+  segments [4]
+    [0]
+      end=2027-03-13T19:28:23.036Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=249.885938
+      start=2027-03-13T19:13:23.036Z
+    [1]
+      end=2027-03-13T22:18:23.036Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=269.12065
+      start=2027-03-13T19:28:23.036Z
+    [2]
+      end=2027-03-13T23:33:23.036Z
+      glare=true
+      kind=LONG
+      moonAzDeg=291.503852
+      start=2027-03-13T22:18:23.036Z
+    [3]
+      end=2027-03-14T05:05:34.157Z
+      glare=false
+      kind=NONE
+      moonAzDeg=329.772774
+      start=2027-03-13T23:33:23.036Z
+  terrainFraction=0
+spanEnd=2027-03-14T12:00:00.000Z
+spanStart=2027-03-13T12:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-03-14T06:17:34.366Z
+sunset=2027-03-13T18:01:12.206Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=true
+windowEnd=2027-03-14T05:05:34.157Z
+windowLabel="EENT–BMNT"
+windowStart=2027-03-13T19:13:23.036Z
+== London Mon 21 JUN 27 | A = UTC+1 (BST, daylight saving), local time at this point
+allNauticalDark=false
+bmat=NONE
+bmct=2027-06-22T02:55:30.018Z
+bmnt=2027-06-22T01:40:50.288Z
+doctrineHllFraction=1
+doctrineLevel=HLL
+doctrineRating=GREEN
+eeat=NONE
+eect=2027-06-21T21:09:18.754Z
+eent=2027-06-21T22:23:58.485Z
+epochDay=20990
+firstHll=2027-06-21T22:23:58.485Z
+hllFraction=1
+hllPeriods [1]
+  [0]
+    end=2027-06-22T01:40:50.288Z
+    start=2027-06-21T22:23:58.485Z
+    twilightOnly=false
+illumPercent=92.170667
+lastHll=2027-06-22T01:38:58.485Z
+latDeg=51.5074
+level=HLL
+lonDeg=-0.1278
+lowMoonFraction=1
+minLux=0.003266
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=124.502684
+    rise=true
+    time=2027-06-21T22:12:27.792Z
+  [1]
+    azimuthDeg=237.985776
+    rise=false
+    time=2027-06-22T06:50:20.827Z
+moonMaxAltDeg=16.879494
+moonMaxAltTime=2027-06-22T01:38:58.485Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.022725
+peakLuxTime=2027-06-22T01:38:58.485Z
+peakMoonLux=0.018864
+peakMoonLuxTime=2027-06-22T01:38:58.485Z
+phaseName="Waning Gibbous"
+rating=GREEN
+refTime=2027-06-22T00:02:24.386Z
+sampleHll=len=289 true=289 crc=612ac602
+sampleLux=len=289 first=105351.1641 last=105346.875 crc=3d4b9c18
+sampleMoonAlt=len=289 first=-53.0492 last=-44.4229 crc=f7eb4acd
+sampleMoonVisible=len=289 true=104 crc=9e1cd63d
+sampleStep=300000
+sampleSunAlt=len=289 first=61.9264 last=61.9229 crc=5c560df1
+shadows:
+  castFraction=0.975
+  level=HEAVY
+  longFraction=0.975
+  segments [1]
+    [0]
+      end=2027-06-22T01:40:50.288Z
+      glare=true
+      kind=LONG
+      moonAzDeg=146.95729
+      start=2027-06-21T22:23:58.485Z
+  terrainFraction=0
+spanEnd=2027-06-22T12:00:00.000Z
+spanStart=2027-06-21T12:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T03:43:16.407Z
+sunset=2027-06-21T20:21:32.367Z
+terrainApplied=false
+terrainMoonEvents [0]
+waxing=false
+windowEnd=2027-06-22T01:40:50.288Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-21T22:23:58.485Z

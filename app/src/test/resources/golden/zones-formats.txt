@@ -1,0 +1,360 @@
+== letters and offsets
+-720 min: Y UTC−12 | Y = UTC−12, manual setting
+-705 min: X* UTC−11:45 | X* = UTC−11:45, manual setting
+-690 min: X* UTC−11:30 | X* = UTC−11:30, manual setting
+-675 min: X* UTC−11:15 | X* = UTC−11:15, manual setting
+-660 min: X UTC−11 | X = UTC−11, manual setting
+-645 min: W* UTC−10:45 | W* = UTC−10:45, manual setting
+-630 min: W* UTC−10:30 | W* = UTC−10:30, manual setting
+-615 min: W* UTC−10:15 | W* = UTC−10:15, manual setting
+-600 min: W UTC−10 | W = UTC−10, manual setting
+-585 min: V* UTC−9:45 | V* = UTC−9:45, manual setting
+-570 min: V* UTC−9:30 | V* = UTC−9:30, manual setting
+-555 min: V* UTC−9:15 | V* = UTC−9:15, manual setting
+-540 min: V UTC−9 | V = UTC−9, manual setting
+-525 min: U* UTC−8:45 | U* = UTC−8:45, manual setting
+-510 min: U* UTC−8:30 | U* = UTC−8:30, manual setting
+-495 min: U* UTC−8:15 | U* = UTC−8:15, manual setting
+-480 min: U UTC−8 | U = UTC−8, manual setting
+-465 min: T* UTC−7:45 | T* = UTC−7:45, manual setting
+-450 min: T* UTC−7:30 | T* = UTC−7:30, manual setting
+-435 min: T* UTC−7:15 | T* = UTC−7:15, manual setting
+-420 min: T UTC−7 | T = UTC−7, manual setting
+-405 min: S* UTC−6:45 | S* = UTC−6:45, manual setting
+-390 min: S* UTC−6:30 | S* = UTC−6:30, manual setting
+-375 min: S* UTC−6:15 | S* = UTC−6:15, manual setting
+-360 min: S UTC−6 | S = UTC−6, manual setting
+-345 min: R* UTC−5:45 | R* = UTC−5:45, manual setting
+-330 min: R* UTC−5:30 | R* = UTC−5:30, manual setting
+-315 min: R* UTC−5:15 | R* = UTC−5:15, manual setting
+-300 min: R UTC−5 | R = UTC−5, manual setting
+-285 min: Q* UTC−4:45 | Q* = UTC−4:45, manual setting
+-270 min: Q* UTC−4:30 | Q* = UTC−4:30, manual setting
+-255 min: Q* UTC−4:15 | Q* = UTC−4:15, manual setting
+-240 min: Q UTC−4 | Q = UTC−4, manual setting
+-225 min: P* UTC−3:45 | P* = UTC−3:45, manual setting
+-210 min: P* UTC−3:30 | P* = UTC−3:30, manual setting
+-195 min: P* UTC−3:15 | P* = UTC−3:15, manual setting
+-180 min: P UTC−3 | P = UTC−3, manual setting
+-165 min: O* UTC−2:45 | O* = UTC−2:45, manual setting
+-150 min: O* UTC−2:30 | O* = UTC−2:30, manual setting
+-135 min: O* UTC−2:15 | O* = UTC−2:15, manual setting
+-120 min: O UTC−2 | O = UTC−2, manual setting
+-105 min: N* UTC−1:45 | N* = UTC−1:45, manual setting
+-90 min: N* UTC−1:30 | N* = UTC−1:30, manual setting
+-75 min: N* UTC−1:15 | N* = UTC−1:15, manual setting
+-60 min: N UTC−1 | N = UTC−1, manual setting
+-45 min: Z* UTC−0:45 | Z* = UTC−0:45, manual setting
+-30 min: Z* UTC−0:30 | Z* = UTC−0:30, manual setting
+-15 min: Z* UTC−0:15 | Z* = UTC−0:15, manual setting
+0 min: Z UTC+0 | Z = UTC+0, manual setting
+15 min: Z* UTC+0:15 | Z* = UTC+0:15, manual setting
+30 min: Z* UTC+0:30 | Z* = UTC+0:30, manual setting
+45 min: Z* UTC+0:45 | Z* = UTC+0:45, manual setting
+60 min: A UTC+1 | A = UTC+1, manual setting
+75 min: A* UTC+1:15 | A* = UTC+1:15, manual setting
+90 min: A* UTC+1:30 | A* = UTC+1:30, manual setting
+105 min: A* UTC+1:45 | A* = UTC+1:45, manual setting
+120 min: B UTC+2 | B = UTC+2, manual setting
+135 min: B* UTC+2:15 | B* = UTC+2:15, manual setting
+150 min: B* UTC+2:30 | B* = UTC+2:30, manual setting
+165 min: B* UTC+2:45 | B* = UTC+2:45, manual setting
+180 min: C UTC+3 | C = UTC+3, manual setting
+195 min: C* UTC+3:15 | C* = UTC+3:15, manual setting
+210 min: C* UTC+3:30 | C* = UTC+3:30, manual setting
+225 min: C* UTC+3:45 | C* = UTC+3:45, manual setting
+240 min: D UTC+4 | D = UTC+4, manual setting
+255 min: D* UTC+4:15 | D* = UTC+4:15, manual setting
+270 min: D* UTC+4:30 | D* = UTC+4:30, manual setting
+285 min: D* UTC+4:45 | D* = UTC+4:45, manual setting
+300 min: E UTC+5 | E = UTC+5, manual setting
+315 min: E* UTC+5:15 | E* = UTC+5:15, manual setting
+330 min: E* UTC+5:30 | E* = UTC+5:30, manual setting
+345 min: E* UTC+5:45 | E* = UTC+5:45, manual setting
+360 min: F UTC+6 | F = UTC+6, manual setting
+375 min: F* UTC+6:15 | F* = UTC+6:15, manual setting
+390 min: F* UTC+6:30 | F* = UTC+6:30, manual setting
+405 min: F* UTC+6:45 | F* = UTC+6:45, manual setting
+420 min: G UTC+7 | G = UTC+7, manual setting
+435 min: G* UTC+7:15 | G* = UTC+7:15, manual setting
+450 min: G* UTC+7:30 | G* = UTC+7:30, manual setting
+465 min: G* UTC+7:45 | G* = UTC+7:45, manual setting
+480 min: H UTC+8 | H = UTC+8, manual setting
+495 min: H* UTC+8:15 | H* = UTC+8:15, manual setting
+510 min: H* UTC+8:30 | H* = UTC+8:30, manual setting
+525 min: H* UTC+8:45 | H* = UTC+8:45, manual setting
+540 min: I UTC+9 | I = UTC+9, manual setting
+555 min: I* UTC+9:15 | I* = UTC+9:15, manual setting
+570 min: I* UTC+9:30 | I* = UTC+9:30, manual setting
+585 min: I* UTC+9:45 | I* = UTC+9:45, manual setting
+600 min: K UTC+10 | K = UTC+10, manual setting
+615 min: K* UTC+10:15 | K* = UTC+10:15, manual setting
+630 min: K* UTC+10:30 | K* = UTC+10:30, manual setting
+645 min: K* UTC+10:45 | K* = UTC+10:45, manual setting
+660 min: L UTC+11 | L = UTC+11, manual setting
+675 min: L* UTC+11:15 | L* = UTC+11:15, manual setting
+690 min: L* UTC+11:30 | L* = UTC+11:30, manual setting
+705 min: L* UTC+11:45 | L* = UTC+11:45, manual setting
+720 min: M UTC+12 | M = UTC+12, manual setting
+735 min: M* UTC+12:15 | M* = UTC+12:15, manual setting
+750 min: M* UTC+12:30 | M* = UTC+12:30, manual setting
+765 min: M* UTC+12:45 | M* = UTC+12:45, manual setting
+780 min: M* UTC+13 | M* = UTC+13, manual setting
+795 min: M* UTC+13:15 | M* = UTC+13:15, manual setting
+810 min: M* UTC+13:30 | M* = UTC+13:30, manual setting
+825 min: M* UTC+13:45 | M* = UTC+13:45, manual setting
+840 min: M* UTC+14 | M* = UTC+14, manual setting
+== nautical zones by longitude
+-180: Y -720 | Y = UTC−12, military time zone at this longitude
+-176.25: Y -720 | Y = UTC−12, military time zone at this longitude
+-172.5: X -660 | X = UTC−11, military time zone at this longitude
+-168.75: X -660 | X = UTC−11, military time zone at this longitude
+-165: X -660 | X = UTC−11, military time zone at this longitude
+-161.25: X -660 | X = UTC−11, military time zone at this longitude
+-157.5: W -600 | W = UTC−10, military time zone at this longitude
+-153.75: W -600 | W = UTC−10, military time zone at this longitude
+-150: W -600 | W = UTC−10, military time zone at this longitude
+-146.25: W -600 | W = UTC−10, military time zone at this longitude
+-142.5: V -540 | V = UTC−9, military time zone at this longitude
+-138.75: V -540 | V = UTC−9, military time zone at this longitude
+-135: V -540 | V = UTC−9, military time zone at this longitude
+-131.25: V -540 | V = UTC−9, military time zone at this longitude
+-127.5: U -480 | U = UTC−8, military time zone at this longitude
+-123.75: U -480 | U = UTC−8, military time zone at this longitude
+-120: U -480 | U = UTC−8, military time zone at this longitude
+-116.25: U -480 | U = UTC−8, military time zone at this longitude
+-112.5: T -420 | T = UTC−7, military time zone at this longitude
+-108.75: T -420 | T = UTC−7, military time zone at this longitude
+-105: T -420 | T = UTC−7, military time zone at this longitude
+-101.25: T -420 | T = UTC−7, military time zone at this longitude
+-97.5: S -360 | S = UTC−6, military time zone at this longitude
+-93.75: S -360 | S = UTC−6, military time zone at this longitude
+-90: S -360 | S = UTC−6, military time zone at this longitude
+-86.25: S -360 | S = UTC−6, military time zone at this longitude
+-82.5: R -300 | R = UTC−5, military time zone at this longitude
+-78.75: R -300 | R = UTC−5, military time zone at this longitude
+-75: R -300 | R = UTC−5, military time zone at this longitude
+-71.25: R -300 | R = UTC−5, military time zone at this longitude
+-67.5: Q -240 | Q = UTC−4, military time zone at this longitude
+-63.75: Q -240 | Q = UTC−4, military time zone at this longitude
+-60: Q -240 | Q = UTC−4, military time zone at this longitude
+-56.25: Q -240 | Q = UTC−4, military time zone at this longitude
+-52.5: P -180 | P = UTC−3, military time zone at this longitude
+-48.75: P -180 | P = UTC−3, military time zone at this longitude
+-45: P -180 | P = UTC−3, military time zone at this longitude
+-41.25: P -180 | P = UTC−3, military time zone at this longitude
+-37.5: O -120 | O = UTC−2, military time zone at this longitude
+-33.75: O -120 | O = UTC−2, military time zone at this longitude
+-30: O -120 | O = UTC−2, military time zone at this longitude
+-26.25: O -120 | O = UTC−2, military time zone at this longitude
+-22.5: N -60 | N = UTC−1, military time zone at this longitude
+-18.75: N -60 | N = UTC−1, military time zone at this longitude
+-15: N -60 | N = UTC−1, military time zone at this longitude
+-11.25: N -60 | N = UTC−1, military time zone at this longitude
+-7.5: Z 0 | Z = UTC+0, military time zone at this longitude
+-3.75: Z 0 | Z = UTC+0, military time zone at this longitude
+0: Z 0 | Z = UTC+0, military time zone at this longitude
+3.75: Z 0 | Z = UTC+0, military time zone at this longitude
+7.5: A 60 | A = UTC+1, military time zone at this longitude
+11.25: A 60 | A = UTC+1, military time zone at this longitude
+15: A 60 | A = UTC+1, military time zone at this longitude
+18.75: A 60 | A = UTC+1, military time zone at this longitude
+22.5: B 120 | B = UTC+2, military time zone at this longitude
+26.25: B 120 | B = UTC+2, military time zone at this longitude
+30: B 120 | B = UTC+2, military time zone at this longitude
+33.75: B 120 | B = UTC+2, military time zone at this longitude
+37.5: C 180 | C = UTC+3, military time zone at this longitude
+41.25: C 180 | C = UTC+3, military time zone at this longitude
+45: C 180 | C = UTC+3, military time zone at this longitude
+48.75: C 180 | C = UTC+3, military time zone at this longitude
+52.5: D 240 | D = UTC+4, military time zone at this longitude
+56.25: D 240 | D = UTC+4, military time zone at this longitude
+60: D 240 | D = UTC+4, military time zone at this longitude
+63.75: D 240 | D = UTC+4, military time zone at this longitude
+67.5: E 300 | E = UTC+5, military time zone at this longitude
+71.25: E 300 | E = UTC+5, military time zone at this longitude
+75: E 300 | E = UTC+5, military time zone at this longitude
+78.75: E 300 | E = UTC+5, military time zone at this longitude
+82.5: F 360 | F = UTC+6, military time zone at this longitude
+86.25: F 360 | F = UTC+6, military time zone at this longitude
+90: F 360 | F = UTC+6, military time zone at this longitude
+93.75: F 360 | F = UTC+6, military time zone at this longitude
+97.5: G 420 | G = UTC+7, military time zone at this longitude
+101.25: G 420 | G = UTC+7, military time zone at this longitude
+105: G 420 | G = UTC+7, military time zone at this longitude
+108.75: G 420 | G = UTC+7, military time zone at this longitude
+112.5: H 480 | H = UTC+8, military time zone at this longitude
+116.25: H 480 | H = UTC+8, military time zone at this longitude
+120: H 480 | H = UTC+8, military time zone at this longitude
+123.75: H 480 | H = UTC+8, military time zone at this longitude
+127.5: I 540 | I = UTC+9, military time zone at this longitude
+131.25: I 540 | I = UTC+9, military time zone at this longitude
+135: I 540 | I = UTC+9, military time zone at this longitude
+138.75: I 540 | I = UTC+9, military time zone at this longitude
+142.5: K 600 | K = UTC+10, military time zone at this longitude
+146.25: K 600 | K = UTC+10, military time zone at this longitude
+150: K 600 | K = UTC+10, military time zone at this longitude
+153.75: K 600 | K = UTC+10, military time zone at this longitude
+157.5: L 660 | L = UTC+11, military time zone at this longitude
+161.25: L 660 | L = UTC+11, military time zone at this longitude
+165: L 660 | L = UTC+11, military time zone at this longitude
+168.75: L 660 | L = UTC+11, military time zone at this longitude
+172.5: M 720 | M = UTC+12, military time zone at this longitude
+176.25: M 720 | M = UTC+12, military time zone at this longitude
+180: M 720 | M = UTC+12, military time zone at this longitude
+== civil zones (local time at the point)
+America/New_York:
+  2027-01-10T12:00:00.000Z R -300 | R = UTC−5 (EST), local time at this point | R = UTC−5 (EST), local time here (device clock)
+  2027-07-10T12:00:00.000Z Q -240 | Q = UTC−4 (EDT, daylight saving), local time at this point | Q = UTC−4 (EDT, daylight saving), local time here (device clock)
+America/Phoenix:
+  2027-01-10T12:00:00.000Z T -420 | T = UTC−7 (MST), local time at this point | T = UTC−7 (MST), local time here (device clock)
+  2027-07-10T12:00:00.000Z T -420 | T = UTC−7 (MST), local time at this point | T = UTC−7 (MST), local time here (device clock)
+America/St_Johns:
+  2027-01-10T12:00:00.000Z P* -210 | P* = UTC−3:30 (NST), local time at this point | P* = UTC−3:30 (NST), local time here (device clock)
+  2027-07-10T12:00:00.000Z O* -150 | O* = UTC−2:30 (NDT, daylight saving), local time at this point | O* = UTC−2:30 (NDT, daylight saving), local time here (device clock)
+Asia/Tehran:
+  2027-01-10T12:00:00.000Z C* 210 | C* = UTC+3:30 (IRST), local time at this point | C* = UTC+3:30 (IRST), local time here (device clock)
+  2027-07-10T12:00:00.000Z C* 210 | C* = UTC+3:30 (IRST), local time at this point | C* = UTC+3:30 (IRST), local time here (device clock)
+Asia/Kabul:
+  2027-01-10T12:00:00.000Z D* 270 | D* = UTC+4:30 (AFT), local time at this point | D* = UTC+4:30 (AFT), local time here (device clock)
+  2027-07-10T12:00:00.000Z D* 270 | D* = UTC+4:30 (AFT), local time at this point | D* = UTC+4:30 (AFT), local time here (device clock)
+Asia/Kolkata:
+  2027-01-10T12:00:00.000Z E* 330 | E* = UTC+5:30 (IST), local time at this point | E* = UTC+5:30 (IST), local time here (device clock)
+  2027-07-10T12:00:00.000Z E* 330 | E* = UTC+5:30 (IST), local time at this point | E* = UTC+5:30 (IST), local time here (device clock)
+Asia/Kathmandu:
+  2027-01-10T12:00:00.000Z E* 345 | E* = UTC+5:45 (NPT), local time at this point | E* = UTC+5:45 (NPT), local time here (device clock)
+  2027-07-10T12:00:00.000Z E* 345 | E* = UTC+5:45 (NPT), local time at this point | E* = UTC+5:45 (NPT), local time here (device clock)
+Australia/Sydney:
+  2027-01-10T12:00:00.000Z L 660 | L = UTC+11 (AEDT, daylight saving), local time at this point | L = UTC+11 (AEDT, daylight saving), local time here (device clock)
+  2027-07-10T12:00:00.000Z K 600 | K = UTC+10 (AEST), local time at this point | K = UTC+10 (AEST), local time here (device clock)
+Australia/Lord_Howe:
+  2027-01-10T12:00:00.000Z L 660 | L = UTC+11 (LHDT, daylight saving), local time at this point | L = UTC+11 (LHDT, daylight saving), local time here (device clock)
+  2027-07-10T12:00:00.000Z K* 630 | K* = UTC+10:30 (LHST), local time at this point | K* = UTC+10:30 (LHST), local time here (device clock)
+Europe/London:
+  2027-01-10T12:00:00.000Z Z 0 | Z = UTC+0, local time at this point | Z = UTC+0, local time here (device clock)
+  2027-07-10T12:00:00.000Z A 60 | A = UTC+1 (BST, daylight saving), local time at this point | A = UTC+1 (BST, daylight saving), local time here (device clock)
+Europe/Paris:
+  2027-01-10T12:00:00.000Z A 60 | A = UTC+1 (CET), local time at this point | A = UTC+1 (CET), local time here (device clock)
+  2027-07-10T12:00:00.000Z B 120 | B = UTC+2 (CEST, daylight saving), local time at this point | B = UTC+2 (CEST, daylight saving), local time here (device clock)
+Pacific/Chatham:
+  2027-01-10T12:00:00.000Z M* 825 | M* = UTC+13:45 (CHADT, daylight saving), local time at this point | M* = UTC+13:45 (CHADT, daylight saving), local time here (device clock)
+  2027-07-10T12:00:00.000Z M* 765 | M* = UTC+12:45 (CHAST), local time at this point | M* = UTC+12:45 (CHAST), local time here (device clock)
+Pacific/Kiritimati:
+  2027-01-10T12:00:00.000Z M* 840 | M* = UTC+14 (LINT), local time at this point | M* = UTC+14 (LINT), local time here (device clock)
+  2027-07-10T12:00:00.000Z M* 840 | M* = UTC+14 (LINT), local time at this point | M* = UTC+14 (LINT), local time here (device clock)
+Pacific/Pago_Pago:
+  2027-01-10T12:00:00.000Z X -660 | X = UTC−11 (SST), local time at this point | X = UTC−11 (SST), local time here (device clock)
+  2027-07-10T12:00:00.000Z X -660 | X = UTC−11 (SST), local time at this point | X = UTC−11 (SST), local time here (device clock)
+America/Sao_Paulo:
+  2027-01-10T12:00:00.000Z P -180 | P = UTC−3 (BRT), local time at this point | P = UTC−3 (BRT), local time here (device clock)
+  2027-07-10T12:00:00.000Z P -180 | P = UTC−3 (BRT), local time at this point | P = UTC−3 (BRT), local time here (device clock)
+Africa/Nairobi:
+  2027-01-10T12:00:00.000Z C 180 | C = UTC+3 (EAT), local time at this point | C = UTC+3 (EAT), local time here (device clock)
+  2027-07-10T12:00:00.000Z C 180 | C = UTC+3 (EAT), local time at this point | C = UTC+3 (EAT), local time here (device clock)
+Asia/Tokyo:
+  2027-01-10T12:00:00.000Z I 540 | I = UTC+9 (JST), local time at this point | I = UTC+9 (JST), local time here (device clock)
+  2027-07-10T12:00:00.000Z I 540 | I = UTC+9 (JST), local time at this point | I = UTC+9 (JST), local time here (device clock)
+UTC:
+  2027-01-10T12:00:00.000Z Z 0 | Z = UTC+0, local time at this point | Z = UTC+0, local time here (device clock)
+  2027-07-10T12:00:00.000Z Z 0 | Z = UTC+0, local time at this point | Z = UTC+0, local time here (device clock)
+== zone changes
+2026-10-31T17:00:00.000Z .. 2026-11-01T17:00:00.000Z: 2026-11-01T06:00:00.000Z
+2027-03-13T17:00:00.000Z .. 2027-03-14T17:00:00.000Z: 2027-03-14T07:00:00.000Z
+2026-11-16T17:00:00.000Z .. 2026-11-17T17:00:00.000Z: NONE
+ZULU utc=true Zulu (UTC)
+== times
+NONE | Z: hhmm=---- time=---- withZulu=---- noZulu=----
+0 | Z: hhmm=0000 time=0000Z withZulu=0000Z noZulu=0000Z
+2026-11-16T17:00:00.000Z | Z: hhmm=1700 time=1700Z withZulu=1700Z noZulu=1700Z
+2026-11-16T17:00:29.999Z | Z: hhmm=1700 time=1700Z withZulu=1700Z noZulu=1700Z
+2026-11-16T17:00:30.000Z | Z: hhmm=1701 time=1701Z withZulu=1701Z noZulu=1701Z
+2026-11-17T00:59:59.999Z | Z: hhmm=0100 time=0100Z withZulu=0100Z noZulu=0100Z
+-86399999 | Z: hhmm=0000 time=0000Z withZulu=0000Z noZulu=0000Z
+NONE | R: hhmm=---- time=---- withZulu=---- noZulu=----
+0 | R: hhmm=1900 time=1900R withZulu=1900R / 0000Z noZulu=1900R
+2026-11-16T17:00:00.000Z | R: hhmm=1200 time=1200R withZulu=1200R / 1700Z noZulu=1200R
+2026-11-16T17:00:29.999Z | R: hhmm=1200 time=1200R withZulu=1200R / 1700Z noZulu=1200R
+2026-11-16T17:00:30.000Z | R: hhmm=1201 time=1201R withZulu=1201R / 1701Z noZulu=1201R
+2026-11-17T00:59:59.999Z | R: hhmm=2000 time=2000R withZulu=2000R / 0100Z noZulu=2000R
+-86399999 | R: hhmm=1900 time=1900R withZulu=1900R / 0000Z noZulu=1900R
+NONE | C*: hhmm=---- time=---- withZulu=---- noZulu=----
+0 | C*: hhmm=0330 time=0330C* withZulu=0330C* / 0000Z noZulu=0330C*
+2026-11-16T17:00:00.000Z | C*: hhmm=2030 time=2030C* withZulu=2030C* / 1700Z noZulu=2030C*
+2026-11-16T17:00:29.999Z | C*: hhmm=2030 time=2030C* withZulu=2030C* / 1700Z noZulu=2030C*
+2026-11-16T17:00:30.000Z | C*: hhmm=2031 time=2031C* withZulu=2031C* / 1701Z noZulu=2031C*
+2026-11-17T00:59:59.999Z | C*: hhmm=0430 time=0430C* withZulu=0430C* / 0100Z noZulu=0430C*
+-86399999 | C*: hhmm=0330 time=0330C* withZulu=0330C* / 0000Z noZulu=0330C*
+NONE | V*: hhmm=---- time=---- withZulu=---- noZulu=----
+0 | V*: hhmm=1430 time=1430V* withZulu=1430V* / 0000Z noZulu=1430V*
+2026-11-16T17:00:00.000Z | V*: hhmm=0730 time=0730V* withZulu=0730V* / 1700Z noZulu=0730V*
+2026-11-16T17:00:29.999Z | V*: hhmm=0730 time=0730V* withZulu=0730V* / 1700Z noZulu=0730V*
+2026-11-16T17:00:30.000Z | V*: hhmm=0731 time=0731V* withZulu=0731V* / 1701Z noZulu=0731V*
+2026-11-17T00:59:59.999Z | V*: hhmm=1530 time=1530V* withZulu=1530V* / 0100Z noZulu=1530V*
+-86399999 | V*: hhmm=1430 time=1430V* withZulu=1430V* / 0000Z noZulu=1430V*
+NONE | D: hhmm=---- time=---- withZulu=---- noZulu=----
+0 | D: hhmm=0400 time=0400D withZulu=0400D / 0000Z noZulu=0400D
+2026-11-16T17:00:00.000Z | D: hhmm=2100 time=2100D withZulu=2100D / 1700Z noZulu=2100D
+2026-11-16T17:00:29.999Z | D: hhmm=2100 time=2100D withZulu=2100D / 1700Z noZulu=2100D
+2026-11-16T17:00:30.000Z | D: hhmm=2101 time=2101D withZulu=2101D / 1701Z noZulu=2101D
+2026-11-17T00:59:59.999Z | D: hhmm=0500 time=0500D withZulu=0500D / 0100Z noZulu=0500D
+-86399999 | D: hhmm=0400 time=0400D withZulu=0400D / 0000Z noZulu=0400D
+== numbers
+lux NaN = --
+lux 0 = <0.1 mlux
+lux 0.00005 = <0.1 mlux
+lux 0.0001 = 0.1 mlux
+lux 0.00049 = 0.5 mlux
+lux 0.0022 = 2.2 mlux
+lux 0.0999 = 99.9 mlux
+lux 0.1 = 0.10 lux
+lux 0.25 = 0.25 lux
+lux 9.999 = 10.00 lux
+lux 10 = 10 lux
+lux 54.4 = 54 lux
+lux 120000 = 120000 lux
+percent NaN = --
+percent 0 = 0%
+percent 0.004 = 0%
+percent 0.005 = 1%
+percent 0.5 = 50%
+percent 0.995 = 100%
+percent 1 = 100%
+degrees NaN = -- altitude=--
+degrees -1 = 359° altitude=-1°
+degrees 0 = 000° altitude=0°
+degrees 0.5 = 001° altitude=1°
+degrees 71.4 = 071° altitude=71°
+degrees 359.4 = 359° altitude=359°
+degrees 359.6 = 000° altitude=360°
+degrees 360 = 000° altitude=360°
+degrees 725 = 005° altitude=725°
+moon event: 2047R @ 071°
+== clock changes in a night
+Washington DC Sat 31 OCT 26: • Clocks go back 1 h at 0200Q (0600Z), to 0100R. Times after that are in R (UTC−5).\n
+Washington DC Sat 13 MAR 27: • Clocks go forward 1 h at 0200R (0700Z), to 0300Q. Times after that are in Q (UTC−4).\n
+Washington DC Mon 16 NOV 26: none
+London Sat 27 MAR 27: • Clocks go forward 1 h at 0100Z (0100Z), to 0200A. Times after that are in A (UTC+1).\n
+Sydney Sat 03 APR 27: • Clocks go back 1 h at 0300L (1600Z), to 0200K. Times after that are in K (UTC+10).\n
+Lord Howe Sat 03 APR 27: • Clocks go back 30 min at 0200L (1500Z), to 0130K*. Times after that are in K* (UTC+10:30).\n
+St. John's NL Sat 31 OCT 26: • Clocks go back 1 h at 0200O* (0430Z), to 0100P*. Times after that are in P* (UTC−3:30).\n
+== calendar
+-719468: 0-3-1 back=-719468 label=Wed 01 MAR 00 short=01 MAR weekday=Wed
+-1: 1969-12-31 back=-1 label=Wed 31 DEC 69 short=31 DEC weekday=Wed
+0: 1970-1-1 back=0 label=Thu 01 JAN 70 short=01 JAN weekday=Thu
+59: 1970-3-1 back=59 label=Sun 01 MAR 70 short=01 MAR weekday=Sun
+11016: 2000-2-29 back=11016 label=Tue 29 FEB 00 short=29 FEB weekday=Tue
+20773: 2026-11-16 back=20773 label=Mon 16 NOV 26 short=16 NOV weekday=Mon
+20890: 2027-3-13 back=20890 label=Sat 13 MAR 27 short=13 MAR weekday=Sat
+2932896: 9999-12-31 back=2932896 label=Fri 31 DEC 99 short=31 DEC weekday=Fri
+local 0130 on Sun 14 MAR 27 in Z: 2027-03-14T01:30:00.000Z; 0230: 2027-03-14T02:30:00.000Z; day of NOW: 20773
+local 0130 on Sun 14 MAR 27 in R: 2027-03-14T06:30:00.000Z; 0230: 2027-03-14T06:30:00.000Z; day of NOW: 20773
+local 0130 on Sun 14 MAR 27 in C*: 2027-03-13T22:00:00.000Z; 0230: 2027-03-13T23:00:00.000Z; day of NOW: 20773
+local 0130 on Sun 14 MAR 27 in V*: 2027-03-14T11:00:00.000Z; 0230: 2027-03-14T12:00:00.000Z; day of NOW: 20773
+local 0130 on Sun 14 MAR 27 in D: 2027-03-13T21:30:00.000Z; 0230: 2027-03-13T22:30:00.000Z; day of NOW: 20773
+== night frames
+lon -180: frame Y = UTC−12, military time zone at this longitude, night of NOW Sun 15 NOV 26
+lon -77.04: frame R = UTC−5, military time zone at this longitude, night of NOW Mon 16 NOV 26
+lon 0: frame Z = UTC+0, military time zone at this longitude, night of NOW Mon 16 NOV 26
+lon 55.5: frame D = UTC+4, military time zone at this longitude, night of NOW Mon 16 NOV 26
+lon 85.3: frame F = UTC+6, military time zone at this longitude, night of NOW Mon 16 NOV 26
+lon 179.9: frame M = UTC+12, military time zone at this longitude, night of NOW Mon 16 NOV 26

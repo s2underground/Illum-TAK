@@ -1,0 +1,3349 @@
+== ground: flat
+coverage=1
+groundElevM=100
+lat=38.89
+lon=-77.04
+radiusM=20000
+skylineDeg=len=180 first=-0.042404 last=-0.042404 crc=fefd6af8
+highest=-0.0424 @ 0
+skyline: 0=-0.042 15=-0.042 30=-0.042 45=-0.042 60=-0.042 75=-0.042 90=-0.042 105=-0.042 120=-0.042 135=-0.042 150=-0.042 165=-0.042 180=-0.042 195=-0.042 210=-0.042 225=-0.042 240=-0.042 255=-0.042 270=-0.042 285=-0.042 300=-0.042 315=-0.042 330=-0.042 345=-0.042
+-- defaults Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.80292
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.80292
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T01:29:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=262 crc=93d30c1f
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=8010f708
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=191 crc=31907731
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.824818
+  level=MODERATE
+  longFraction=0.160584
+  segments [4]
+    [0]
+      end=2026-10-30T01:09:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=46.025172
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=63.069307
+      start=2026-10-30T01:09:48.802Z
+    [2]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [3]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=53.42809
+    rise=true
+    time=2026-10-30T00:51:47.728Z
+  [1]
+    azimuthDeg=305.425126
+    rise=false
+    time=2026-10-30T16:47:50.021Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2110Q  No moon shadows (moon down or too dim).
+shadow line: 2110Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- defaults Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.347222
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.347222
+hllPeriods [2]
+  [0]
+    end=2026-11-17T02:59:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=195 crc=78065941
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=15cfa3b1
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=126 crc=6832a38b
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [3]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T03:29:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.901841
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=278.793124
+      start=2026-11-17T03:29:22.142Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=111.858072
+    rise=true
+    time=2026-11-16T17:36:21.636Z
+  [1]
+    azimuthDeg=250.889761
+    rise=false
+    time=2026-11-17T04:09:01.982Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2229R–0552R  No moon shadows (moon down or too dim).
+-- defaults Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.802469
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.802469
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T03:14:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=274 crc=33329cd0
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=c9c5aa34
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=122 crc=4a9eaa6a
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.82716
+  level=MODERATE
+  longFraction=0.308642
+  segments [3]
+    [0]
+      end=2027-06-22T02:59:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=112.4423
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=128.308401
+      start=2027-06-22T02:59:28.404Z
+    [2]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=115.916088
+    rise=true
+    time=2027-06-22T02:43:01.026Z
+  [1]
+    azimuthDeg=246.343812
+    rise=false
+    time=2027-06-22T12:51:39.709Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2259Q  No moon shadows (moon down or too dim).
+shadow line: 2259Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+-- Army, concealment Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.591241
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.591241
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T03:54:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=233 crc=160c851e
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=8010f708
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=191 crc=31907731
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.824818
+  level=MODERATE
+  longFraction=0.160584
+  segments [4]
+    [0]
+      end=2026-10-30T01:09:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=46.025172
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=63.069307
+      start=2026-10-30T01:09:48.802Z
+    [2]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [3]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=53.42809
+    rise=true
+    time=2026-10-30T00:51:47.728Z
+  [1]
+    azimuthDeg=305.425126
+    rise=false
+    time=2026-10-30T16:47:50.021Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2110Q  No moon shadows (moon down or too dim).
+shadow line: 2110Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- Army, concealment Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.145833
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.145833
+hllPeriods [2]
+  [0]
+    end=2026-11-17T00:34:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=166 crc=73fda11c
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=15cfa3b1
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=126 crc=6832a38b
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [3]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T03:29:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.901841
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=278.793124
+      start=2026-11-17T03:29:22.142Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=111.858072
+    rise=true
+    time=2026-11-16T17:36:21.636Z
+  [1]
+    azimuthDeg=250.889761
+    rise=false
+    time=2026-11-17T04:09:01.982Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2229R–0552R  No moon shadows (moon down or too dim).
+-- Army, concealment Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.259259
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.259259
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T06:54:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=229 crc=3f79dbc1
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=c9c5aa34
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=122 crc=4a9eaa6a
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.82716
+  level=MODERATE
+  longFraction=0.308642
+  segments [3]
+    [0]
+      end=2027-06-22T02:59:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=112.4423
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=128.308401
+      start=2027-06-22T02:59:28.404Z
+    [2]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=115.916088
+    rise=true
+    time=2027-06-22T02:43:01.026Z
+  [1]
+    azimuthDeg=246.343812
+    rise=false
+    time=2027-06-22T12:51:39.709Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2259Q  No moon shadows (moon down or too dim).
+shadow line: 2259Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+== ground: 900 m ridge 5 km east
+coverage=1
+groundElevM=100
+lat=38.89
+lon=-77.04
+radiusM=20000
+skylineDeg=len=180 first=-0.042404 last=-0.042404 crc=be3e787b
+highest=12.6057 @ 86
+skyline: 0=-0.042 15=3.035 30=6.055 45=8.763 60=9.899 75=11.176 90=12.606 105=11.176 120=9.899 135=8.763 150=6.055 165=3.035 180=-0.042 195=-0.042 210=-0.042 225=-0.042 240=-0.042 255=-0.042 270=-0.042 285=-0.042 300=-0.042 315=-0.042 330=-0.042 345=-0.042
+-- defaults Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.80292
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.744526
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T02:09:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=254 crc=708e31c2
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=4f3e7a45
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=176 crc=73dbf10e
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.737226
+  level=LIGHT
+  longFraction=0.072993
+  segments [5]
+    [0]
+      end=2026-10-30T00:59:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=45.194207
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T02:09:48.802Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=58.949011
+      start=2026-10-30T00:59:48.802Z
+    [2]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=67.030776
+      start=2026-10-30T02:09:48.802Z
+    [3]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [4]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0.10219
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=63.828492
+    rise=true
+    time=2026-10-30T02:05:28.883Z
+  [1]
+    azimuthDeg=305.425126
+    rise=false
+    time=2026-10-30T16:47:50.021Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2100Q  No moon shadows (moon down or too dim).
+shadow line: 2100Q–2210Q  Moon behind terrain to the NE. This spot is in shadow.
+shadow line: 2210Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- defaults Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.347222
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.347222
+hllPeriods [2]
+  [0]
+    end=2026-11-17T02:59:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=195 crc=78065941
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=e5071c30
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=114 crc=42f7b4e1
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [3]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T03:29:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.901841
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=278.793124
+      start=2026-11-17T03:29:22.142Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=121.506044
+    rise=true
+    time=2026-11-16T18:37:18.436Z
+  [1]
+    azimuthDeg=250.889761
+    rise=false
+    time=2026-11-17T04:09:01.982Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2229R–0552R  No moon shadows (moon down or too dim).
+-- defaults Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.802469
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.716049
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T03:49:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=266 crc=251b0e23
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=a49d9838
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=109 crc=354cdf02
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.703704
+  level=MODERATE
+  longFraction=0.185185
+  segments [4]
+    [0]
+      end=2027-06-22T02:49:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.719439
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T03:49:28.404Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=120.778571
+      start=2027-06-22T02:49:28.404Z
+    [2]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=132.850068
+      start=2027-06-22T03:49:28.404Z
+    [3]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0.148148
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=126.086938
+    rise=true
+    time=2027-06-22T03:46:40.093Z
+  [1]
+    azimuthDeg=246.343812
+    rise=false
+    time=2027-06-22T12:51:39.709Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2249Q  No moon shadows (moon down or too dim).
+shadow line: 2249Q–2349Q  Moon behind terrain to the SE. This spot is in shadow.
+shadow line: 2349Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+-- Army, concealment Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.591241
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.591241
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T03:54:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=233 crc=160c851e
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=4f3e7a45
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=176 crc=73dbf10e
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.737226
+  level=LIGHT
+  longFraction=0.072993
+  segments [5]
+    [0]
+      end=2026-10-30T00:59:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=45.194207
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T02:09:48.802Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=58.949011
+      start=2026-10-30T00:59:48.802Z
+    [2]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=67.030776
+      start=2026-10-30T02:09:48.802Z
+    [3]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [4]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0.10219
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=63.828492
+    rise=true
+    time=2026-10-30T02:05:28.883Z
+  [1]
+    azimuthDeg=305.425126
+    rise=false
+    time=2026-10-30T16:47:50.021Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2100Q  No moon shadows (moon down or too dim).
+shadow line: 2100Q–2210Q  Moon behind terrain to the NE. This spot is in shadow.
+shadow line: 2210Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- Army, concealment Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.145833
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.145833
+hllPeriods [2]
+  [0]
+    end=2026-11-17T00:34:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=166 crc=73fda11c
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=e5071c30
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=114 crc=42f7b4e1
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [3]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T03:29:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.901841
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=278.793124
+      start=2026-11-17T03:29:22.142Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=121.506044
+    rise=true
+    time=2026-11-16T18:37:18.436Z
+  [1]
+    azimuthDeg=250.889761
+    rise=false
+    time=2026-11-17T04:09:01.982Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2229R–0552R  No moon shadows (moon down or too dim).
+-- Army, concealment Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.259259
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.259259
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T06:54:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=229 crc=3f79dbc1
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=a49d9838
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=109 crc=354cdf02
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.703704
+  level=MODERATE
+  longFraction=0.185185
+  segments [4]
+    [0]
+      end=2027-06-22T02:49:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.719439
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T03:49:28.404Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=120.778571
+      start=2027-06-22T02:49:28.404Z
+    [2]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=132.850068
+      start=2027-06-22T03:49:28.404Z
+    [3]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0.148148
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=126.086938
+    rise=true
+    time=2027-06-22T03:46:40.093Z
+  [1]
+    azimuthDeg=246.343812
+    rise=false
+    time=2027-06-22T12:51:39.709Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2249Q  No moon shadows (moon down or too dim).
+shadow line: 2249Q–2349Q  Moon behind terrain to the SE. This spot is in shadow.
+shadow line: 2349Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+== ground: 600 m ridge 3 km west
+coverage=1
+groundElevM=100
+lat=38.89
+lon=-77.04
+radiusM=20000
+skylineDeg=len=180 first=-0.042404 last=-0.042404 crc=57adc4ea
+highest=13.7279 @ 244
+skyline: 0=-0.042 15=-0.042 30=-0.042 45=-0.042 60=-0.042 75=-0.042 90=-0.042 105=-0.042 120=-0.042 135=-0.042 150=-0.042 165=-0.042 180=-0.042 195=3.792 210=7.489 225=10.18 240=12.18 255=13.728 270=13.728 285=13.728 300=12.18 315=10.18 330=7.489 345=3.792
+-- defaults Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.80292
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.80292
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T01:29:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=262 crc=93d30c1f
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=b6ed54c9
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=174 crc=3a24b98f
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.824818
+  level=MODERATE
+  longFraction=0.160584
+  segments [4]
+    [0]
+      end=2026-10-30T01:09:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=46.025172
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=63.069307
+      start=2026-10-30T01:09:48.802Z
+    [2]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [3]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=53.42809
+    rise=true
+    time=2026-10-30T00:51:47.728Z
+  [1]
+    azimuthDeg=293.30694
+    rise=false
+    time=2026-10-30T15:20:30.897Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2110Q  No moon shadows (moon down or too dim).
+shadow line: 2110Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- defaults Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.347222
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.340278
+hllPeriods [2]
+  [0]
+    end=2026-11-17T02:54:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=194 crc=00a44b89
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=20e252e5
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=111 crc=c1b5f6bf
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.333333
+  level=LIGHT
+  longFraction=0.076389
+  segments [4]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T02:54:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=233.10646
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T04:04:22.142Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=243.737634
+      start=2026-11-17T02:54:22.142Z
+    [3]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=281.472405
+      start=2026-11-17T04:04:22.142Z
+  terrainFraction=0.097222
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=111.858072
+    rise=true
+    time=2026-11-16T17:36:21.636Z
+  [1]
+    azimuthDeg=238.454945
+    rise=false
+    time=2026-11-17T02:53:33.143Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2154R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2154R–2304R  Moon behind terrain to the SW. This spot is in shadow.
+shadow line: 2304R–0552R  No moon shadows (moon down or too dim).
+-- defaults Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.802469
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.802469
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T03:14:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=274 crc=33329cd0
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=a8caa3c8
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=106 crc=85265fb2
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.82716
+  level=MODERATE
+  longFraction=0.308642
+  segments [3]
+    [0]
+      end=2027-06-22T02:59:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=112.4423
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=128.308401
+      start=2027-06-22T02:59:28.404Z
+    [2]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=115.916088
+    rise=true
+    time=2027-06-22T02:43:01.026Z
+  [1]
+    azimuthDeg=233.597631
+    rise=false
+    time=2027-06-22T11:34:40.343Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2259Q  No moon shadows (moon down or too dim).
+shadow line: 2259Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+-- Army, concealment Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.591241
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.591241
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T03:54:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=233 crc=160c851e
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=b6ed54c9
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=174 crc=3a24b98f
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.824818
+  level=MODERATE
+  longFraction=0.160584
+  segments [4]
+    [0]
+      end=2026-10-30T01:09:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=46.025172
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=63.069307
+      start=2026-10-30T01:09:48.802Z
+    [2]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [3]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=53.42809
+    rise=true
+    time=2026-10-30T00:51:47.728Z
+  [1]
+    azimuthDeg=293.30694
+    rise=false
+    time=2026-10-30T15:20:30.897Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2110Q  No moon shadows (moon down or too dim).
+shadow line: 2110Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- Army, concealment Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.145833
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.145833
+hllPeriods [2]
+  [0]
+    end=2026-11-17T00:34:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=166 crc=73fda11c
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=20e252e5
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=111 crc=c1b5f6bf
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.333333
+  level=LIGHT
+  longFraction=0.076389
+  segments [4]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T02:54:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=233.10646
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T04:04:22.142Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=243.737634
+      start=2026-11-17T02:54:22.142Z
+    [3]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=281.472405
+      start=2026-11-17T04:04:22.142Z
+  terrainFraction=0.097222
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=111.858072
+    rise=true
+    time=2026-11-16T17:36:21.636Z
+  [1]
+    azimuthDeg=238.454945
+    rise=false
+    time=2026-11-17T02:53:33.143Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2154R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2154R–2304R  Moon behind terrain to the SW. This spot is in shadow.
+shadow line: 2304R–0552R  No moon shadows (moon down or too dim).
+-- Army, concealment Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.259259
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.259259
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T06:54:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=229 crc=3f79dbc1
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=a8caa3c8
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=106 crc=85265fb2
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.82716
+  level=MODERATE
+  longFraction=0.308642
+  segments [3]
+    [0]
+      end=2027-06-22T02:59:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=112.4423
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=128.308401
+      start=2027-06-22T02:59:28.404Z
+    [2]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=115.916088
+    rise=true
+    time=2027-06-22T02:43:01.026Z
+  [1]
+    azimuthDeg=233.597631
+    rise=false
+    time=2027-06-22T11:34:40.343Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2259Q  No moon shadows (moon down or too dim).
+shadow line: 2259Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+== ground: valley: 500 m hills all round at 4 km
+coverage=1
+groundElevM=100
+lat=38.89
+lon=-77.04
+radiusM=20000
+skylineDeg=len=180 first=6.244659 last=6.244659 crc=068a391a
+highest=7.0627 @ 44
+skyline: 0=6.245 15=6.245 30=6.245 45=7.063 60=7.063 75=7.063 90=7.063 105=7.063 120=7.063 135=7.063 150=6.245 165=6.245 180=6.245 195=6.245 210=6.245 225=7.063 240=7.063 255=7.063 270=7.063 285=7.063 300=7.063 315=7.063 330=6.245 345=6.245
+-- defaults Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.80292
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.781022
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T01:44:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=259 crc=7ba1e165
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=5d208e41
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=172 crc=fe3b5b21
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.773723
+  level=LIGHT
+  longFraction=0.109489
+  segments [5]
+    [0]
+      end=2026-10-30T00:59:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=45.194207
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T01:44:48.802Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=57.532292
+      start=2026-10-30T00:59:48.802Z
+    [2]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=65.724981
+      start=2026-10-30T01:44:48.802Z
+    [3]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [4]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0.065693
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=60.406522
+    rise=true
+    time=2026-10-30T01:40:16.378Z
+  [1]
+    azimuthDeg=298.628468
+    rise=false
+    time=2026-10-30T16:00:18.813Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2100Q  No moon shadows (moon down or too dim).
+shadow line: 2100Q–2145Q  Moon behind terrain to the NE. This spot is in shadow.
+shadow line: 2145Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- defaults Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.347222
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.347222
+hllPeriods [2]
+  [0]
+    end=2026-11-17T02:59:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=195 crc=78065941
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=752ebe36
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=109 crc=571e8e25
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [4]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T03:29:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.901841
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T04:04:22.142Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=247.002486
+      start=2026-11-17T03:29:22.142Z
+    [3]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=281.472405
+      start=2026-11-17T04:04:22.142Z
+  terrainFraction=0.048611
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=118.654157
+    rise=true
+    time=2026-11-16T18:20:02.113Z
+  [1]
+    azimuthDeg=243.865897
+    rise=false
+    time=2026-11-17T03:25:08.486Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2229R–2304R  Moon behind terrain to the SW. This spot is in shadow.
+shadow line: 2304R–0552R  No moon shadows (moon down or too dim).
+-- defaults Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.802469
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.765432
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T03:29:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=270 crc=7085d08a
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=f9f2229e
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=104 crc=b8ea6f03
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.753086
+  level=MODERATE
+  longFraction=0.234568
+  segments [4]
+    [0]
+      end=2027-06-22T02:49:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.719439
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T03:29:28.404Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=119.201558
+      start=2027-06-22T02:49:28.404Z
+    [2]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=130.99949
+      start=2027-06-22T03:29:28.404Z
+    [3]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0.098765
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=123.042717
+    rise=true
+    time=2027-06-22T03:28:28.949Z
+  [1]
+    azimuthDeg=239.033253
+    rise=false
+    time=2027-06-22T12:06:06.237Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2249Q  No moon shadows (moon down or too dim).
+shadow line: 2249Q–2329Q  Moon behind terrain to the SE. This spot is in shadow.
+shadow line: 2329Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+-- Army, concealment Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.591241
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.591241
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T03:54:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=233 crc=160c851e
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=5d208e41
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=172 crc=fe3b5b21
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.773723
+  level=LIGHT
+  longFraction=0.109489
+  segments [5]
+    [0]
+      end=2026-10-30T00:59:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=45.194207
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T01:44:48.802Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=57.532292
+      start=2026-10-30T00:59:48.802Z
+    [2]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=65.724981
+      start=2026-10-30T01:44:48.802Z
+    [3]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [4]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0.065693
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=60.406522
+    rise=true
+    time=2026-10-30T01:40:16.378Z
+  [1]
+    azimuthDeg=298.628468
+    rise=false
+    time=2026-10-30T16:00:18.813Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2100Q  No moon shadows (moon down or too dim).
+shadow line: 2100Q–2145Q  Moon behind terrain to the NE. This spot is in shadow.
+shadow line: 2145Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- Army, concealment Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.145833
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.145833
+hllPeriods [2]
+  [0]
+    end=2026-11-17T00:34:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=166 crc=73fda11c
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=752ebe36
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=109 crc=571e8e25
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [4]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T03:29:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.901841
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T04:04:22.142Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=247.002486
+      start=2026-11-17T03:29:22.142Z
+    [3]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=281.472405
+      start=2026-11-17T04:04:22.142Z
+  terrainFraction=0.048611
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=118.654157
+    rise=true
+    time=2026-11-16T18:20:02.113Z
+  [1]
+    azimuthDeg=243.865897
+    rise=false
+    time=2026-11-17T03:25:08.486Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2229R–2304R  Moon behind terrain to the SW. This spot is in shadow.
+shadow line: 2304R–0552R  No moon shadows (moon down or too dim).
+-- Army, concealment Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.259259
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.259259
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T06:54:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=229 crc=3f79dbc1
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=f9f2229e
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=104 crc=b8ea6f03
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.753086
+  level=MODERATE
+  longFraction=0.234568
+  segments [4]
+    [0]
+      end=2027-06-22T02:49:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.719439
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T03:29:28.404Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=119.201558
+      start=2027-06-22T02:49:28.404Z
+    [2]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=130.99949
+      start=2027-06-22T03:29:28.404Z
+    [3]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0.098765
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=123.042717
+    rise=true
+    time=2027-06-22T03:28:28.949Z
+  [1]
+    azimuthDeg=239.033253
+    rise=false
+    time=2027-06-22T12:06:06.237Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2249Q  No moon shadows (moon down or too dim).
+shadow line: 2249Q–2329Q  Moon behind terrain to the SE. This spot is in shadow.
+shadow line: 2329Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+== ground: data only to the east (partial coverage)
+coverage=0.505556
+groundElevM=100
+lat=38.89
+lon=-77.04
+radiusM=20000
+skylineDeg=len=180 first=-0.042404 last=0 crc=e597ba9b
+highest=12.6057 @ 86
+skyline: 0=-0.042 15=3.035 30=6.055 45=8.763 60=9.899 75=11.176 90=12.606 105=11.176 120=9.899 135=8.763 150=6.055 165=3.035 180=-0.042 195=0 210=0 225=0 240=0 255=0 270=0 285=0 300=0 315=0 330=0 345=0
+-- defaults Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.80292
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.744526
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T02:09:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=254 crc=708e31c2
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=4f3e7a45
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=176 crc=73dbf10e
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.737226
+  level=LIGHT
+  longFraction=0.072993
+  segments [5]
+    [0]
+      end=2026-10-30T00:59:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=45.194207
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T02:09:48.802Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=58.949011
+      start=2026-10-30T00:59:48.802Z
+    [2]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=67.030776
+      start=2026-10-30T02:09:48.802Z
+    [3]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [4]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0.10219
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=63.828492
+    rise=true
+    time=2026-10-30T02:05:28.883Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2100Q  No moon shadows (moon down or too dim).
+shadow line: 2100Q–2210Q  Moon behind terrain to the NE. This spot is in shadow.
+shadow line: 2210Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- defaults Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.347222
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.347222
+hllPeriods [2]
+  [0]
+    end=2026-11-17T02:59:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=195 crc=78065941
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=e5071c30
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=114 crc=42f7b4e1
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [3]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T03:29:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.901841
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=278.793124
+      start=2026-11-17T03:29:22.142Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=121.506044
+    rise=true
+    time=2026-11-16T18:37:18.436Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2229R–0552R  No moon shadows (moon down or too dim).
+-- defaults Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.802469
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.716049
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T03:49:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=266 crc=251b0e23
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=a49d9838
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=109 crc=354cdf02
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.703704
+  level=MODERATE
+  longFraction=0.185185
+  segments [4]
+    [0]
+      end=2027-06-22T02:49:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.719439
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T03:49:28.404Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=120.778571
+      start=2027-06-22T02:49:28.404Z
+    [2]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=132.850068
+      start=2027-06-22T03:49:28.404Z
+    [3]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0.148148
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=126.086938
+    rise=true
+    time=2027-06-22T03:46:40.093Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2249Q  No moon shadows (moon down or too dim).
+shadow line: 2249Q–2349Q  Moon behind terrain to the SE. This spot is in shadow.
+shadow line: 2349Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+-- Army, concealment Thu 29 OCT 26
+allNauticalDark=false
+bmat=2026-10-30T10:03:19.373Z
+bmct=2026-10-30T11:05:45.033Z
+bmnt=2026-10-30T10:34:20.988Z
+doctrineHllFraction=0.591241
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-10-29T23:40:47.121Z
+eect=2026-10-29T22:38:28.784Z
+eent=2026-10-29T23:09:48.802Z
+epochDay=20755
+firstHll=2026-10-29T23:09:48.802Z
+hllFraction=0.591241
+hllPeriods [2]
+  [0]
+    end=2026-10-29T23:14:48.802Z
+    start=2026-10-29T23:09:48.802Z
+    twilightOnly=true
+  [1]
+    end=2026-10-30T10:34:20.988Z
+    start=2026-10-30T03:54:48.802Z
+    twilightOnly=false
+illumPercent=78.755176
+lastHll=2026-10-30T10:29:48.802Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.255474
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=53.479909
+    rise=true
+    time=2026-10-30T00:52:08.420Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+moonMaxAltDeg=78.307958
+moonMaxAltTime=2026-10-30T08:49:48.802Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.066183
+peakLuxTime=2026-10-30T08:39:48.802Z
+peakMoonLux=0.066183
+peakMoonLuxTime=2026-10-30T08:39:48.802Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2026-10-30T04:52:04.895Z
+sampleHll=len=289 true=233 crc=160c851e
+sampleLux=len=289 first=66119.7031 last=65486.7227 crc=4f3e7a45
+sampleMoonAlt=len=289 first=-10.7744 last=-2.7275 crc=57482113
+sampleMoonVisible=len=289 true=176 crc=73dbf10e
+sampleStep=300000
+sampleSunAlt=len=289 first=37.4599 last=37.1319 crc=5fe3bad3
+shadows:
+  castFraction=0.737226
+  level=LIGHT
+  longFraction=0.072993
+  segments [5]
+    [0]
+      end=2026-10-30T00:59:48.802Z
+      glare=false
+      kind=NONE
+      moonAzDeg=45.194207
+      start=2026-10-29T23:09:48.802Z
+    [1]
+      end=2026-10-30T02:09:48.802Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=58.949011
+      start=2026-10-30T00:59:48.802Z
+    [2]
+      end=2026-10-30T02:59:48.802Z
+      glare=true
+      kind=LONG
+      moonAzDeg=67.030776
+      start=2026-10-30T02:09:48.802Z
+    [3]
+      end=2026-10-30T05:14:48.802Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=79.122746
+      start=2026-10-30T02:59:48.802Z
+    [4]
+      end=2026-10-30T10:34:20.988Z
+      glare=false
+      kind=SHORT
+      moonAzDeg=128.314949
+      start=2026-10-30T05:14:48.802Z
+  terrainFraction=0.10219
+spanEnd=2026-10-30T17:00:00.000Z
+spanStart=2026-10-29T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-10-30T11:33:16.737Z
+sunset=2026-10-29T22:11:01.403Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=63.828492
+    rise=true
+    time=2026-10-30T02:05:28.883Z
+  [1]
+    azimuthDeg=305.374852
+    rise=false
+    time=2026-10-30T16:47:29.807Z
+waxing=false
+windowEnd=2026-10-30T10:34:20.988Z
+windowLabel="EENT–BMNT"
+windowStart=2026-10-29T23:09:48.802Z
+shadow line: 1910Q–2100Q  No moon shadows (moon down or too dim).
+shadow line: 2100Q–2210Q  Moon behind terrain to the NE. This spot is in shadow.
+shadow line: 2210Q–2300Q  LONG shadows, pointing SW. Moon low in the NE: NVG glare looking NE.
+shadow line: 2300Q–0115Q  MEDIUM shadows, pointing W.
+shadow line: 0115Q–0634Q  SHORT shadows (moon high).
+-- Army, concealment Mon 16 NOV 26
+allNauticalDark=false
+bmat=2026-11-17T10:20:31.190Z
+bmct=2026-11-17T11:24:27.964Z
+bmnt=2026-11-17T10:52:08.566Z
+doctrineHllFraction=0.145833
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2026-11-16T23:25:56.405Z
+eect=2026-11-16T22:22:06.662Z
+eent=2026-11-16T22:54:22.142Z
+epochDay=20773
+firstHll=2026-11-16T22:54:22.142Z
+hllFraction=0.145833
+hllPeriods [2]
+  [0]
+    end=2026-11-17T00:34:22.142Z
+    start=2026-11-16T22:54:22.142Z
+    twilightOnly=false
+  [1]
+    end=2026-11-17T10:52:08.566Z
+    start=2026-11-17T10:49:22.142Z
+    twilightOnly=true
+illumPercent=47.339525
+lastHll=2026-11-17T10:49:22.142Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.291667
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=111.90165
+    rise=true
+    time=2026-11-16T17:36:39.068Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+moonMaxAltDeg=34.564913
+moonMaxAltTime=2026-11-16T22:54:22.142Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.013817
+peakLuxTime=2026-11-16T22:54:22.142Z
+peakMoonLux=0.009459
+peakMoonLuxTime=2026-11-16T22:59:22.142Z
+phaseName="First Quarter"
+rating=AMBER
+refTime=2026-11-17T04:53:15.354Z
+sampleHll=len=289 true=166 crc=73fda11c
+sampleLux=len=289 first=55792.6289 last=55302.6797 crc=e5071c30
+sampleMoonAlt=len=289 first=-7.4173 last=-12.3961 crc=91c085fc
+sampleMoonVisible=len=289 true=114 crc=42f7b4e1
+sampleStep=300000
+sampleSunAlt=len=289 first=32.2291 last=31.9864 crc=9ae74e38
+shadows:
+  castFraction=0.381944
+  level=LIGHT
+  longFraction=0.125
+  segments [3]
+    [0]
+      end=2026-11-17T01:59:22.142Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=206.391016
+      start=2026-11-16T22:54:22.142Z
+    [1]
+      end=2026-11-17T03:29:22.142Z
+      glare=true
+      kind=LONG
+      moonAzDeg=235.901841
+      start=2026-11-17T01:59:22.142Z
+    [2]
+      end=2026-11-17T10:52:08.566Z
+      glare=false
+      kind=NONE
+      moonAzDeg=278.793124
+      start=2026-11-17T03:29:22.142Z
+  terrainFraction=0
+spanEnd=2026-11-17T17:00:00.000Z
+spanStart=2026-11-16T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2026-11-17T11:53:06.135Z
+sunset=2026-11-16T21:53:32.740Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=121.506044
+    rise=true
+    time=2026-11-16T18:37:18.436Z
+  [1]
+    azimuthDeg=250.844436
+    rise=false
+    time=2026-11-17T04:08:44.441Z
+waxing=true
+windowEnd=2026-11-17T10:52:08.566Z
+windowLabel="EENT–BMNT"
+windowStart=2026-11-16T22:54:22.142Z
+shadow line: 1754R–2059R  MEDIUM shadows, pointing NE.
+shadow line: 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+shadow line: 2229R–0552R  No moon shadows (moon down or too dim).
+-- Army, concealment Mon 21 JUN 27
+allNauticalDark=false
+bmat=2027-06-22T07:44:12.950Z
+bmct=2027-06-22T09:11:11.419Z
+bmnt=2027-06-22T08:30:43.825Z
+doctrineHllFraction=0.259259
+doctrineLevel=MIXED
+doctrineRating=AMBER
+eeat=2027-06-22T02:35:59.297Z
+eect=2027-06-22T01:09:00.829Z
+eent=2027-06-22T01:49:28.404Z
+epochDay=20990
+firstHll=2027-06-22T01:49:28.404Z
+hllFraction=0.259259
+hllPeriods [2]
+  [0]
+    end=2027-06-22T01:54:28.404Z
+    start=2027-06-22T01:49:28.404Z
+    twilightOnly=true
+  [1]
+    end=2027-06-22T08:30:43.825Z
+    start=2027-06-22T06:54:28.404Z
+    twilightOnly=false
+illumPercent=91.055792
+lastHll=2027-06-22T08:29:28.404Z
+latDeg=38.89
+level=MIXED
+lonDeg=-77.04
+lowMoonFraction=0.604938
+minLux=0
+moonDownAllSpan=false
+moonEvents [2]
+  [0]
+    azimuthDeg=115.961266
+    rise=true
+    time=2027-06-22T02:43:19.061Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+moonMaxAltDeg=31.304565
+moonMaxAltTime=2027-06-22T07:49:28.404Z
+moonUpAllSpan=false
+noNauticalDarkness=false
+peakLux=0.041648
+peakLuxTime=2027-06-22T08:29:28.404Z
+peakMoonLux=0.039531
+peakMoonLuxTime=2027-06-22T07:44:28.404Z
+phaseName="Waning Gibbous"
+rating=AMBER
+refTime=2027-06-22T05:10:06.114Z
+sampleHll=len=289 true=229 crc=3f79dbc1
+sampleLux=len=289 first=117538.3359 last=117530.6016 crc=a49d9838
+sampleMoonAlt=len=289 first=-56.3516 last=-46.0209 crc=d20a1175
+sampleMoonVisible=len=289 true=109 crc=354cdf02
+sampleStep=300000
+sampleSunAlt=len=289 first=74.4021 last=74.3915 crc=c8533df5
+shadows:
+  castFraction=0.703704
+  level=MODERATE
+  longFraction=0.185185
+  segments [4]
+    [0]
+      end=2027-06-22T02:49:28.404Z
+      glare=false
+      kind=NONE
+      moonAzDeg=111.719439
+      start=2027-06-22T01:49:28.404Z
+    [1]
+      end=2027-06-22T03:49:28.404Z
+      glare=false
+      kind=TERRAIN
+      moonAzDeg=120.778571
+      start=2027-06-22T02:49:28.404Z
+    [2]
+      end=2027-06-22T05:04:28.404Z
+      glare=true
+      kind=LONG
+      moonAzDeg=132.850068
+      start=2027-06-22T03:49:28.404Z
+    [3]
+      end=2027-06-22T08:30:43.825Z
+      glare=false
+      kind=MEDIUM
+      moonAzDeg=164.139594
+      start=2027-06-22T05:04:28.404Z
+  terrainFraction=0.148148
+spanEnd=2027-06-22T17:00:00.000Z
+spanStart=2027-06-21T17:00:00.000Z
+sunDownAllSpan=false
+sunUpAllSpan=false
+sunrise=2027-06-22T09:43:16.627Z
+sunset=2027-06-22T00:36:55.620Z
+terrainApplied=true
+terrainMoonEvents [2]
+  [0]
+    azimuthDeg=126.086938
+    rise=true
+    time=2027-06-22T03:46:40.093Z
+  [1]
+    azimuthDeg=246.297259
+    rise=false
+    time=2027-06-22T12:51:21.636Z
+waxing=false
+windowEnd=2027-06-22T08:30:43.825Z
+windowLabel="EENT–BMNT"
+windowStart=2027-06-22T01:49:28.404Z
+shadow line: 2149Q–2249Q  No moon shadows (moon down or too dim).
+shadow line: 2249Q–2349Q  Moon behind terrain to the SE. This spot is in shadow.
+shadow line: 2349Q–0104Q  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+shadow line: 0104Q–0431Q  MEDIUM shadows, pointing N.
+== ground: no data at the point
+profile: null (no elevation at the point)

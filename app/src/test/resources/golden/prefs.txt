@@ -1,0 +1,715 @@
+== settings from preferences
+-- (empty)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="usn" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usn"
+  label="USN/USMC"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="Navy/USMC (MCO 3500.14): HLL is 0.0022 lux or above; LLL is below 0.0022 lux. Planning tools do not account for low moon angle, terrain or shadows."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="army" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="army"
+  label="Army"
+  luxThreshold=0.0022
+  method=MOON_RULE
+  minIllumPercent=23
+  minMoonAltDeg=30
+  reference="Army aviation rule of thumb: at least 23% moon illumination and the moon at least 30° above the horizon. Verify against your unit SOP."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="bogus" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="custom" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="custom"
+  label="Custom"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="Custom: HLL at or above 2.20 millilux."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="custom" (String), illum_custom_mlux="0.5" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="custom"
+  label="Custom"
+  luxThreshold=0.0005
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="Custom: HLL at or above 0.50 millilux."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="custom" (String), illum_custom_mlux="-3" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="custom"
+  label="Custom"
+  luxThreshold=0.00001
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="Custom: HLL at or above 0.01 millilux."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="custom" (String), illum_custom_mlux="abc" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="custom"
+  label="Custom"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="Custom: HLL at or above 2.20 millilux."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="custom" (String), illum_custom_mlux=5000.0 (Double)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="custom"
+  label="Custom"
+  luxThreshold=1
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="Custom: HLL at or above 1000.00 millilux."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="custom" (String), illum_custom_method="moon" (String), illum_custom_min_illum="150" (String), illum_custom_min_alt="-5" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="custom"
+  label="Custom"
+  luxThreshold=0.0022
+  method=MOON_RULE
+  minIllumPercent=100
+  minMoonAltDeg=0
+  reference="Custom: HLL when the moon is at least 100% illuminated and at least 0° up."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="custom" (String), illum_custom_method="moon" (String), illum_custom_min_illum=35 (Integer), illum_custom_min_alt="NaN" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="custom"
+  label="Custom"
+  luxThreshold=0.0022
+  method=MOON_RULE
+  minIllumPercent=35
+  minMoonAltDeg=30
+  reference="Custom: HLL when the moon is at least 35% illuminated and at least 30° up."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_mission="conceal" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=CONCEAL
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_mission="other" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_window="sun" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=SUNSET_SUNRISE
+-- illum_window="custom" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=CUSTOM
+-- illum_window="custom" (String), illum_window_start="21:30" (String), illum_window_end="0345L" (String)
+customEndMin=225
+customStartMin=1290
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=CUSTOM
+-- illum_window="custom" (String), illum_window_start="2500" (String), illum_window_end="12" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=CUSTOM
+-- illum_tolerance="0" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0
+windowMode=NAUTICAL_DARK
+-- illum_tolerance="75" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.49
+windowMode=NAUTICAL_DARK
+-- illum_tolerance=" 25 " (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.25
+windowMode=NAUTICAL_DARK
+-- illum_sky="thin" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=THIN_CLOUDS
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_sky="average" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=AVERAGE_CLOUDS
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_sky="stratus" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=DARK_STRATUS
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_sky="fog" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_night_sky=true (Boolean)
+customEndMin=240
+customStartMin=1320
+includeNightSky=true
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_night_sky="TRUE" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=true
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_night_sky="yes" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- illum_standard="" (String)
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+-- null map
+customEndMin=240
+customStartMin=1320
+includeNightSky=false
+mission=NVG
+sampleMinutes=5
+sky=CLEAR
+standard:
+  id="usaf"
+  label="USAF"
+  luxThreshold=0.0022
+  method=LUX
+  minIllumPercent=20
+  minMoonAltDeg=30
+  reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+tolerance=0.1
+windowMode=NAUTICAL_DARK
+== display zone choices
+-- (empty)
+  Washington DC: map, self far: R = UTC−5 (EST), local time at this point | no map, self here: R = UTC−5 (EST), local time here (device clock) | no map, self far: R = UTC−5, military time zone at this longitude
+  Southern Iran: map, self far: C* = UTC+3:30 (IRST), local time at this point | no map, self here: D = UTC+4, military time zone at this longitude | no map, self far: D = UTC+4, military time zone at this longitude
+  Kathmandu: map, self far: E* = UTC+5:45 (NPT), local time at this point | no map, self here: F = UTC+6, military time zone at this longitude | no map, self far: F = UTC+6, military time zone at this longitude
+  Open Pacific: map, self far: W = UTC−10, military time zone at this longitude | no map, self here: W = UTC−10, military time zone at this longitude | no map, self far: W = UTC−10, military time zone at this longitude
+  Phoenix: map, self far: T = UTC−7 (MST), local time at this point | no map, self here: R = UTC−5 (EST), local time here (device clock) | no map, self far: T = UTC−7, military time zone at this longitude
+-- illum_time_zone="auto" (String)
+  Washington DC: map, self far: R = UTC−5 (EST), local time at this point | no map, self here: R = UTC−5 (EST), local time here (device clock) | no map, self far: R = UTC−5, military time zone at this longitude
+  Southern Iran: map, self far: C* = UTC+3:30 (IRST), local time at this point | no map, self here: D = UTC+4, military time zone at this longitude | no map, self far: D = UTC+4, military time zone at this longitude
+  Kathmandu: map, self far: E* = UTC+5:45 (NPT), local time at this point | no map, self here: F = UTC+6, military time zone at this longitude | no map, self far: F = UTC+6, military time zone at this longitude
+  Open Pacific: map, self far: W = UTC−10, military time zone at this longitude | no map, self here: W = UTC−10, military time zone at this longitude | no map, self far: W = UTC−10, military time zone at this longitude
+  Phoenix: map, self far: T = UTC−7 (MST), local time at this point | no map, self here: R = UTC−5 (EST), local time here (device clock) | no map, self far: T = UTC−7, military time zone at this longitude
+-- illum_time_zone="device" (String)
+  Washington DC: map, self far: R = UTC−5 (EST), local time at this point | no map, self here: R = UTC−5 (EST), local time here (device clock) | no map, self far: R = UTC−5, military time zone at this longitude
+  Southern Iran: map, self far: C* = UTC+3:30 (IRST), local time at this point | no map, self here: D = UTC+4, military time zone at this longitude | no map, self far: D = UTC+4, military time zone at this longitude
+  Kathmandu: map, self far: E* = UTC+5:45 (NPT), local time at this point | no map, self here: F = UTC+6, military time zone at this longitude | no map, self far: F = UTC+6, military time zone at this longitude
+  Open Pacific: map, self far: W = UTC−10, military time zone at this longitude | no map, self here: W = UTC−10, military time zone at this longitude | no map, self far: W = UTC−10, military time zone at this longitude
+  Phoenix: map, self far: T = UTC−7 (MST), local time at this point | no map, self here: R = UTC−5 (EST), local time here (device clock) | no map, self far: T = UTC−7, military time zone at this longitude
+-- illum_time_zone="military" (String)
+  Washington DC: map, self far: R = UTC−5, military time zone at this longitude | no map, self here: R = UTC−5, military time zone at this longitude | no map, self far: R = UTC−5, military time zone at this longitude
+  Southern Iran: map, self far: D = UTC+4, military time zone at this longitude | no map, self here: D = UTC+4, military time zone at this longitude | no map, self far: D = UTC+4, military time zone at this longitude
+  Kathmandu: map, self far: F = UTC+6, military time zone at this longitude | no map, self here: F = UTC+6, military time zone at this longitude | no map, self far: F = UTC+6, military time zone at this longitude
+  Open Pacific: map, self far: W = UTC−10, military time zone at this longitude | no map, self here: W = UTC−10, military time zone at this longitude | no map, self far: W = UTC−10, military time zone at this longitude
+  Phoenix: map, self far: T = UTC−7, military time zone at this longitude | no map, self here: T = UTC−7, military time zone at this longitude | no map, self far: T = UTC−7, military time zone at this longitude
+-- illum_time_zone="ao" (String)
+  Washington DC: map, self far: R = UTC−5, military time zone at this longitude | no map, self here: R = UTC−5, military time zone at this longitude | no map, self far: R = UTC−5, military time zone at this longitude
+  Southern Iran: map, self far: D = UTC+4, military time zone at this longitude | no map, self here: D = UTC+4, military time zone at this longitude | no map, self far: D = UTC+4, military time zone at this longitude
+  Kathmandu: map, self far: F = UTC+6, military time zone at this longitude | no map, self here: F = UTC+6, military time zone at this longitude | no map, self far: F = UTC+6, military time zone at this longitude
+  Open Pacific: map, self far: W = UTC−10, military time zone at this longitude | no map, self here: W = UTC−10, military time zone at this longitude | no map, self far: W = UTC−10, military time zone at this longitude
+  Phoenix: map, self far: T = UTC−7, military time zone at this longitude | no map, self here: T = UTC−7, military time zone at this longitude | no map, self far: T = UTC−7, military time zone at this longitude
+-- illum_time_zone="zulu" (String)
+  Washington DC: map, self far: Zulu (UTC) | no map, self here: Zulu (UTC) | no map, self far: Zulu (UTC)
+  Southern Iran: map, self far: Zulu (UTC) | no map, self here: Zulu (UTC) | no map, self far: Zulu (UTC)
+  Kathmandu: map, self far: Zulu (UTC) | no map, self here: Zulu (UTC) | no map, self far: Zulu (UTC)
+  Open Pacific: map, self far: Zulu (UTC) | no map, self here: Zulu (UTC) | no map, self far: Zulu (UTC)
+  Phoenix: map, self far: Zulu (UTC) | no map, self here: Zulu (UTC) | no map, self far: Zulu (UTC)
+-- illum_time_zone="manual" (String)
+  Washington DC: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+  Southern Iran: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+  Kathmandu: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+  Open Pacific: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+  Phoenix: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+-- illum_time_zone="manual" (String), illum_manual_offset="3.5" (String)
+  Washington DC: map, self far: C* = UTC+3:30, manual setting | no map, self here: C* = UTC+3:30, manual setting | no map, self far: C* = UTC+3:30, manual setting
+  Southern Iran: map, self far: C* = UTC+3:30, manual setting | no map, self here: C* = UTC+3:30, manual setting | no map, self far: C* = UTC+3:30, manual setting
+  Kathmandu: map, self far: C* = UTC+3:30, manual setting | no map, self here: C* = UTC+3:30, manual setting | no map, self far: C* = UTC+3:30, manual setting
+  Open Pacific: map, self far: C* = UTC+3:30, manual setting | no map, self here: C* = UTC+3:30, manual setting | no map, self far: C* = UTC+3:30, manual setting
+  Phoenix: map, self far: C* = UTC+3:30, manual setting | no map, self here: C* = UTC+3:30, manual setting | no map, self far: C* = UTC+3:30, manual setting
+-- illum_time_zone="manual" (String), illum_manual_offset="-9.75" (String)
+  Washington DC: map, self far: V* = UTC−9:45, manual setting | no map, self here: V* = UTC−9:45, manual setting | no map, self far: V* = UTC−9:45, manual setting
+  Southern Iran: map, self far: V* = UTC−9:45, manual setting | no map, self here: V* = UTC−9:45, manual setting | no map, self far: V* = UTC−9:45, manual setting
+  Kathmandu: map, self far: V* = UTC−9:45, manual setting | no map, self here: V* = UTC−9:45, manual setting | no map, self far: V* = UTC−9:45, manual setting
+  Open Pacific: map, self far: V* = UTC−9:45, manual setting | no map, self here: V* = UTC−9:45, manual setting | no map, self far: V* = UTC−9:45, manual setting
+  Phoenix: map, self far: V* = UTC−9:45, manual setting | no map, self here: V* = UTC−9:45, manual setting | no map, self far: V* = UTC−9:45, manual setting
+-- illum_time_zone="manual" (String), illum_manual_offset="20" (String)
+  Washington DC: map, self far: M* = UTC+14, manual setting | no map, self here: M* = UTC+14, manual setting | no map, self far: M* = UTC+14, manual setting
+  Southern Iran: map, self far: M* = UTC+14, manual setting | no map, self here: M* = UTC+14, manual setting | no map, self far: M* = UTC+14, manual setting
+  Kathmandu: map, self far: M* = UTC+14, manual setting | no map, self here: M* = UTC+14, manual setting | no map, self far: M* = UTC+14, manual setting
+  Open Pacific: map, self far: M* = UTC+14, manual setting | no map, self here: M* = UTC+14, manual setting | no map, self far: M* = UTC+14, manual setting
+  Phoenix: map, self far: M* = UTC+14, manual setting | no map, self here: M* = UTC+14, manual setting | no map, self far: M* = UTC+14, manual setting
+-- illum_time_zone="manual" (String), illum_manual_offset="x" (String)
+  Washington DC: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+  Southern Iran: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+  Kathmandu: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+  Open Pacific: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+  Phoenix: map, self far: Z = UTC+0, manual setting | no map, self here: Z = UTC+0, manual setting | no map, self far: Z = UTC+0, manual setting
+-- illum_time_zone="something" (String)
+  Washington DC: map, self far: R = UTC−5 (EST), local time at this point | no map, self here: R = UTC−5 (EST), local time here (device clock) | no map, self far: R = UTC−5, military time zone at this longitude
+  Southern Iran: map, self far: C* = UTC+3:30 (IRST), local time at this point | no map, self here: D = UTC+4, military time zone at this longitude | no map, self far: D = UTC+4, military time zone at this longitude
+  Kathmandu: map, self far: E* = UTC+5:45 (NPT), local time at this point | no map, self here: F = UTC+6, military time zone at this longitude | no map, self far: F = UTC+6, military time zone at this longitude
+  Open Pacific: map, self far: W = UTC−10, military time zone at this longitude | no map, self here: W = UTC−10, military time zone at this longitude | no map, self far: W = UTC−10, military time zone at this longitude
+  Phoenix: map, self far: T = UTC−7 (MST), local time at this point | no map, self here: R = UTC−5 (EST), local time here (device clock) | no map, self far: T = UTC−7, military time zone at this longitude
+== local time without the map
+America/New_York self=NaN,NaN at Washington DC: R = UTC−5, military time zone at this longitude
+America/New_York self=NaN,NaN at Southern Iran: D = UTC+4, military time zone at this longitude
+America/New_York self=38.8895,-77.0353 at Washington DC: R = UTC−5 (EST), local time here (device clock)
+America/New_York self=38.8895,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+America/New_York self=39.7395,-77.0353 at Washington DC: R = UTC−5 (EST), local time here (device clock)
+America/New_York self=39.7395,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+America/New_York self=39.8395,-77.0353 at Washington DC: R = UTC−5, military time zone at this longitude
+America/New_York self=39.8395,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+America/New_York self=28,55.5 at Washington DC: R = UTC−5, military time zone at this longitude
+America/New_York self=28,55.5 at Southern Iran: D = UTC+4, military time zone at this longitude
+UTC self=NaN,NaN at Washington DC: R = UTC−5, military time zone at this longitude
+UTC self=NaN,NaN at Southern Iran: D = UTC+4, military time zone at this longitude
+UTC self=38.8895,-77.0353 at Washington DC: R = UTC−5, military time zone at this longitude
+UTC self=38.8895,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+UTC self=39.7395,-77.0353 at Washington DC: R = UTC−5, military time zone at this longitude
+UTC self=39.7395,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+UTC self=39.8395,-77.0353 at Washington DC: R = UTC−5, military time zone at this longitude
+UTC self=39.8395,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+UTC self=28,55.5 at Washington DC: R = UTC−5, military time zone at this longitude
+UTC self=28,55.5 at Southern Iran: D = UTC+4, military time zone at this longitude
+America/Chicago self=NaN,NaN at Washington DC: R = UTC−5, military time zone at this longitude
+America/Chicago self=NaN,NaN at Southern Iran: D = UTC+4, military time zone at this longitude
+America/Chicago self=38.8895,-77.0353 at Washington DC: S = UTC−6 (CST), local time here (device clock)
+America/Chicago self=38.8895,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+America/Chicago self=39.7395,-77.0353 at Washington DC: S = UTC−6 (CST), local time here (device clock)
+America/Chicago self=39.7395,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+America/Chicago self=39.8395,-77.0353 at Washington DC: R = UTC−5, military time zone at this longitude
+America/Chicago self=39.8395,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+America/Chicago self=28,55.5 at Washington DC: R = UTC−5, military time zone at this longitude
+America/Chicago self=28,55.5 at Southern Iran: D = UTC+4, military time zone at this longitude
+Asia/Tehran self=NaN,NaN at Washington DC: R = UTC−5, military time zone at this longitude
+Asia/Tehran self=NaN,NaN at Southern Iran: D = UTC+4, military time zone at this longitude
+Asia/Tehran self=38.8895,-77.0353 at Washington DC: R = UTC−5, military time zone at this longitude
+Asia/Tehran self=38.8895,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+Asia/Tehran self=39.7395,-77.0353 at Washington DC: R = UTC−5, military time zone at this longitude
+Asia/Tehran self=39.7395,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+Asia/Tehran self=39.8395,-77.0353 at Washington DC: R = UTC−5, military time zone at this longitude
+Asia/Tehran self=39.8395,-77.0353 at Southern Iran: D = UTC+4, military time zone at this longitude
+Asia/Tehran self=28,55.5 at Washington DC: R = UTC−5, military time zone at this longitude
+Asia/Tehran self=28,55.5 at Southern Iran: C* = UTC+3:30 (IRST), local time here (device clock)
+null device zone: R = UTC−5, military time zone at this longitude
+== civil zone lookups
+Washington DC: America/New_York -> America/New_York
+Southern Iran: Asia/Tehran -> Asia/Tehran
+Sydney: Australia/Sydney -> Australia/Sydney
+Longyearbyen: Arctic/Longyearbyen -> Arctic/Longyearbyen
+Ushuaia: America/Argentina/Ushuaia -> America/Argentina/Ushuaia
+Open Pacific: Etc/GMT+10 -> null
+Kabul: Asia/Kabul -> Asia/Kabul
+New Delhi: Asia/Kolkata -> Asia/Kolkata
+Kathmandu: Asia/Kathmandu -> Asia/Kathmandu
+St. John's NL: America/St_Johns -> America/St_Johns
+Phoenix: America/Phoenix -> America/Phoenix
+Quito: America/Guayaquil -> America/Guayaquil
+London: Europe/London -> Europe/London
+no map: null
+== migration
+null -> null
+device -> auto
+ao -> military
+auto -> null
+military -> null
+zulu -> null
+manual -> null
+5 -> null
+== clock text
+null -> -1
+"" -> -1
+"2200" -> 1320
+"22:00" -> 1320
+"2200L" -> 1320
+"0" -> -1
+"930" -> 570
+"0930" -> 570
+"12345" -> -1
+"2400" -> -1
+"2360" -> -1
+"-100" -> 60
+"ab" -> -1
+== flags
+(empty): showZulu=true allTwilight=false terrain=false planNights=30
+illum_show_zulu=false (Boolean): showZulu=false allTwilight=false terrain=false planNights=30
+illum_show_zulu="false" (String): showZulu=false allTwilight=false terrain=false planNights=30
+illum_all_twilight=true (Boolean): showZulu=true allTwilight=true terrain=false planNights=30
+illum_terrain="true" (String): showZulu=true allTwilight=false terrain=true planNights=30
+illum_plan_nights="0" (String): showZulu=true allTwilight=false terrain=false planNights=1
+illum_plan_nights="7" (String): showZulu=true allTwilight=false terrain=false planNights=7
+illum_plan_nights=120 (Integer): showZulu=true allTwilight=false terrain=false planNights=90
+illum_plan_nights="14.6" (String): showZulu=true allTwilight=false terrain=false planNights=14
+illum_plan_nights="x" (String): showZulu=true allTwilight=false terrain=false planNights=30
+== standards
+id="usaf"
+label="USAF"
+luxThreshold=0.0022
+method=LUX
+minIllumPercent=20
+minMoonAltDeg=30
+reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+  isHighLight(0.003,0,10,10)=true (0.001,0.003,0,0)=false (0.001,0,35,50)=false
+id="usn"
+label="USN/USMC"
+luxThreshold=0.0022
+method=LUX
+minIllumPercent=20
+minMoonAltDeg=30
+reference="Navy/USMC (MCO 3500.14): HLL is 0.0022 lux or above; LLL is below 0.0022 lux. Planning tools do not account for low moon angle, terrain or shadows."
+  isHighLight(0.003,0,10,10)=true (0.001,0.003,0,0)=false (0.001,0,35,50)=false
+id="army"
+label="Army"
+luxThreshold=0.0022
+method=MOON_RULE
+minIllumPercent=23
+minMoonAltDeg=30
+reference="Army aviation rule of thumb: at least 23% moon illumination and the moon at least 30° above the horizon. Verify against your unit SOP."
+  isHighLight(0.003,0,10,10)=false (0.001,0.003,0,0)=true (0.001,0,35,50)=true
+id="usaf"
+label="USAF"
+luxThreshold=0.0022
+method=LUX
+minIllumPercent=20
+minMoonAltDeg=30
+reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+  isHighLight(0.003,0,10,10)=true (0.001,0.003,0,0)=false (0.001,0,35,50)=false
+id="usaf"
+label="USAF"
+luxThreshold=0.0022
+method=LUX
+minIllumPercent=20
+minMoonAltDeg=30
+reference="AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher."
+  isHighLight(0.003,0,10,10)=true (0.001,0.003,0,0)=false (0.001,0,35,50)=false
+id="custom"
+label="Custom"
+luxThreshold=0.0005
+method=LUX
+minIllumPercent=0
+minMoonAltDeg=0
+reference="Custom: HLL at or above 0.50 millilux."
+  isHighLight(0.003,0,10,10)=true (0.001,0.003,0,0)=true (0.001,0,35,50)=true
+id="custom"
+label="Custom"
+luxThreshold=0.0022
+method=MOON_RULE
+minIllumPercent=33.3
+minMoonAltDeg=12.5
+reference="Custom: HLL when the moon is at least 33% illuminated and at least 13° up."
+  isHighLight(0.003,0,10,10)=false (0.001,0.003,0,0)=true (0.001,0,35,50)=true

@@ -249,6 +249,14 @@ android {
         abortOnError true
         checkReleaseBuilds true
     }
+    // Regenerate the golden files on purpose (refactor step 1):
+    // gradle testCivDebugUnitTest -Pillum.golden.update=true
+    testOptions {
+        unitTests.all {
+            systemProperty 'illum.golden.update',
+                    project.findProperty('illum.golden.update') ?: 'false'
+        }
+    }
 }
 
 afterEvaluate {

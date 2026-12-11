@@ -1,0 +1,206 @@
+zones: 444
+89.5: 25 zones, 0 none, crc aa2d8c40
+88.5: 25 zones, 0 none, crc aa2d8c40
+87.5: 25 zones, 0 none, crc aa2d8c40
+86.5: 25 zones, 0 none, crc aa2d8c40
+85.5: 25 zones, 0 none, crc aa2d8c40
+84.5: 25 zones, 0 none, crc aa2d8c40
+83.5: 26 zones, 0 none, crc db259267
+82.5: 25 zones, 0 none, crc 5b35ca83
+81.5: 25 zones, 0 none, crc e54bc196
+80.5: 26 zones, 0 none, crc 03a2d89d
+79.5: 28 zones, 0 none, crc 2371a80c
+78.5: 28 zones, 0 none, crc b9d44401
+77.5: 29 zones, 0 none, crc a9e1218b
+76.5: 31 zones, 0 none, crc 586f758a
+75.5: 30 zones, 0 none, crc a2858136
+74.5: 29 zones, 0 none, crc f1dae7c4
+73.5: 29 zones, 0 none, crc aa2e1e39
+72.5: 29 zones, 0 none, crc 8e0d50fc
+71.5: 30 zones, 0 none, crc 901632e9
+70.5: 28 zones, 0 none, crc 0d987517
+69.5: 29 zones, 0 none, crc 0825a2f7
+68.5: 27 zones, 0 none, crc 3446332a
+67.5: 27 zones, 0 none, crc ab4495a5
+66.5: 27 zones, 0 none, crc 5d9c50b6
+65.5: 31 zones, 0 none, crc 09204df0
+64.5: 34 zones, 0 none, crc fad54308
+63.5: 32 zones, 0 none, crc 5a161976
+62.5: 33 zones, 0 none, crc 829bf65e
+61.5: 34 zones, 0 none, crc b031977b
+60.5: 36 zones, 0 none, crc be8cdf0f
+59.5: 44 zones, 0 none, crc 48152d78
+58.5: 38 zones, 0 none, crc 15515e8b
+57.5: 43 zones, 0 none, crc 6f7cc928
+56.5: 43 zones, 0 none, crc 78774376
+55.5: 43 zones, 0 none, crc 899cf09e
+54.5: 48 zones, 0 none, crc e87bf6c5
+53.5: 45 zones, 0 none, crc bbd8e4f1
+52.5: 44 zones, 0 none, crc fe70ae67
+51.5: 45 zones, 0 none, crc 7bd9d29c
+50.5: 47 zones, 0 none, crc c3ea8ea1
+49.5: 43 zones, 0 none, crc 3a5a2e98
+48.5: 42 zones, 0 none, crc d3eeef18
+47.5: 43 zones, 0 none, crc 4e9b5fee
+46.5: 50 zones, 0 none, crc d103357d
+45.5: 47 zones, 0 none, crc d9236f4b
+44.5: 43 zones, 0 none, crc bbcda929
+43.5: 42 zones, 0 none, crc 62ef1ef8
+42.5: 45 zones, 0 none, crc 5f241680
+41.5: 44 zones, 0 none, crc 060a56b8
+40.5: 39 zones, 0 none, crc 0c458c98
+39.5: 40 zones, 0 none, crc d85ebc5d
+38.5: 41 zones, 0 none, crc aef1e6ba
+37.5: 38 zones, 0 none, crc 98f787db
+36.5: 37 zones, 0 none, crc a9bbcd2d
+35.5: 38 zones, 0 none, crc 37e4bd6f
+34.5: 35 zones, 0 none, crc 48ad4959
+33.5: 35 zones, 0 none, crc 4fdedd9a
+32.5: 37 zones, 0 none, crc 905ab955
+31.5: 38 zones, 0 none, crc eb599a47
+30.5: 35 zones, 0 none, crc 48d2c437
+29.5: 40 zones, 0 none, crc e3b9c9c4
+28.5: 37 zones, 0 none, crc 5666f67d
+27.5: 39 zones, 0 none, crc d65a344c
+26.5: 41 zones, 0 none, crc c5296235
+25.5: 41 zones, 0 none, crc 5031bfdd
+24.5: 40 zones, 0 none, crc 4af7d82c
+23.5: 38 zones, 0 none, crc 79bd1610
+22.5: 43 zones, 0 none, crc d74fd281
+21.5: 45 zones, 0 none, crc b3132f2d
+20.5: 44 zones, 0 none, crc 2726cc10
+19.5: 45 zones, 0 none, crc 8d87f592
+18.5: 46 zones, 0 none, crc 75062442
+17.5: 42 zones, 0 none, crc 38837ecc
+16.5: 45 zones, 0 none, crc 69d86212
+15.5: 42 zones, 0 none, crc 0d393c7d
+14.5: 41 zones, 0 none, crc cc63d0ca
+13.5: 45 zones, 0 none, crc 8f1cbbe8
+12.5: 44 zones, 0 none, crc 41335c71
+11.5: 45 zones, 0 none, crc 3d26e365
+10.5: 48 zones, 0 none, crc 980f4aba
+9.5: 47 zones, 0 none, crc 79e4dd54
+8.5: 46 zones, 0 none, crc c644e4d7
+7.5: 45 zones, 0 none, crc 59ad1784
+6.5: 44 zones, 0 none, crc e17863f6
+5.5: 46 zones, 0 none, crc 791426cf
+4.5: 50 zones, 0 none, crc f0611c0b
+3.5: 45 zones, 0 none, crc 7ecf1123
+2.5: 43 zones, 0 none, crc 02fec457
+1.5: 47 zones, 0 none, crc 1f20f100
+0.5: 42 zones, 0 none, crc 67bd9ab8
+-0.5: 42 zones, 0 none, crc 02c84307
+-1.5: 45 zones, 0 none, crc 239d1294
+-2.5: 40 zones, 0 none, crc cb24dd3c
+-3.5: 41 zones, 0 none, crc 32727e77
+-4.5: 39 zones, 0 none, crc d1f513a8
+-5.5: 37 zones, 0 none, crc 09d4817f
+-6.5: 37 zones, 0 none, crc 5e2ab2e5
+-7.5: 39 zones, 0 none, crc edb803da
+-8.5: 42 zones, 0 none, crc 74de45f8
+-9.5: 41 zones, 0 none, crc d7aebd72
+-10.5: 43 zones, 0 none, crc 811def54
+-11.5: 41 zones, 0 none, crc 05ce3e3d
+-12.5: 39 zones, 0 none, crc 152b047f
+-13.5: 38 zones, 0 none, crc 5837a435
+-14.5: 38 zones, 0 none, crc 0637570e
+-15.5: 39 zones, 0 none, crc 89c28d9f
+-16.5: 40 zones, 0 none, crc ba7ca6f2
+-17.5: 40 zones, 0 none, crc 7ff9caa4
+-18.5: 40 zones, 0 none, crc e91719d8
+-19.5: 43 zones, 0 none, crc 1af87957
+-20.5: 42 zones, 0 none, crc 1079cadf
+-21.5: 40 zones, 0 none, crc 06f6bc7b
+-22.5: 39 zones, 0 none, crc 540c8bfd
+-23.5: 39 zones, 0 none, crc efd4f639
+-24.5: 36 zones, 0 none, crc 515fc781
+-25.5: 36 zones, 0 none, crc b248223c
+-26.5: 37 zones, 0 none, crc 7e618834
+-27.5: 35 zones, 0 none, crc 8cab0211
+-28.5: 34 zones, 0 none, crc 0e585fc6
+-29.5: 34 zones, 0 none, crc 9fa02617
+-30.5: 34 zones, 0 none, crc 49d355bc
+-31.5: 34 zones, 0 none, crc 3aa2dd90
+-32.5: 35 zones, 0 none, crc 76b21290
+-33.5: 35 zones, 0 none, crc 233e1fdd
+-34.5: 37 zones, 0 none, crc 44c1d4f8
+-35.5: 35 zones, 0 none, crc 9f5cde13
+-36.5: 33 zones, 0 none, crc 7705db4b
+-37.5: 32 zones, 0 none, crc 89d90d84
+-38.5: 31 zones, 0 none, crc 42d8b8ec
+-39.5: 30 zones, 0 none, crc bc837a34
+-40.5: 30 zones, 0 none, crc 8dbca9a9
+-41.5: 29 zones, 0 none, crc dc03e763
+-42.5: 29 zones, 0 none, crc bd2e39c1
+-43.5: 30 zones, 0 none, crc 49acfd02
+-44.5: 29 zones, 0 none, crc 66b60cc8
+-45.5: 28 zones, 0 none, crc 2ddc3d6b
+-46.5: 29 zones, 0 none, crc a99d1e69
+-47.5: 28 zones, 0 none, crc 2110a590
+-48.5: 28 zones, 0 none, crc 12ea98b5
+-49.5: 28 zones, 0 none, crc c8a6be7f
+-50.5: 28 zones, 0 none, crc cc639f9c
+-51.5: 28 zones, 0 none, crc a34c2776
+-52.5: 28 zones, 0 none, crc 4b5217e2
+-53.5: 28 zones, 0 none, crc 40d6c7ec
+-54.5: 29 zones, 0 none, crc d412898a
+-55.5: 26 zones, 0 none, crc 3c91fe47
+-56.5: 27 zones, 0 none, crc 46e5c5d3
+-57.5: 25 zones, 0 none, crc aa2d8c40
+-58.5: 26 zones, 0 none, crc 7d8b37e4
+-59.5: 26 zones, 0 none, crc e74152d8
+-60.5: 26 zones, 0 none, crc 4f4a34a3
+-61.5: 25 zones, 0 none, crc aa2d8c40
+-62.5: 27 zones, 0 none, crc ab6cde8b
+-63.5: 27 zones, 0 none, crc de7c986a
+-64.5: 31 zones, 0 none, crc 9eed1529
+-65.5: 29 zones, 0 none, crc d6b66eb4
+-66.5: 27 zones, 0 none, crc f17f9916
+-67.5: 27 zones, 0 none, crc db5ed2c2
+-68.5: 25 zones, 0 none, crc 3709c145
+-69.5: 25 zones, 0 none, crc c4c1fa21
+-70.5: 23 zones, 0 none, crc e025ab7f
+-71.5: 23 zones, 0 none, crc fcdfa1ce
+-72.5: 22 zones, 0 none, crc 2992294a
+-73.5: 22 zones, 0 none, crc 5350e80a
+-74.5: 21 zones, 0 none, crc 17be7829
+-75.5: 17 zones, 0 none, crc 86a0220d
+-76.5: 17 zones, 0 none, crc 86a0220d
+-77.5: 17 zones, 0 none, crc 86a0220d
+-78.5: 17 zones, 0 none, crc 86a0220d
+-79.5: 17 zones, 0 none, crc 86a0220d
+-80.5: 17 zones, 0 none, crc 86a0220d
+-81.5: 17 zones, 0 none, crc 86a0220d
+-82.5: 17 zones, 0 none, crc 86a0220d
+-83.5: 17 zones, 0 none, crc 86a0220d
+-84.5: 17 zones, 0 none, crc 86a0220d
+-85.5: 17 zones, 0 none, crc 86a0220d
+-86.5: 1 zones, 0 none, crc cef2acfb
+-87.5: 1 zones, 0 none, crc cef2acfb
+-88.5: 1 zones, 0 none, crc cef2acfb
+-89.5: 1 zones, 0 none, crc cef2acfb
+90,0: Etc/GMT
+-90,0: Antarctica/McMurdo
+0,180: Etc/GMT+12
+0,-180: Etc/GMT+12
+91,0: Etc/GMT
+0,540: Etc/GMT+12
+NaN,0: null
+36,-114.7: America/Phoenix
+36.9,-110.3: America/Denver
+35.3,-111.4: America/Phoenix
+33,74.5: Asia/Kolkata
+31.6,34.8: Asia/Jerusalem
+Washington DC: America/New_York
+Southern Iran: Asia/Tehran
+Sydney: Australia/Sydney
+Longyearbyen: Arctic/Longyearbyen
+Ushuaia: America/Argentina/Ushuaia
+Open Pacific: Etc/GMT+10
+Kabul: Asia/Kabul
+New Delhi: Asia/Kolkata
+Kathmandu: Asia/Kathmandu
+St. John's NL: America/St_Johns
+Phoenix: America/Phoenix
+Quito: America/Guayaquil
+London: Europe/London

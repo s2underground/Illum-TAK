@@ -1,0 +1,1036 @@
+== DC, defaults Mon 16 NOV 26
+view 240x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T20:53:31.678Z .. 2026-11-17T12:53:04.945Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.88..15.88
+    #FF34485C 15.38..23.38
+    #FF243241 22.88..30.88
+    #FF18212B 30.38..39.64
+    #FF0E1319 39.14..203.46
+    #FF18212B 202.96..210.97
+    #FF243241 210.47..218.47
+    #FF34485C 217.97..225.97
+    #FF4F6B85 225.47..240.98
+  moon 13..18:
+    #FFFFF59D -0.88..108.42
+  stoplight 108..115:
+    #FF2E7D32 -0.88..92.16
+    #FFC62828 91.66..209.72
+    #FF2E7D32 209.22..240.98
+  lux path #FFFFFFFF width 1.6: 192 points from 0.37,18 to 239.23,18 y 18..108 crc 949802ad
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 238,75.8
+  dim #88000000 0..30.22
+  dim #88000000 209.75..240
+  bracket #FF4DD0E1 x=30.22
+  bracket #FF4DD0E1 x=209.75
+  event SS tick x=15.01 label at 15.01
+  event EENT tick x=30.22
+  event MS tick x=108.85 label at 108.85
+  event BMNT tick x=209.75 label at 209.75
+  event SR tick x=224.99
+  hour ticks: 1.62 16.63 31.63 46.64 61.65 76.65 91.66 106.67 121.67 136.68 151.69 166.7 181.7 196.71 211.72 226.72
+  hour labels (every 3 h): 18@31.63 21@76.65 00@121.67 03@166.7 06@211.72
+view 400x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T20:53:31.678Z .. 2026-11-17T12:53:04.945Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -1.47..26.13
+    #FF34485C 25.63..38.63
+    #FF243241 38.13..51.14
+    #FF18212B 50.64..65.73
+    #FF0E1319 65.23..338.77
+    #FF18212B 338.27..351.28
+    #FF243241 350.78..363.78
+    #FF34485C 363.28..376.29
+    #FF4F6B85 375.79..401.3
+  moon 13..18:
+    #FFFFF59D -1.47..180.36
+  stoplight 108..115:
+    #FF2E7D32 -1.47..153.27
+    #FFC62828 152.77..349.19
+    #FF2E7D32 348.69..401.3
+  lux path #FFFFFFFF width 1.6: 192 points from 0.61,18 to 398.72,18 y 18..108 crc aa8f3ec4
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 398,75.8
+  dim #88000000 0..50.37
+  dim #88000000 349.58..400
+  bracket #FF4DD0E1 x=50.37
+  bracket #FF4DD0E1 x=349.58
+  event SS tick x=25.01 label at 25.01
+  event EENT tick x=50.37
+  event MS tick x=181.42 label at 181.42
+  event BMNT tick x=349.58 label at 349.58
+  event SR tick x=374.99
+  hour ticks: 2.7 27.71 52.72 77.73 102.74 127.76 152.77 177.78 202.79 227.8 252.81 277.83 302.84 327.85 352.86 377.87
+  hour labels (every 2 h): 18@52.72 20@102.74 22@152.77 00@202.79 02@252.81 04@302.84 06@352.86
+view 320x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T20:53:31.678Z .. 2026-11-17T12:53:04.945Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -1.18..21
+    #FF34485C 20.5..31
+    #FF243241 30.5..41.01
+    #FF18212B 40.51..52.68
+    #FF0E1319 52.18..271.12
+    #FF18212B 270.62..281.12
+    #FF243241 280.62..291.13
+    #FF34485C 290.63..301.13
+    #FF4F6B85 300.63..321.14
+  moon 13..18:
+    #FFFFF59D -1.18..144.39
+  stoplight 108..115:
+    #FF2E7D32 -1.18..122.71
+    #FFC62828 122.21..279.45
+    #FF2E7D32 278.95..321.14
+  lux path #FFFFFFFF width 1.6: 192 points from 0.49,18 to 318.97,18 y 18..108 crc 730eb23a
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 318,75.8
+  dim #88000000 0..40.29
+  dim #88000000 279.66..320
+  bracket #FF4DD0E1 x=40.29
+  bracket #FF4DD0E1 x=279.66
+  event SS tick x=20.01 label at 20.01
+  event EENT tick x=40.29
+  event MS tick x=145.13 label at 145.13
+  event BMNT tick x=279.66 label at 279.66
+  event SR tick x=299.99
+  hour ticks: 2.16 22.17 42.18 62.19 82.2 102.2 122.21 142.22 162.23 182.24 202.25 222.26 242.27 262.28 282.29 302.3
+  hour labels (every 2 h): 18@42.18 20@82.2 22@122.21 00@162.23 02@202.25 04@242.27 06@282.29
+view 840x336 px, density 2.62
+  clear #FF000000
+  range 2026-11-16T20:53:31.678Z .. 2026-11-17T12:53:04.945Z
+  bands: label 0..34.12 moon 34.12..47.25 chart 47.25..283.5 stoplight 283.5..301.88
+  sky 34.12..283.5:
+    #FF4F6B85 -3.09..54.31
+    #FF34485C 53.81..80.58
+    #FF243241 80.08..106.84
+    #FF18212B 106.34..137.48
+    #FF0E1319 136.98..710.87
+    #FF18212B 710.37..737.13
+    #FF243241 736.63..763.39
+    #FF34485C 762.89..789.65
+    #FF4F6B85 789.15..842.18
+  moon 34.12..47.25:
+    #FFFFF59D -3.09..378.21
+  stoplight 283.5..301.88:
+    #FF2E7D32 -3.09..321.31
+    #FFC62828 320.81..732.75
+    #FF2E7D32 732.25..842.18
+  lux path #FFFFFFFF width 4.2: 192 points from 1.29,47.25 to 837.3,47.25 y 47.25..283.5 crc 341dc159
+  threshold dashed #CCFFFFFF y=204.21 label "2.2 mlux" right at 834.75,198.96
+  dim #88000000 0..105.77
+  dim #88000000 734.11..840
+  bracket #FF4DD0E1 x=105.77
+  bracket #FF4DD0E1 x=734.11
+  event SS tick x=52.52 label at 52.52
+  event EENT tick x=105.77
+  event MS tick x=380.97 label at 380.97
+  event BMNT tick x=734.11 label at 734.11
+  event SR tick x=787.48
+  hour ticks: 5.67 58.19 110.71 163.24 215.76 268.29 320.81 373.34 425.86 478.39 530.91 583.43 635.96 688.48 741.01 793.53
+  hour labels (every 2 h): 18@110.71 20@215.76 22@320.81 00@425.86 02@530.91 04@635.96 06@741.01
+== DC point, ridge to the east Thu 29 OCT 26
+view 240x128 px, density 1
+  clear #FF000000
+  range 2026-10-29T21:11:01.403Z .. 2026-10-30T12:33:16.737Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.27..17.15
+    #FF34485C 16.65..23.65
+    #FF243241 23.15..31.46
+    #FF18212B 30.96..40.57
+    #FF0E1319 40.07..201.91
+    #FF18212B 201.41..209.72
+    #FF243241 209.22..218.83
+    #FF34485C 218.33..225.33
+    #FF4F6B85 224.83..240.95
+  moon 13..18:
+    #FF6D6A4C 59.59..78.3
+    #FFFFF59D 77.8..240.95
+  stoplight 108..115:
+    #FF2E7D32 -0.27..32.76
+    #FFC62828 32.26..78.3
+    #FF2E7D32 77.8..240.95
+  lux path #FFFFFFFF width 1.6: 184 points from 1.03,18 to 239.15,18 y 18..108 crc 0204e426
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 238,75.8
+  dim #88000000 0..30.91
+  dim #88000000 209.05..240
+  bracket #FF4DD0E1 x=30.91
+  bracket #FF4DD0E1 x=209.05
+  event SS tick x=15.61 label at 15.61
+  event EENT tick x=30.91
+  event MR tick x=57.54 label at 57.54
+  event BMNT tick x=209.05 label at 209.05
+  event SR tick x=224.39
+  hour ticks: 12.75 28.36 43.97 59.59 75.2 90.81 106.43 122.04 137.66 153.27 168.88 184.5 200.11 215.73 231.34
+  hour labels (every 3 h): 18@12.75 21@59.59 00@106.43 03@153.27 06@200.11
+view 400x128 px, density 1
+  clear #FF000000
+  range 2026-10-29T21:11:01.403Z .. 2026-10-30T12:33:16.737Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.44..28.25
+    #FF34485C 27.75..39.09
+    #FF243241 38.59..52.1
+    #FF18212B 51.6..67.28
+    #FF0E1319 66.78..336.19
+    #FF18212B 335.69..349.2
+    #FF243241 348.7..364.38
+    #FF34485C 363.88..375.22
+    #FF4F6B85 374.72..401.25
+  moon 13..18:
+    #FF6D6A4C 99.31..130.17
+    #FFFFF59D 129.67..401.25
+  stoplight 108..115:
+    #FF2E7D32 -0.44..54.27
+    #FFC62828 53.77..130.17
+    #FF2E7D32 129.67..401.25
+  lux path #FFFFFFFF width 1.6: 184 points from 1.72,18 to 398.58,18 y 18..108 crc b79305a6
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 398,75.8
+  dim #88000000 0..51.52
+  dim #88000000 348.42..400
+  bracket #FF4DD0E1 x=51.52
+  bracket #FF4DD0E1 x=348.42
+  event SS tick x=26.02 label at 26.02
+  event EENT tick x=51.52
+  event MR tick x=95.9 label at 95.9
+  event BMNT tick x=348.42 label at 348.42
+  event SR tick x=373.98
+  hour ticks: 21.24 47.27 73.29 99.31 125.33 151.36 177.38 203.4 229.43 255.45 281.47 307.5 333.52 359.54 385.57
+  hour labels (every 2 h): 18@21.24 20@73.29 22@125.33 00@177.38 02@229.43 04@281.47 06@333.52 08@385.57
+view 320x128 px, density 1
+  clear #FF000000
+  range 2026-10-29T21:11:01.403Z .. 2026-10-30T12:33:16.737Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.36..22.7
+    #FF34485C 22.2..31.37
+    #FF243241 30.87..41.78
+    #FF18212B 41.28..53.93
+    #FF0E1319 53.43..269.05
+    #FF18212B 268.55..279.46
+    #FF243241 278.96..291.6
+    #FF34485C 291.1..300.28
+    #FF4F6B85 299.78..321.1
+  moon 13..18:
+    #FF6D6A4C 79.45..104.24
+    #FFFFF59D 103.74..321.1
+  stoplight 108..115:
+    #FF2E7D32 -0.36..43.52
+    #FFC62828 43.02..104.24
+    #FF2E7D32 103.74..321.1
+  lux path #FFFFFFFF width 1.6: 184 points from 1.38,18 to 318.86,18 y 18..108 crc 99a2314b
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 318,75.8
+  dim #88000000 0..41.22
+  dim #88000000 278.73..320
+  bracket #FF4DD0E1 x=41.22
+  bracket #FF4DD0E1 x=278.73
+  event SS tick x=20.82 label at 20.82
+  event EENT tick x=41.22
+  event MR tick x=76.72 label at 76.72
+  event BMNT tick x=278.73 label at 278.73
+  event SR tick x=299.18
+  hour ticks: 16.99 37.81 58.63 79.45 100.27 121.09 141.9 162.72 183.54 204.36 225.18 246 266.82 287.63 308.45
+  hour labels (every 2 h): 18@16.99 20@58.63 22@100.27 00@141.9 02@183.54 04@225.18 06@266.82 08@308.45
+view 840x336 px, density 2.62
+  clear #FF000000
+  range 2026-10-29T21:11:01.403Z .. 2026-10-30T12:33:16.737Z
+  bands: label 0..34.12 moon 34.12..47.25 chart 47.25..283.5 stoplight 283.5..301.88
+  sky 34.12..283.5:
+    #FF4F6B85 -0.93..58.77
+    #FF34485C 58.27..81.54
+    #FF243241 81.04..108.87
+    #FF18212B 108.37..140.74
+    #FF0E1319 140.24..705.45
+    #FF18212B 704.95..732.77
+    #FF243241 732.27..764.65
+    #FF34485C 764.15..787.42
+    #FF4F6B85 786.92..842.07
+  moon 34.12..47.25:
+    #FF6D6A4C 208.55..272.81
+    #FFFFF59D 272.31..842.07
+  stoplight 283.5..301.88:
+    #FF2E7D32 -0.93..113.42
+    #FFC62828 112.92..272.81
+    #FF2E7D32 272.31..842.07
+  lux path #FFFFFFFF width 4.2: 184 points from 3.62,47.25 to 837.01,47.25 y 47.25..283.5 crc 26cc83a5
+  threshold dashed #CCFFFFFF y=204.21 label "2.2 mlux" right at 834.75,198.96
+  dim #88000000 0..108.2
+  dim #88000000 731.68..840
+  bracket #FF4DD0E1 x=108.2
+  bracket #FF4DD0E1 x=731.68
+  event SS tick x=54.65 label at 54.65
+  event EENT tick x=108.2
+  event MR tick x=201.4 label at 201.4
+  event BMNT tick x=731.68 label at 731.68
+  event SR tick x=785.35
+  hour ticks: 44.61 99.26 153.91 208.55 263.2 317.85 372.5 427.15 481.8 536.45 591.09 645.74 700.39 755.04 809.69
+  hour labels (every 2 h): 18@44.61 20@153.91 22@263.2 00@372.5 02@481.8 04@591.09 06@700.39 08@809.69
+== DC spring-forward night, custom 2200-0400 Sat 13 MAR 27
+view 240x128 px, density 1
+  clear #FF000000
+  range 2027-03-13T22:13:02.509Z .. 2027-03-14T12:21:14.972Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.86..18.03
+    #FF34485C 17.53..25.1
+    #FF243241 24.6..35.01
+    #FF18212B 34.51..43.5
+    #FF0E1319 43..199.12
+    #FF18212B 198.62..207.61
+    #FF243241 207.11..216.1
+    #FF34485C 215.6..224.58
+    #FF4F6B85 224.08..241.56
+  moon 13..18:
+    #FFFFF59D -0.86..119.89
+  stoplight 108..115:
+    #FF2E7D32 -0.86..94.43
+    #FFC62828 93.93..207.61
+    #FF2E7D32 207.11..241.56
+  lux path #FFFFFFFF width 1.6: 170 points from 0.55,18 to 239.65,18 y 18..108 crc 4280c9e1
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 238,75.8
+  dim #88000000 0..81.19
+  dim #88000000 183.06..240
+  bracket #FF4DD0E1 x=81.19
+  bracket #FF4DD0E1 x=183.06
+  event SS tick x=16.98 label at 16.98
+  event EENT tick x=33.25
+  event MS tick x=120.64 label at 120.64
+  event BMNT tick x=206.78 label at 206.78
+  event SR tick x=223.02
+  hour ticks: 13.29 30.26 47.24 64.22 81.19 98.17 115.15 132.13 149.1 166.08 183.06 200.03 217.01 233.99
+  hour labels (every 3 h): 18@13.29 21@64.22 00@115.15 03@149.1 06@200.03
+view 400x128 px, density 1
+  clear #FF000000
+  range 2027-03-13T22:13:02.509Z .. 2027-03-14T12:21:14.972Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -1.43..29.72
+    #FF34485C 29.22..41.51
+    #FF243241 41.01..58.01
+    #FF18212B 57.51..72.16
+    #FF0E1319 71.66..331.53
+    #FF18212B 331.03..345.68
+    #FF243241 345.18..359.83
+    #FF34485C 359.33..373.97
+    #FF4F6B85 373.47..402.27
+  moon 13..18:
+    #FFFFF59D -1.43..199.49
+  stoplight 108..115:
+    #FF2E7D32 -1.43..157.05
+    #FFC62828 156.55..345.68
+    #FF2E7D32 345.18..402.27
+  lux path #FFFFFFFF width 1.6: 170 points from 0.92,18 to 399.41,18 y 18..108 crc 65871644
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 398,75.8
+  dim #88000000 0..135.32
+  dim #88000000 305.09..400
+  bracket #FF4DD0E1 x=135.32
+  bracket #FF4DD0E1 x=305.09
+  event SS tick x=28.29 label at 28.29
+  event EENT tick x=55.42
+  event MS tick x=201.06 label at 201.06
+  event BMNT tick x=344.63 label at 344.63
+  event SR tick x=371.71
+  hour ticks: 22.14 50.44 78.73 107.03 135.32 163.62 191.91 220.21 248.5 276.8 305.09 333.39 361.68 389.98
+  hour labels (every 2 h): 18@22.14 20@78.73 22@135.32 00@191.91 04@276.8 06@333.39 08@389.98
+view 320x128 px, density 1
+  clear #FF000000
+  range 2027-03-13T22:13:02.509Z .. 2027-03-14T12:21:14.972Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -1.15..23.87
+    #FF34485C 23.37..33.31
+    #FF243241 32.81..46.51
+    #FF18212B 46.01..57.83
+    #FF0E1319 57.33..265.33
+    #FF18212B 264.83..276.64
+    #FF243241 276.14..287.96
+    #FF34485C 287.46..299.28
+    #FF4F6B85 298.78..321.91
+  moon 13..18:
+    #FFFFF59D -1.15..159.69
+  stoplight 108..115:
+    #FF2E7D32 -1.15..125.74
+    #FFC62828 125.24..276.64
+    #FF2E7D32 276.14..321.91
+  lux path #FFFFFFFF width 1.6: 170 points from 0.74,18 to 319.53,18 y 18..108 crc 58513a84
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 318,75.8
+  dim #88000000 0..108.26
+  dim #88000000 244.08..320
+  bracket #FF4DD0E1 x=108.26
+  bracket #FF4DD0E1 x=244.08
+  event SS tick x=22.64 label at 22.64
+  event EENT tick x=44.33
+  event MS tick x=160.85 label at 160.85
+  event BMNT tick x=275.7 label at 275.7
+  event SR tick x=297.36
+  hour ticks: 17.72 40.35 62.99 85.62 108.26 130.9 153.53 176.17 198.8 221.44 244.08 266.71 289.35 311.98
+  hour labels (every 2 h): 18@17.72 20@62.99 22@108.26 00@153.53 04@221.44 06@266.71 08@311.98
+view 840x336 px, density 2.62
+  clear #FF000000
+  range 2027-03-13T22:13:02.509Z .. 2027-03-14T12:21:14.972Z
+  bands: label 0..34.12 moon 34.12..47.25 chart 47.25..283.5 stoplight 283.5..301.88
+  sky 34.12..283.5:
+    #FF4F6B85 -3.01..61.86
+    #FF34485C 61.36..86.62
+    #FF243241 86.12..121.28
+    #FF18212B 120.78..150.99
+    #FF0E1319 150.49..695.67
+    #FF18212B 695.17..725.38
+    #FF243241 724.88..755.09
+    #FF34485C 754.59..784.79
+    #FF4F6B85 784.29..844.21
+  moon 34.12..47.25:
+    #FFFFF59D -3.01..418.38
+  stoplight 283.5..301.88:
+    #FF2E7D32 -3.01..329.25
+    #FFC62828 328.75..725.38
+    #FF2E7D32 724.88..844.21
+  lux path #FFFFFFFF width 4.2: 170 points from 1.94,47.25 to 838.76,47.25 y 47.25..283.5 crc 27b4a8c8
+  threshold dashed #CCFFFFFF y=204.21 label "2.2 mlux" right at 834.75,198.96
+  dim #88000000 0..284.18
+  dim #88000000 640.7..840
+  bracket #FF4DD0E1 x=284.18
+  bracket #FF4DD0E1 x=640.7
+  event SS tick x=59.42 label at 59.42
+  event EENT tick x=116.37
+  event MS tick x=422.23 label at 422.23
+  event BMNT tick x=723.72 label at 723.72
+  event SR tick x=780.58
+  hour ticks: 46.5 105.92 165.34 224.76 284.18 343.6 403.02 462.44 521.86 581.28 640.7 700.12 759.54 818.96
+  hour labels (every 2 h): 18@46.5 20@165.34 22@284.18 00@403.02 04@581.28 06@700.12 08@818.96
+== Southern Iran Mon 16 NOV 26
+view 240x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T12:25:03.780Z .. 2026-11-17T03:40:55.251Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.02..17.52
+    #FF34485C 17.02..22.76
+    #FF243241 22.26..30.62
+    #FF18212B 30.12..38.48
+    #FF0E1319 37.98..203.57
+    #FF18212B 203.07..211.43
+    #FF243241 210.93..219.29
+    #FF34485C 218.79..225.85
+    #FF4F6B85 225.35..241.57
+  moon 13..18:
+    #FFFFF59D -0.02..107.92
+  stoplight 108..115:
+    #FF2E7D32 -0.02..90.89
+    #FFC62828 90.39..210.12
+    #FF2E7D32 209.62..241.57
+  lux path #FFFFFFFF width 1.6: 183 points from 1.29,18 to 239.76,18 y 18..108 crc 44196417
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 238,75.8
+  dim #88000000 0..29.66
+  dim #88000000 210.31..240
+  bracket #FF4DD0E1 x=29.66
+  bracket #FF4DD0E1 x=210.31
+  event SS tick x=15.72 label at 15.72
+  event EENT tick x=29.66
+  event MS tick x=107.62 label at 107.62
+  event BMNT tick x=210.31 label at 210.31
+  event SR tick x=224.28
+  hour ticks: 1.29 17.02 32.74 48.46 64.19 79.91 95.63 111.35 127.08 142.8 158.52 174.25 189.97 205.69 221.42 237.14
+  hour labels (every 3 h): 18@32.74 21@79.91 00@127.08 03@174.25 06@221.42
+view 400x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T12:25:03.780Z .. 2026-11-17T03:40:55.251Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.03..28.86
+    #FF34485C 28.36..37.6
+    #FF243241 37.1..50.7
+    #FF18212B 50.2..63.8
+    #FF0E1319 63.3..338.95
+    #FF18212B 338.45..352.06
+    #FF243241 351.56..365.16
+    #FF34485C 364.66..376.08
+    #FF4F6B85 375.58..402.28
+  moon 13..18:
+    #FFFFF59D -0.03..179.54
+  stoplight 108..115:
+    #FF2E7D32 -0.03..151.15
+    #FFC62828 150.65..349.87
+    #FF2E7D32 349.37..402.28
+  lux path #FFFFFFFF width 1.6: 183 points from 2.16,18 to 399.6,18 y 18..108 crc 854e7cb6
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 398,75.8
+  dim #88000000 0..49.44
+  dim #88000000 350.52..400
+  bracket #FF4DD0E1 x=49.44
+  bracket #FF4DD0E1 x=350.52
+  event SS tick x=26.2 label at 26.2
+  event EENT tick x=49.44
+  event MS tick x=179.36 label at 179.36
+  event BMNT tick x=350.52 label at 350.52
+  event SR tick x=373.8
+  hour ticks: 2.16 28.36 54.57 80.77 106.98 133.18 159.39 185.59 211.8 238 264.21 290.41 316.62 342.82 369.03 395.23
+  hour labels (every 2 h): 18@54.57 20@106.98 22@159.39 00@211.8 02@264.21 04@316.62 06@369.03
+view 320x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T12:25:03.780Z .. 2026-11-17T03:40:55.251Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.02..23.19
+    #FF34485C 22.69..30.18
+    #FF243241 29.68..40.66
+    #FF18212B 40.16..51.14
+    #FF0E1319 50.64..271.26
+    #FF18212B 270.76..281.74
+    #FF243241 281.24..292.23
+    #FF34485C 291.73..300.96
+    #FF4F6B85 300.46..321.93
+  moon 13..18:
+    #FFFFF59D -0.02..143.73
+  stoplight 108..115:
+    #FF2E7D32 -0.02..121.02
+    #FFC62828 120.52..280
+    #FF2E7D32 279.5..321.93
+  lux path #FFFFFFFF width 1.6: 183 points from 1.72,18 to 319.68,18 y 18..108 crc 4358a599
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 318,75.8
+  dim #88000000 0..39.55
+  dim #88000000 280.42..320
+  bracket #FF4DD0E1 x=39.55
+  bracket #FF4DD0E1 x=280.42
+  event SS tick x=20.96 label at 20.96
+  event EENT tick x=39.55
+  event MS tick x=143.49 label at 143.49
+  event BMNT tick x=280.42 label at 280.42
+  event SR tick x=299.04
+  hour ticks: 1.72 22.69 43.65 64.62 85.58 106.54 127.51 148.47 169.44 190.4 211.36 232.33 253.29 274.26 295.22 316.18
+  hour labels (every 2 h): 18@43.65 20@85.58 22@127.51 00@169.44 02@211.36 04@253.29 06@295.22
+view 840x336 px, density 2.62
+  clear #FF000000
+  range 2026-11-16T12:25:03.780Z .. 2026-11-17T03:40:55.251Z
+  bands: label 0..34.12 moon 34.12..47.25 chart 47.25..283.5 stoplight 283.5..301.88
+  sky 34.12..283.5:
+    #FF4F6B85 -0.06..60.06
+    #FF34485C 59.56..78.4
+    #FF243241 77.9..105.92
+    #FF18212B 105.42..133.43
+    #FF0E1319 132.93..711.25
+    #FF18212B 710.75..738.77
+    #FF243241 738.27..766.28
+    #FF34485C 765.78..789.21
+    #FF4F6B85 788.71..844.24
+  moon 34.12..47.25:
+    #FFFFF59D -0.06..376.48
+  stoplight 283.5..301.88:
+    #FF2E7D32 -0.06..316.87
+    #FFC62828 316.37..734.18
+    #FF2E7D32 733.68..844.24
+  lux path #FFFFFFFF width 4.2: 183 points from 4.53,47.25 to 839.16,47.25 y 47.25..283.5 crc 80cbd737
+  threshold dashed #CCFFFFFF y=204.21 label "2.2 mlux" right at 834.75,198.96
+  dim #88000000 0..103.82
+  dim #88000000 736.1..840
+  bracket #FF4DD0E1 x=103.82
+  bracket #FF4DD0E1 x=736.1
+  event SS tick x=55.03 label at 55.03
+  event EENT tick x=103.82
+  event MS tick x=376.67 label at 376.67
+  event BMNT tick x=736.1 label at 736.1
+  event SR tick x=784.97
+  hour ticks: 4.53 59.56 114.59 169.62 224.65 279.68 334.71 389.74 444.77 499.8 554.83 609.86 664.89 719.92 774.95 829.98
+  hour labels (every 2 h): 18@114.59 20@224.65 22@334.71 00@444.77 02@554.83 04@664.89 06@774.95
+== Sydney, Army, concealment Mon 16 NOV 26
+view 240x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T07:37:00.656Z .. 2026-11-16T19:42:32.956Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.67..21.34
+    #FF34485C 20.84..29.61
+    #FF243241 29.11..41.18
+    #FF18212B 40.68..52.76
+    #FF0E1319 52.26..190.04
+    #FF18212B 189.54..201.62
+    #FF243241 201.12..211.54
+    #FF34485C 211.04..221.46
+    #FF4F6B85 220.96..241.31
+  moon 13..18:
+    #FFFFF59D -0.67..128.84
+  stoplight 108..115:
+    #FFC62828 -0.67..79.22
+    #FF2E7D32 78.72..199.96
+    #FFC62828 199.46..241.31
+  lux path #FFFFFFFF width 1.6: 145 points from 0.99,18 to 239.16,18 y 18..108 crc 27e3ec9b
+  dim #88000000 0..40.02
+  dim #88000000 199.98..240
+  bracket #FF4DD0E1 x=40.02
+  bracket #FF4DD0E1 x=199.98
+  event SS tick x=19.85 label at 19.85
+  event EENT tick x=40.02
+  event MS tick x=129.6 label at 129.6
+  event BMNT tick x=199.98 label at 199.98
+  event SR tick x=220.15
+  hour ticks: 7.6 27.45 47.3 67.15 86.99 106.84 126.69 146.54 166.38 186.23 206.08 225.93
+  hour labels (every 3 h): 21@47.3 00@106.84 03@166.38 06@225.93
+view 400x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T07:37:00.656Z .. 2026-11-16T19:42:32.956Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -1.11..35.23
+    #FF34485C 34.73..49.01
+    #FF243241 48.51..68.31
+    #FF18212B 67.81..87.6
+    #FF0E1319 87.1..316.4
+    #FF18212B 315.9..335.69
+    #FF243241 335.19..352.23
+    #FF34485C 351.73..368.77
+    #FF4F6B85 368.27..401.85
+  moon 13..18:
+    #FFFFF59D -1.11..214.4
+  stoplight 108..115:
+    #FFC62828 -1.11..131.71
+    #FF2E7D32 131.21..332.94
+    #FFC62828 332.44..401.85
+  lux path #FFFFFFFF width 1.6: 145 points from 1.65,18 to 398.59,18 y 18..108 crc ebfe0c5c
+  dim #88000000 0..66.7
+  dim #88000000 333.3..400
+  bracket #FF4DD0E1 x=66.7
+  bracket #FF4DD0E1 x=333.3
+  event SS tick x=33.08 label at 33.08
+  event EENT tick x=66.7 label at 66.7
+  event MS tick x=215.99 label at 215.99
+  event BMNT tick x=333.3 label at 333.3
+  event SR tick x=366.92 label at 366.92
+  hour ticks: 12.67 45.75 78.83 111.91 144.99 178.07 211.15 244.23 277.31 310.38 343.46 376.54
+  hour labels (every 2 h): 20@45.75 22@111.91 00@178.07 02@244.23 04@310.38 06@376.54
+view 320x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T07:37:00.656Z .. 2026-11-16T19:42:32.956Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.89..28.28
+    #FF34485C 27.78..39.31
+    #FF243241 38.81..54.74
+    #FF18212B 54.24..70.18
+    #FF0E1319 69.68..253.22
+    #FF18212B 252.72..268.65
+    #FF243241 268.15..281.89
+    #FF34485C 281.39..295.12
+    #FF4F6B85 294.62..321.58
+  moon 13..18:
+    #FFFFF59D -0.89..171.62
+  stoplight 108..115:
+    #FFC62828 -0.89..105.47
+    #FF2E7D32 104.97..266.45
+    #FFC62828 265.95..321.58
+  lux path #FFFFFFFF width 1.6: 145 points from 1.32,18 to 318.88,18 y 18..108 crc 5a309bdf
+  dim #88000000 0..53.36
+  dim #88000000 266.64..320
+  bracket #FF4DD0E1 x=53.36
+  bracket #FF4DD0E1 x=266.64
+  event SS tick x=26.46 label at 26.46
+  event EENT tick x=53.36
+  event MS tick x=172.8 label at 172.8
+  event BMNT tick x=266.64 label at 266.64
+  event SR tick x=293.54
+  hour ticks: 10.14 36.6 63.07 89.53 115.99 142.45 168.92 195.38 221.84 248.31 274.77 301.23
+  hour labels (every 2 h): 20@36.6 22@89.53 00@142.45 02@195.38 04@248.31 06@301.23
+view 840x336 px, density 2.62
+  clear #FF000000
+  range 2026-11-16T07:37:00.656Z .. 2026-11-16T19:42:32.956Z
+  bands: label 0..34.12 moon 34.12..47.25 chart 47.25..283.5 stoplight 283.5..301.88
+  sky 34.12..283.5:
+    #FF4F6B85 -2.33..73.43
+    #FF34485C 72.93..102.37
+    #FF243241 101.87..142.89
+    #FF18212B 142.39..183.41
+    #FF0E1319 182.91..663.88
+    #FF18212B 663.38..704.41
+    #FF243241 703.91..739.14
+    #FF34485C 738.64..773.87
+    #FF4F6B85 773.37..843.34
+  moon 34.12..47.25:
+    #FFFFF59D -2.33..449.7
+  stoplight 283.5..301.88:
+    #FFC62828 -2.33..276.03
+    #FF2E7D32 275.53..698.62
+    #FFC62828 698.12..843.34
+  lux path #FFFFFFFF width 4.2: 145 points from 3.46,47.25 to 837.05,47.25 y 47.25..283.5 crc 1a00f2e6
+  dim #88000000 0..140.07
+  dim #88000000 699.94..840
+  bracket #FF4DD0E1 x=140.07
+  bracket #FF4DD0E1 x=699.94
+  event SS tick x=69.47 label at 69.47
+  event EENT tick x=140.07
+  event MS tick x=453.59 label at 453.59
+  event BMNT tick x=699.94 label at 699.94
+  event SR tick x=770.53
+  hour ticks: 26.62 96.08 165.55 235.01 304.48 373.94 443.41 512.88 582.34 651.81 721.27 790.74
+  hour labels (every 2 h): 20@96.08 22@235.01 00@373.94 02@512.88 04@651.81 06@790.74
+== Longyearbyen polar night Mon 21 DEC 26
+view 240x128 px, density 1
+  clear #FF000000
+  range 2026-12-21T11:00:00.000Z .. 2026-12-22T11:00:00.000Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF243241 0..9.67
+    #FF18212B 9.17..43
+    #FF0E1319 42.5..197.17
+    #FF18212B 196.67..230.5
+    #FF243241 230..241.33
+  moon 13..18:
+    #FFFFF59D 0..241.33
+  stoplight 108..115:
+    #FF2E7D32 0..241.33
+  lux path #FFFFFFFF width 1.6: 289 points from 0,55.41 to 240,51.66 y 44.74..55.41 crc c7af8894
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 238,75.8
+  dim #88000000 0..8.79
+  dim #88000000 229.79..240
+  bracket #FF4DD0E1 x=8.79
+  bracket #FF4DD0E1 x=229.79
+  event EENT tick x=8.79 label at 14
+  event BMNT tick x=229.79 label at 226
+  hour ticks: 0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180 190 200 210 220 230 240
+  hour labels (every 3 h): 15@30 18@60 21@90 00@120 03@150 06@180 09@210
+view 400x128 px, density 1
+  clear #FF000000
+  range 2026-12-21T11:00:00.000Z .. 2026-12-22T11:00:00.000Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF243241 0..15.78
+    #FF18212B 15.28..71.33
+    #FF0E1319 70.83..328.28
+    #FF18212B 327.78..383.83
+    #FF243241 383.33..401.89
+  moon 13..18:
+    #FFFFF59D 0..401.89
+  stoplight 108..115:
+    #FF2E7D32 0..401.89
+  lux path #FFFFFFFF width 1.6: 289 points from 0,55.41 to 400,51.66 y 44.74..55.41 crc 523a7826
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 398,75.8
+  dim #88000000 0..14.66
+  dim #88000000 382.99..400
+  bracket #FF4DD0E1 x=14.66
+  bracket #FF4DD0E1 x=382.99
+  event EENT tick x=14.66 label at 14.66
+  event BMNT tick x=382.99 label at 382.99
+  hour ticks: 0 16.67 33.33 50 66.67 83.33 100 116.67 133.33 150 166.67 183.33 200 216.67 233.33 250 266.67 283.33 300 316.67 333.33 350 366.67 383.33 400
+  hour labels (every 2 h): 14@33.33 16@66.67 18@100 20@133.33 22@166.67 00@200 02@233.33 04@266.67 06@300 08@333.33 10@366.67
+view 320x128 px, density 1
+  clear #FF000000
+  range 2026-12-21T11:00:00.000Z .. 2026-12-22T11:00:00.000Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF243241 0..12.72
+    #FF18212B 12.22..57.17
+    #FF0E1319 56.67..262.72
+    #FF18212B 262.22..307.17
+    #FF243241 306.67..321.61
+  moon 13..18:
+    #FFFFF59D 0..321.61
+  stoplight 108..115:
+    #FF2E7D32 0..321.61
+  lux path #FFFFFFFF width 1.6: 289 points from 0,55.41 to 320,51.66 y 44.74..55.41 crc d12b7908
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 318,75.8
+  dim #88000000 0..11.73
+  dim #88000000 306.39..320
+  bracket #FF4DD0E1 x=11.73
+  bracket #FF4DD0E1 x=306.39
+  event EENT tick x=11.73 label at 14
+  event BMNT tick x=306.39 label at 306
+  hour ticks: 0 13.33 26.67 40 53.33 66.67 80 93.33 106.67 120 133.33 146.67 160 173.33 186.67 200 213.33 226.67 240 253.33 266.67 280 293.33 306.67 320
+  hour labels (every 2 h): 14@26.67 16@53.33 18@80 20@106.67 22@133.33 00@160 02@186.67 04@213.33 06@240 08@266.67 10@293.33
+view 840x336 px, density 2.62
+  clear #FF000000
+  range 2026-12-21T11:00:00.000Z .. 2026-12-22T11:00:00.000Z
+  bands: label 0..34.12 moon 34.12..47.25 chart 47.25..283.5 stoplight 283.5..301.88
+  sky 34.12..283.5:
+    #FF243241 0..32.58
+    #FF18212B 32.08..149.25
+    #FF0E1319 148.75..688.83
+    #FF18212B 688.33..805.5
+    #FF243241 805..843.42
+  moon 34.12..47.25:
+    #FFFFF59D 0..843.42
+  stoplight 283.5..301.88:
+    #FF2E7D32 0..843.42
+  lux path #FFFFFFFF width 4.2: 289 points from 0,145.45 to 840,135.61 y 117.43..145.45 crc 84ae8def
+  threshold dashed #CCFFFFFF y=204.21 label "2.2 mlux" right at 834.75,198.96
+  dim #88000000 0..30.78
+  dim #88000000 804.28..840
+  bracket #FF4DD0E1 x=30.78
+  bracket #FF4DD0E1 x=804.28
+  event EENT tick x=30.78 label at 36.75
+  event BMNT tick x=804.28 label at 803.25
+  hour ticks: 0 35 70 105 140 175 210 245 280 315 350 385 420 455 490 525 560 595 630 665 700 735 770 805 840
+  hour labels (every 2 h): 14@70 16@140 18@210 20@280 22@350 00@420 02@490 04@560 06@630 08@700 10@770
+== Longyearbyen midsummer Mon 21 JUN 27
+view 240x128 px, density 1
+  clear #FF000000
+  range 2027-06-21T11:00:00.000Z .. 2027-06-22T11:00:00.000Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 0..241.33
+  moon 13..18:
+  stoplight 108..115:
+    #FF2E7D32 0..241.33
+  lux path #FFFFFFFF width 1.6: 289 points from 0,18 to 240,18 y 18..18 crc c307c53e
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 238,75.8
+  hour ticks: 0 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180 190 200 210 220 230 240
+  hour labels (every 3 h): 15@20 18@50 21@80 00@110 03@140 06@170 09@200 12@230
+view 400x128 px, density 1
+  clear #FF000000
+  range 2027-06-21T11:00:00.000Z .. 2027-06-22T11:00:00.000Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 0..401.89
+  moon 13..18:
+  stoplight 108..115:
+    #FF2E7D32 0..401.89
+  lux path #FFFFFFFF width 1.6: 289 points from 0,18 to 400,18 y 18..18 crc f5d7d197
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 398,75.8
+  hour ticks: 0 16.67 33.33 50 66.67 83.33 100 116.67 133.33 150 166.67 183.33 200 216.67 233.33 250 266.67 283.33 300 316.67 333.33 350 366.67 383.33 400
+  hour labels (every 2 h): 14@16.67 16@50 18@83.33 20@116.67 22@150 00@183.33 02@216.67 04@250 06@283.33 08@316.67 10@350 12@383.33
+view 320x128 px, density 1
+  clear #FF000000
+  range 2027-06-21T11:00:00.000Z .. 2027-06-22T11:00:00.000Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 0..321.61
+  moon 13..18:
+  stoplight 108..115:
+    #FF2E7D32 0..321.61
+  lux path #FFFFFFFF width 1.6: 289 points from 0,18 to 320,18 y 18..18 crc a57d7a10
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 318,75.8
+  hour ticks: 0 13.33 26.67 40 53.33 66.67 80 93.33 106.67 120 133.33 146.67 160 173.33 186.67 200 213.33 226.67 240 253.33 266.67 280 293.33 306.67 320
+  hour labels (every 2 h): 14@13.33 16@40 18@66.67 20@93.33 22@120 00@146.67 02@173.33 04@200 06@226.67 08@253.33 10@280 12@306.67
+view 840x336 px, density 2.62
+  clear #FF000000
+  range 2027-06-21T11:00:00.000Z .. 2027-06-22T11:00:00.000Z
+  bands: label 0..34.12 moon 34.12..47.25 chart 47.25..283.5 stoplight 283.5..301.88
+  sky 34.12..283.5:
+    #FF4F6B85 0..843.42
+  moon 34.12..47.25:
+  stoplight 283.5..301.88:
+    #FF2E7D32 0..843.42
+  lux path #FFFFFFFF width 4.2: 289 points from 0,47.25 to 840,47.25 y 47.25..47.25 crc 6daa5e7b
+  threshold dashed #CCFFFFFF y=204.21 label "2.2 mlux" right at 834.75,198.96
+  hour ticks: 0 35 70 105 140 175 210 245 280 315 350 385 420 455 490 525 560 595 630 665 700 735 770 805 840
+  hour labels (every 2 h): 14@35 16@105 18@175 20@245 22@315 00@385 02@455 04@525 06@595 08@665 10@735 12@805
+== Kathmandu, dark stratus Mon 16 NOV 26
+view 240x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T10:26:17.352Z .. 2026-11-17T01:41:04.058Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.34..17.22
+    #FF34485C 16.72..23.77
+    #FF243241 23.27..30.33
+    #FF18212B 29.83..38.2
+    #FF0E1319 37.7..204.8
+    #FF18212B 204.3..211.36
+    #FF243241 210.86..219.23
+    #FF34485C 218.73..225.79
+    #FF4F6B85 225.29..241.53
+  moon 13..18:
+    #FFFFF59D -0.34..106.42
+  stoplight 108..115:
+    #FF2E7D32 -0.34..29.02
+    #FFC62828 28.52..212.67
+    #FF2E7D32 212.17..241.53
+  lux path #FFFFFFFF width 1.6: 183 points from 0.97,18 to 239.72,18 y 18..108 crc 963b3033
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 238,75.8
+  dim #88000000 0..29.66
+  dim #88000000 210.32..240
+  bracket #FF4DD0E1 x=29.66
+  bracket #FF4DD0E1 x=210.32
+  event SS tick x=15.74 label at 15.74
+  event EENT tick x=29.66
+  event MS tick x=106.53 label at 106.53
+  event BMNT tick x=210.32 label at 210.32
+  event SR tick x=224.26
+  hour ticks: 12.78 28.52 44.26 60 75.75 91.49 107.23 122.97 138.71 154.45 170.19 185.94 201.68 217.42 233.16
+  hour labels (every 3 h): 18@28.52 21@75.75 00@122.97 03@170.19 06@217.42
+view 400x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T10:26:17.352Z .. 2026-11-17T01:41:04.058Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.56..28.36
+    #FF34485C 27.86..39.29
+    #FF243241 38.79..50.22
+    #FF18212B 49.72..63.34
+    #FF0E1319 62.84..341
+    #FF18212B 340.5..351.93
+    #FF243241 351.43..365.05
+    #FF34485C 364.55..375.98
+    #FF4F6B85 375.48..402.22
+  moon 13..18:
+    #FFFFF59D -0.56..177.03
+  stoplight 108..115:
+    #FF2E7D32 -0.56..48.04
+    #FFC62828 47.54..354.12
+    #FF2E7D32 353.62..402.22
+  lux path #FFFFFFFF width 1.6: 183 points from 1.62,18 to 399.53,18 y 18..108 crc 7ba595a2
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 398,75.8
+  dim #88000000 0..49.43
+  dim #88000000 350.53..400
+  bracket #FF4DD0E1 x=49.43
+  bracket #FF4DD0E1 x=350.53
+  event SS tick x=26.24 label at 26.24
+  event EENT tick x=49.43
+  event MS tick x=177.54 label at 177.54
+  event BMNT tick x=350.53 label at 350.53
+  event SR tick x=373.76
+  hour ticks: 21.3 47.54 73.77 100.01 126.24 152.48 178.71 204.95 231.19 257.42 283.66 309.89 336.13 362.37 388.6
+  hour labels (every 2 h): 18@47.54 20@100.01 22@152.48 00@204.95 02@257.42 04@309.89 06@362.37
+view 320x128 px, density 1
+  clear #FF000000
+  range 2026-11-16T10:26:17.352Z .. 2026-11-17T01:41:04.058Z
+  bands: label 0..13 moon 13..18 chart 18..108 stoplight 108..115
+  sky 13..108:
+    #FF4F6B85 -0.45..22.79
+    #FF34485C 22.29..31.53
+    #FF243241 31.03..40.28
+    #FF18212B 39.78..50.77
+    #FF0E1319 50.27..272.9
+    #FF18212B 272.4..281.65
+    #FF243241 281.15..292.14
+    #FF34485C 291.64..300.89
+    #FF4F6B85 300.39..321.88
+  moon 13..18:
+    #FFFFF59D -0.45..141.72
+  stoplight 108..115:
+    #FF2E7D32 -0.45..38.53
+    #FFC62828 38.03..283.4
+    #FF2E7D32 282.9..321.88
+  lux path #FFFFFFFF width 1.6: 183 points from 1.3,18 to 319.63,18 y 18..108 crc 40f1787e
+  threshold dashed #CCFFFFFF y=77.8 label "2.2 mlux" right at 318,75.8
+  dim #88000000 0..39.54
+  dim #88000000 280.43..320
+  bracket #FF4DD0E1 x=39.54
+  bracket #FF4DD0E1 x=280.43
+  event SS tick x=20.99 label at 20.99
+  event EENT tick x=39.54
+  event MS tick x=142.03 label at 142.03
+  event BMNT tick x=280.43 label at 280.43
+  event SR tick x=299.01
+  hour ticks: 17.04 38.03 59.02 80.01 100.99 121.98 142.97 163.96 184.95 205.94 226.93 247.92 268.9 289.89 310.88
+  hour labels (every 2 h): 18@38.03 20@80.01 22@121.98 00@163.96 02@205.94 04@247.92 06@289.89
+view 840x336 px, density 2.62
+  clear #FF000000
+  range 2026-11-16T10:26:17.352Z .. 2026-11-17T01:41:04.058Z
+  bands: label 0..34.12 moon 34.12..47.25 chart 47.25..283.5 stoplight 283.5..301.88
+  sky 34.12..283.5:
+    #FF4F6B85 -1.18..59
+    #FF34485C 58.5..81.96
+    #FF243241 81.46..104.92
+    #FF18212B 104.42..132.46
+    #FF0E1319 131.96..715.56
+    #FF18212B 715.06..738.51
+    #FF243241 738.01..766.06
+    #FF34485C 765.56..789.02
+    #FF4F6B85 788.52..844.11
+  moon 34.12..47.25:
+    #FFFFF59D -1.18..371.21
+  stoplight 283.5..301.88:
+    #FF2E7D32 -1.18..100.32
+    #FFC62828 99.82..743.1
+    #FF2E7D32 742.6..844.11
+  lux path #FFFFFFFF width 4.2: 183 points from 3.41,47.25 to 839.02,47.25 y 47.25..283.5 crc cf166c5e
+  threshold dashed #CCFFFFFF y=204.21 label "2.2 mlux" right at 834.75,198.96
+  dim #88000000 0..103.81
+  dim #88000000 736.12..840
+  bracket #FF4DD0E1 x=103.81
+  bracket #FF4DD0E1 x=736.12
+  event SS tick x=55.1 label at 55.1
+  event EENT tick x=103.81
+  event MS tick x=372.84 label at 372.84
+  event BMNT tick x=736.12 label at 736.12
+  event SR tick x=784.9
+  hour ticks: 44.73 99.82 154.92 210.01 265.11 320.21 375.3 430.4 485.49 540.59 595.68 650.78 705.87 760.97 816.06
+  hour labels (every 2 h): 18@99.82 20@210.01 22@320.21 00@430.4 02@540.59 04@650.78 06@760.97
+== too short to draw
+view 320x30 px, density 1
+  clear #FF000000
+  range 2026-11-16T20:53:31.678Z .. 2026-11-17T12:53:04.945Z
+  (too short to draw)
+== moon pictures
+moon 112x112 px f=0 waxing: disk c=56,56 r=54 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 32x32 px f=0 waxing: disk c=16,16 r=14 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 112x112 px f=0 waning: disk c=56,56 r=54 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 32x32 px f=0 waning: disk c=16,16 r=14 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 112x112 px f=0 waxing south: disk c=56,56 r=54 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 32x32 px f=0 waxing south: disk c=16,16 r=14 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 112x112 px f=0 waning south: disk c=56,56 r=54 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 32x32 px f=0 waning south: disk c=16,16 r=14 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 112x112 px f=0.004 waxing: disk c=56,56 r=54 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 32x32 px f=0.004 waxing: disk c=16,16 r=14 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 112x112 px f=0.004 waning: disk c=56,56 r=54 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 32x32 px f=0.004 waning: disk c=16,16 r=14 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 112x112 px f=0.004 waxing south: disk c=56,56 r=54 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 32x32 px f=0.004 waxing south: disk c=16,16 r=14 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 112x112 px f=0.004 waning south: disk c=56,56 r=54 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 32x32 px f=0.004 waning south: disk c=16,16 r=14 #FF262B33, unlit, rim #FF6B7380 width 2
+moon 112x112 px f=0.006 waxing: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 53.35 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.006 waxing: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 13.83 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.006 waning: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 53.35 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.006 waning: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 13.83 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.006 waxing south: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 53.35 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.006 waxing south: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 13.83 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.006 waning south: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 53.35 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.006 waning south: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 13.83 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.12 waxing: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 41.04 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.12 waxing: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 10.64 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.12 waning: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 41.04 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.12 waning: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 10.64 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.12 waxing south: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 41.04 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.12 waxing south: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 10.64 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.12 waning south: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 41.04 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.12 waning south: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 10.64 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.25 waxing: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 27 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.25 waxing: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 7 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.25 waning: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 27 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.25 waning: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 7 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.25 waxing south: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 27 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.25 waxing south: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 7 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.25 waning south: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 27 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.25 waning south: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 7 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.5 waxing: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.5 waxing: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.5 waning: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.5 waning: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.5 waxing south: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.5 waxing south: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.5 waning south: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.5 waning south: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.79 waxing: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 31.32 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.79 waxing: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 8.12 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.79 waning: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 31.32 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.79 waning: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 8.12 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.79 waxing south: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 31.32 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.79 waxing south: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 8.12 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.79 waning south: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 31.32 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.79 waning south: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 8.12 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.994 waxing: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 53.35 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.994 waxing: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 13.83 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.994 waning: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 53.35 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.994 waning: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 13.83 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.994 waxing south: disk c=56,56 r=54 #FF262B33, mirrored, lit right half + terminator half-width 53.35 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.994 waxing south: disk c=16,16 r=14 #FF262B33, mirrored, lit right half + terminator half-width 13.83 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.994 waning south: disk c=56,56 r=54 #FF262B33, lit right half + terminator half-width 53.35 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.994 waning south: disk c=16,16 r=14 #FF262B33, lit right half + terminator half-width 13.83 bulging out (gibbous) #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.996 waxing: disk c=56,56 r=54 #FF262B33, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.996 waxing: disk c=16,16 r=14 #FF262B33, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.996 waning: disk c=56,56 r=54 #FF262B33, mirrored, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.996 waning: disk c=16,16 r=14 #FF262B33, mirrored, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.996 waxing south: disk c=56,56 r=54 #FF262B33, mirrored, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.996 waxing south: disk c=16,16 r=14 #FF262B33, mirrored, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=0.996 waning south: disk c=56,56 r=54 #FF262B33, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=0.996 waning south: disk c=16,16 r=14 #FF262B33, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=1 waxing: disk c=56,56 r=54 #FF262B33, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=1 waxing: disk c=16,16 r=14 #FF262B33, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=1 waning: disk c=56,56 r=54 #FF262B33, mirrored, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=1 waning: disk c=16,16 r=14 #FF262B33, mirrored, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=1 waxing south: disk c=56,56 r=54 #FF262B33, mirrored, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=1 waxing south: disk c=16,16 r=14 #FF262B33, mirrored, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 112x112 px f=1 waning south: disk c=56,56 r=54 #FF262B33, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 32x32 px f=1 waning south: disk c=16,16 r=14 #FF262B33, lit full disk #FFF2EEDB, rim #FF6B7380 width 2
+moon 4x4 px f=0.5 waxing: nothing drawn
+moon 60x40 px f=0.5 waxing: disk c=30,20 r=19 #FF262B33, lit right half + terminator half-width 0 bulging in (crescent) #FFF2EEDB, rim #FF6B7380 width 1

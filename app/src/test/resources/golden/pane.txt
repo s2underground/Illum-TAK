@@ -1,0 +1,904 @@
+== My Pos, Washington DC, defaults
+location: My Pos | 38.88950, -77.03530
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 35% of EENT–BMNT (1754R–0552R) is HLL · USAF · NVG ops
+banner moon: "Moon 47% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point. Zulu underneath.
+  row: Sunset = 1654R{small:\n2154Z} | EENT = 1754R{small:\n2254Z}
+  row: BMNT = 0552R{small:\n1052Z} | Sunrise = 0653R{small:\n1153Z}
+  row: Moonrise = 1237R{small: @112°} | Moonset = 2309R{small: @251°}
+  row: Illum = 47% ↑{small:\nFirst Quarter} | Moon max = 35°{small:\n@ 1754R}
+  row: Moonlight = 9.5 mlux{small:\npeak @ 1759R} | Window = 1754R–0552R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1754R–2059R  MEDIUM shadows, pointing NE.
+  • 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2229R–0552R  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1754R–2159R, 0549R–0552R (twilight). The rest of the window is LLL.
+  • Moon below 30° for 29% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC, two nights ahead, all twilight, no Zulu
+location: Map Ctr | 38.88950, -77.03530
+date: Night of Wed 18 NOV 26
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 56% of EENT–BMNT (1753R–0554R) is HLL · USAF · NVG ops
+banner moon: "Moon 67% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point.
+  row: Sunset = 1652R | EENT = 1753R
+  row: BMNT = 0554R | Sunrise = 0655R
+  row: EECT = 1721R | BMCT = 0627R
+  row: EEAT = 1825R | BMAT = 0522R
+  row: Moonrise = 1325R{small: @098°} | Moonset = 0114R{small: @266°}
+  row: Illum = 67% ↑{small:\nWaxing Gibbous} | Moon max = 46°{small:\n@ 1918R}
+  row: Moonlight = 26.9 mlux{small:\npeak @ 1928R} | Window = 1753R–0554R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: MODERATE: some long shadows color=#FFFFF176
+  • 1753R–1848R  MEDIUM shadows, pointing N.
+  • 1848R–1953R  SHORT shadows (moon high).
+  • 1953R–2323R  MEDIUM shadows, pointing NE.
+  • 2323R–0053R  LONG shadows, pointing E. Moon low in the W: NVG glare looking W.
+  • 0053R–0554R  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1753R–0033R, 0553R–0554R (twilight). The rest of the window is LLL.
+  • Moon below 30° for 24% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC point, terrain on, ridge to the east
+location: Map point | 38.89000, -77.04000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED (terrain)
+  sub: 35% of EENT–BMNT (1754R–0552R) is HLL · USAF · NVG ops\nDoctrine (flat terrain): AMBER · MIXED · HLL 35%
+banner moon: "Moon 47% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point. Zulu underneath.
+  row: Sunset = 1654R{small:\n2154Z} | EENT = 1754R{small:\n2254Z}
+  row: BMNT = 0552R{small:\n1052Z} | Sunrise = 0653R{small:\n1153Z}
+  row: Moonrise = 1237R{small: @112°} | Moonset = 2309R{small: @251°}
+  row: Clears terrain = 1337R{small: @122°} | Behind terrain = --
+  row: Illum = 47% ↑{small:\nFirst Quarter} | Moon max = 35°{small:\n@ 1754R}
+  row: Moonlight = 9.5 mlux{small:\npeak @ 1759R} | Window = 1754R–0552R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1754R–2059R  MEDIUM shadows, pointing NE.
+  • 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2229R–0552R  No moon shadows (moon down or too dim).
+notes:
+  • Terrain on (beyond doctrine): skyline from elevation data within 20 km. Highest: 13° to the E. Bare earth only, for this exact point. (Elevation read in 1.2 s.)
+  • HLL: 1754R–2159R, 0549R–0552R (twilight). The rest of the window is LLL.
+  • Moon below 30° for 29% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R · terrain
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC point, terrain on, partial coverage
+location: Map point | 38.89000, -77.04000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED (terrain)
+  sub: 35% of EENT–BMNT (1754R–0552R) is HLL · USAF · NVG ops\nDoctrine (flat terrain): AMBER · MIXED · HLL 35%
+banner moon: "Moon 47% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point. Zulu underneath.
+  row: Sunset = 1654R{small:\n2154Z} | EENT = 1754R{small:\n2254Z}
+  row: BMNT = 0552R{small:\n1052Z} | Sunrise = 0653R{small:\n1153Z}
+  row: Moonrise = 1237R{small: @112°} | Moonset = 2309R{small: @251°}
+  row: Clears terrain = 1337R{small: @122°} | Behind terrain = --
+  row: Illum = 47% ↑{small:\nFirst Quarter} | Moon max = 35°{small:\n@ 1754R}
+  row: Moonlight = 9.5 mlux{small:\npeak @ 1759R} | Window = 1754R–0552R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1754R–2059R  MEDIUM shadows, pointing NE.
+  • 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2229R–0552R  No moon shadows (moon down or too dim).
+notes:
+  • Terrain on (beyond doctrine): skyline from elevation data within 20 km. Highest: 13° to the E. Bare earth only, for this exact point. (Elevation read in 0.1 s.)
+  • Elevation data covers only 51% of the area around this point.
+  • HLL: 1754R–2159R, 0549R–0552R (twilight). The rest of the window is LLL.
+  • Moon below 30° for 29% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R · terrain
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC, terrain on, no elevation data
+location: Map point | 38.88950, -77.03530
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 35% of EENT–BMNT (1754R–0552R) is HLL · USAF · NVG ops
+banner moon: "Moon 47% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point. Zulu underneath.
+  row: Sunset = 1654R{small:\n2154Z} | EENT = 1754R{small:\n2254Z}
+  row: BMNT = 0552R{small:\n1052Z} | Sunrise = 0653R{small:\n1153Z}
+  row: Moonrise = 1237R{small: @112°} | Moonset = 2309R{small: @251°}
+  row: Illum = 47% ↑{small:\nFirst Quarter} | Moon max = 35°{small:\n@ 1754R}
+  row: Moonlight = 9.5 mlux{small:\npeak @ 1759R} | Window = 1754R–0552R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1754R–2059R  MEDIUM shadows, pointing NE.
+  • 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2229R–0552R  No moon shadows (moon down or too dim).
+notes:
+  • Terrain is on, but no elevation data is loaded for this point. Showing doctrine (flat terrain) results.
+  • HLL: 1754R–2159R, 0549R–0552R (twilight). The rest of the window is LLL.
+  • Moon below 30° for 29% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC, terrain on, elevation read failed
+location: Map point | 38.88950, -77.03530
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 35% of EENT–BMNT (1754R–0552R) is HLL · USAF · NVG ops
+banner moon: "Moon 47% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point. Zulu underneath.
+  row: Sunset = 1654R{small:\n2154Z} | EENT = 1754R{small:\n2254Z}
+  row: BMNT = 0552R{small:\n1052Z} | Sunrise = 0653R{small:\n1153Z}
+  row: Moonrise = 1237R{small: @112°} | Moonset = 2309R{small: @251°}
+  row: Illum = 47% ↑{small:\nFirst Quarter} | Moon max = 35°{small:\n@ 1754R}
+  row: Moonlight = 9.5 mlux{small:\npeak @ 1759R} | Window = 1754R–0552R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1754R–2059R  MEDIUM shadows, pointing NE.
+  • 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2229R–0552R  No moon shadows (moon down or too dim).
+notes:
+  • Could not read elevation data. Showing doctrine (flat terrain) results.
+  • HLL: 1754R–2159R, 0549R–0552R (twilight). The rest of the window is LLL.
+  • Moon below 30° for 29% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC, terrain switch off (status ignored)
+location: Map point | 38.88950, -77.03530
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 35% of EENT–BMNT (1754R–0552R) is HLL · USAF · NVG ops
+banner moon: "Moon 47% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point. Zulu underneath.
+  row: Sunset = 1654R{small:\n2154Z} | EENT = 1754R{small:\n2254Z}
+  row: BMNT = 0552R{small:\n1052Z} | Sunrise = 0653R{small:\n1153Z}
+  row: Moonrise = 1237R{small: @112°} | Moonset = 2309R{small: @251°}
+  row: Illum = 47% ↑{small:\nFirst Quarter} | Moon max = 35°{small:\n@ 1754R}
+  row: Moonlight = 9.5 mlux{small:\npeak @ 1759R} | Window = 1754R–0552R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1754R–2059R  MEDIUM shadows, pointing NE.
+  • 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2229R–0552R  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1754R–2159R, 0549R–0552R (twilight). The rest of the window is LLL.
+  • Moon below 30° for 29% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Southern Iran from a US tablet, local time at the point
+location: Map point | 28.00000, 55.50000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 34% of EENT–BMNT (1748C*–0518C*) is HLL · USAF · NVG ops
+banner moon: "Moon 44% illuminated, waxing" southern=false
+times zone: Times in C* = UTC+3:30 (IRST), local time at this point. Zulu underneath.
+  row: Sunset = 1655C*{small:\n1325Z} | EENT = 1748C*{small:\n1418Z}
+  row: BMNT = 0518C*{small:\n0148Z} | Sunrise = 0611C*{small:\n0241Z}
+  row: Moonrise = 1144C*{small: @111°} | Moonset = 2246C*{small: @251°}
+  row: Illum = 44% ↑{small:\nWaxing Crescent} | Moon max = 43°{small:\n@ 1748C*}
+  row: Moonlight = 10.4 mlux{small:\npeak @ 1748C*} | Window = 1748C*–0518C*{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1748C*–2058C*  MEDIUM shadows, pointing NE.
+  • 2058C*–2208C*  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2208C*–0518C*  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1748C*–2143C*. The rest of the window is LLL.
+  • Moon below 30° for 24% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times C*
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 44%↑ | R 1144 / S 2246 | 34% | moon "Moon 44% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 54%↑ | R 1217 / S 2341 | 45% | moon "Moon 54% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 63%↑ | R 1247 / S 0037 | 54% | moon "Moon 63% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 73%↑ | R 1317 / S 0133 | 63% | moon "Moon 73% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 82%↑ | R 1347 / S 0232 | 72% | moon "Moon 82% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 89%↑ | R 1419 / S 0335 | 82% | moon "Moon 89% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 95%↑ | R 1456 / S 0442 | 93% | moon "Moon 95% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Southern Iran, military time zone
+location: Map point | 28.00000, 55.50000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 34% of EENT–BMNT (1818D–0548D) is HLL · USAF · NVG ops
+banner moon: "Moon 44% illuminated, waxing" southern=false
+times zone: Times in D = UTC+4, military time zone at this longitude. Zulu underneath.
+  row: Sunset = 1725D{small:\n1325Z} | EENT = 1818D{small:\n1418Z}
+  row: BMNT = 0548D{small:\n0148Z} | Sunrise = 0641D{small:\n0241Z}
+  row: Moonrise = 1214D{small: @111°} | Moonset = 2316D{small: @251°}
+  row: Illum = 44% ↑{small:\nWaxing Crescent} | Moon max = 43°{small:\n@ 1818D}
+  row: Moonlight = 10.4 mlux{small:\npeak @ 1818D} | Window = 1818D–0548D{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1818D–2128D  MEDIUM shadows, pointing NE.
+  • 2128D–2238D  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2238D–0548D  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1818D–2213D. The rest of the window is LLL.
+  • Moon below 30° for 24% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times D
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 44%↑ | R 1214 / S 2316 | 34% | moon "Moon 44% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 54%↑ | R 1247 / S 0011 | 45% | moon "Moon 54% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 63%↑ | R 1317 / S 0107 | 54% | moon "Moon 63% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 73%↑ | R 1347 / S 0203 | 63% | moon "Moon 73% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 82%↑ | R 1417 / S 0302 | 72% | moon "Moon 82% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 89%↑ | R 1449 / S 0405 | 82% | moon "Moon 89% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 95%↑ | R 1526 / S 0512 | 93% | moon "Moon 95% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Southern Iran, 1.0 setting "ao"
+location: Map point | 28.00000, 55.50000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 34% of EENT–BMNT (1818D–0548D) is HLL · USAF · NVG ops
+banner moon: "Moon 44% illuminated, waxing" southern=false
+times zone: Times in D = UTC+4, military time zone at this longitude. Zulu underneath.
+  row: Sunset = 1725D{small:\n1325Z} | EENT = 1818D{small:\n1418Z}
+  row: BMNT = 0548D{small:\n0148Z} | Sunrise = 0641D{small:\n0241Z}
+  row: Moonrise = 1214D{small: @111°} | Moonset = 2316D{small: @251°}
+  row: Illum = 44% ↑{small:\nWaxing Crescent} | Moon max = 43°{small:\n@ 1818D}
+  row: Moonlight = 10.4 mlux{small:\npeak @ 1818D} | Window = 1818D–0548D{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1818D–2128D  MEDIUM shadows, pointing NE.
+  • 2128D–2238D  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2238D–0548D  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1818D–2213D. The rest of the window is LLL.
+  • Moon below 30° for 24% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times D
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 44%↑ | R 1214 / S 2316 | 34% | moon "Moon 44% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 54%↑ | R 1247 / S 0011 | 45% | moon "Moon 54% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 63%↑ | R 1317 / S 0107 | 54% | moon "Moon 63% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 73%↑ | R 1347 / S 0203 | 63% | moon "Moon 73% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 82%↑ | R 1417 / S 0302 | 72% | moon "Moon 82% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 89%↑ | R 1449 / S 0405 | 82% | moon "Moon 89% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 95%↑ | R 1526 / S 0512 | 93% | moon "Moon 95% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Southern Iran, Zulu
+location: Map point | 28.00000, 55.50000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 34% of EENT–BMNT (1418Z–0148Z) is HLL · USAF · NVG ops
+banner moon: "Moon 44% illuminated, waxing" southern=false
+times zone: Times in Zulu (UTC)
+  row: Sunset = 1325Z | EENT = 1418Z
+  row: BMNT = 0148Z | Sunrise = 0241Z
+  row: Moonrise = 0814Z{small: @111°} | Moonset = 1916Z{small: @251°}
+  row: Illum = 44% ↑{small:\nWaxing Crescent} | Moon max = 43°{small:\n@ 1418Z}
+  row: Moonlight = 10.4 mlux{small:\npeak @ 1418Z} | Window = 1418Z–0148Z{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1418Z–1728Z  MEDIUM shadows, pointing NE.
+  • 1728Z–1838Z  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 1838Z–0148Z  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1418Z–1813Z. The rest of the window is LLL.
+  • Moon below 30° for 24% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times Z
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 44%↑ | R 0814 / S 1916 | 34% | moon "Moon 44% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 54%↑ | R 0847 / S 2011 | 45% | moon "Moon 54% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 63%↑ | R 0917 / S 2107 | 54% | moon "Moon 63% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 73%↑ | R 0947 / S 2203 | 63% | moon "Moon 73% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 82%↑ | R 1017 / S 2302 | 72% | moon "Moon 82% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 89%↑ | R 1049 / S 0005 | 82% | moon "Moon 89% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 95%↑ | R 1126 / S 0112 | 93% | moon "Moon 95% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Southern Iran, manual +3.5
+location: Map point | 28.00000, 55.50000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 34% of EENT–BMNT (1748C*–0518C*) is HLL · USAF · NVG ops
+banner moon: "Moon 44% illuminated, waxing" southern=false
+times zone: Times in C* = UTC+3:30, manual setting. Zulu underneath.
+  row: Sunset = 1655C*{small:\n1325Z} | EENT = 1748C*{small:\n1418Z}
+  row: BMNT = 0518C*{small:\n0148Z} | Sunrise = 0611C*{small:\n0241Z}
+  row: Moonrise = 1144C*{small: @111°} | Moonset = 2246C*{small: @251°}
+  row: Illum = 44% ↑{small:\nWaxing Crescent} | Moon max = 43°{small:\n@ 1748C*}
+  row: Moonlight = 10.4 mlux{small:\npeak @ 1748C*} | Window = 1748C*–0518C*{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1748C*–2058C*  MEDIUM shadows, pointing NE.
+  • 2058C*–2208C*  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2208C*–0518C*  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1748C*–2143C*. The rest of the window is LLL.
+  • Moon below 30° for 24% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times C*
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 44%↑ | R 1144 / S 2246 | 34% | moon "Moon 44% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 54%↑ | R 1217 / S 2341 | 45% | moon "Moon 54% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 63%↑ | R 1247 / S 0037 | 54% | moon "Moon 63% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 73%↑ | R 1317 / S 0133 | 63% | moon "Moon 73% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 82%↑ | R 1347 / S 0232 | 72% | moon "Moon 82% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 89%↑ | R 1419 / S 0335 | 82% | moon "Moon 89% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 95%↑ | R 1456 / S 0442 | 93% | moon "Moon 95% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Southern Iran, no time zone map, device far away
+location: Map point | 28.00000, 55.50000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 34% of EENT–BMNT (1818D–0548D) is HLL · USAF · NVG ops
+banner moon: "Moon 44% illuminated, waxing" southern=false
+times zone: Times in D = UTC+4, military time zone at this longitude. Zulu underneath.
+  row: Sunset = 1725D{small:\n1325Z} | EENT = 1818D{small:\n1418Z}
+  row: BMNT = 0548D{small:\n0148Z} | Sunrise = 0641D{small:\n0241Z}
+  row: Moonrise = 1214D{small: @111°} | Moonset = 2316D{small: @251°}
+  row: Illum = 44% ↑{small:\nWaxing Crescent} | Moon max = 43°{small:\n@ 1818D}
+  row: Moonlight = 10.4 mlux{small:\npeak @ 1818D} | Window = 1818D–0548D{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1818D–2128D  MEDIUM shadows, pointing NE.
+  • 2128D–2238D  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2238D–0548D  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1818D–2213D. The rest of the window is LLL.
+  • Moon below 30° for 24% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times D
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 44%↑ | R 1214 / S 2316 | 34% | moon "Moon 44% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 54%↑ | R 1247 / S 0011 | 45% | moon "Moon 54% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 63%↑ | R 1317 / S 0107 | 54% | moon "Moon 63% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 73%↑ | R 1347 / S 0203 | 63% | moon "Moon 73% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 82%↑ | R 1417 / S 0302 | 72% | moon "Moon 82% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 89%↑ | R 1449 / S 0405 | 82% | moon "Moon 89% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 95%↑ | R 1526 / S 0512 | 93% | moon "Moon 95% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC, no time zone map, device nearby
+location: My Pos | 38.88950, -77.03530
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 35% of EENT–BMNT (1754R–0552R) is HLL · USAF · NVG ops
+banner moon: "Moon 47% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time here (device clock). Zulu underneath.
+  row: Sunset = 1654R{small:\n2154Z} | EENT = 1754R{small:\n2254Z}
+  row: BMNT = 0552R{small:\n1052Z} | Sunrise = 0653R{small:\n1153Z}
+  row: Moonrise = 1237R{small: @112°} | Moonset = 2309R{small: @251°}
+  row: Illum = 47% ↑{small:\nFirst Quarter} | Moon max = 35°{small:\n@ 1754R}
+  row: Moonlight = 9.5 mlux{small:\npeak @ 1759R} | Window = 1754R–0552R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1754R–2059R  MEDIUM shadows, pointing NE.
+  • 2059R–2229R  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2229R–0552R  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1754R–2159R, 0549R–0552R (twilight). The rest of the window is LLL.
+  • Moon below 30° for 29% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Longyearbyen midsummer (no nautical darkness)
+location: Map point | 78.22320, 15.62670
+date: Night of Mon 21 JUN 27 (tonight)
+banner: bg=#FF616161 text=#FFFFFFFF
+  title: NO RATING
+  sub: No nautical darkness tonight (sun never 12° below the horizon) · USAF · NVG ops
+banner moon: "Moon 92% illuminated, waning" southern=false
+times zone: Times in B = UTC+2 (CEST, daylight saving), local time at this point. Zulu underneath.
+  row: Sunset = ---- | EENT = ----
+  row: BMNT = ---- | Sunrise = ----
+  row: Moonrise = down all night | Moonset = --
+  row: Illum = 92% ↓{small:\nWaning Gibbous} | Moon max = --
+  row: Moonlight = none | Window = none
+timeline: see timeline.txt
+shadows: hidden
+notes:
+  • The sun never gets 12° below the horizon tonight: no EENT/BMNT.
+plan header: 7-NIGHT PLAN · times B
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 21 JUN | N/A bg=#FF616161 text=#FFFFFFFF | 92%↓ | down all night | -- | moon "Moon 92% illuminated, waning" southern=false | row bg=#33FFFFFF
+  plan: Tue 22 JUN | N/A bg=#FF616161 text=#FFFFFFFF | 87%↓ | down all night | -- | moon "Moon 87% illuminated, waning" southern=false
+  plan: Wed 23 JUN | N/A bg=#FF616161 text=#FFFFFFFF | 80%↓ | R 0333 / S 0637 | -- | moon "Moon 80% illuminated, waning" southern=false
+  plan: Thu 24 JUN | N/A bg=#FF616161 text=#FFFFFFFF | 71%↓ | R 0133 / S 1007 | -- | moon "Moon 71% illuminated, waning" southern=false
+  plan: Fri 25 JUN | N/A bg=#FF616161 text=#FFFFFFFF | 62%↓ | R 0023 / S 1251 | -- | moon "Moon 62% illuminated, waning" southern=false
+  plan: Sat 26 JUN | N/A bg=#FF616161 text=#FFFFFFFF | 53%↓ | R 2317 / S -- | -- | moon "Moon 53% illuminated, waning" southern=false
+  plan: Sun 27 JUN | N/A bg=#FF616161 text=#FFFFFFFF | 42%↓ | R 2149 / S 1554 | -- | moon "Moon 42% illuminated, waning" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Longyearbyen midsummer, custom window
+location: Map point | 78.22320, 15.62670
+date: Night of Mon 21 JUN 27 (tonight)
+banner: bg=#FF2E7D32 text=#FFFFFFFF
+  title: GREEN · HLL
+  sub: 100% of Custom (2200B–0400B) is HLL · USAF · NVG ops
+banner moon: "Moon 92% illuminated, waning" southern=false
+times zone: Times in B = UTC+2 (CEST, daylight saving), local time at this point. Zulu underneath.
+  row: Sunset = ---- | EENT = ----
+  row: BMNT = ---- | Sunrise = ----
+  row: Moonrise = down all night | Moonset = --
+  row: Illum = 92% ↓{small:\nWaning Gibbous} | Moon max = down{small:\nall window}
+  row: Moonlight = <0.1 mlux{small:\npeak @ 0335B} | Window = 2200B–0400B{small:\nCustom}
+timeline: see timeline.txt
+shadows: SHADOWS: NONE: no moonlight to cast shadows color=#FFBDBDBD
+  • 2200B–0400B  No moon shadows (moon down or too dim).
+notes:
+  • The sun never gets 12° below the horizon tonight: no EENT/BMNT.
+plan header: 7-NIGHT PLAN · times B
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 21 JUN | HLL bg=#FF2E7D32 text=#FFFFFFFF | 92%↓ | down all night | 100% | moon "Moon 92% illuminated, waning" southern=false | row bg=#33FFFFFF
+  plan: Tue 22 JUN | HLL bg=#FF2E7D32 text=#FFFFFFFF | 87%↓ | down all night | 100% | moon "Moon 87% illuminated, waning" southern=false
+  plan: Wed 23 JUN | HLL bg=#FF2E7D32 text=#FFFFFFFF | 80%↓ | R 0333 / S 0637 | 100% | moon "Moon 80% illuminated, waning" southern=false
+  plan: Thu 24 JUN | HLL bg=#FF2E7D32 text=#FFFFFFFF | 71%↓ | R 0133 / S 1007 | 100% | moon "Moon 71% illuminated, waning" southern=false
+  plan: Fri 25 JUN | HLL bg=#FF2E7D32 text=#FFFFFFFF | 62%↓ | R 0023 / S 1251 | 100% | moon "Moon 62% illuminated, waning" southern=false
+  plan: Sat 26 JUN | HLL bg=#FF2E7D32 text=#FFFFFFFF | 53%↓ | R 2317 / S -- | 100% | moon "Moon 53% illuminated, waning" southern=false
+  plan: Sun 27 JUN | HLL bg=#FF2E7D32 text=#FFFFFFFF | 42%↓ | R 2149 / S 1554 | 100% | moon "Moon 42% illuminated, waning" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Longyearbyen polar night
+location: Map point | 78.22320, 15.62670
+date: Night of Mon 21 DEC 26 (tonight)
+banner: bg=#FF2E7D32 text=#FFFFFFFF
+  title: GREEN · HLL
+  sub: 100% of EENT–BMNT (1253A–1059A) is HLL · USAF · NVG ops
+banner moon: "Moon 93% illuminated, waxing" southern=false
+times zone: Times in A = UTC+1 (CET), local time at this point. Zulu underneath.
+  row: Sunset = ---- | EENT = 1253A{small:\n1153Z}
+  row: BMNT = 1059A{small:\n0959Z} | Sunrise = ----
+  row: Moonrise = up all night | Moonset = --
+  row: Illum = 93% ↑{small:\nWaxing Gibbous} | Moon max = 36°{small:\n@ 2148A}
+  row: Moonlight = 64.8 mlux{small:\npeak @ 2223A} | Window = 1253A–1059A{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: MODERATE: some long shadows color=#FFFFF176
+  • 1253A–1433A  LONG shadows, pointing SW.
+  • 1433A–0528A  MEDIUM shadows, pointing N.
+  • 0528A–1059A  LONG shadows, pointing SE. Moon low in the NW: NVG glare looking NW.
+notes:
+  • Moon below 30° for 64% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times A
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 21 DEC | HLL bg=#FF2E7D32 text=#FFFFFFFF | 93%↑ | up all night | 100% | moon "Moon 93% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 22 DEC | HLL bg=#FF2E7D32 text=#FFFFFFFF | 98%↑ | up all night | 100% | moon "Moon 98% illuminated, waxing" southern=false
+  plan: Wed 23 DEC | HLL bg=#FF2E7D32 text=#FFFFFFFF | 100%↑ | up all night | 100% | moon "Moon 100% illuminated, waxing" southern=false
+  plan: Thu 24 DEC | HLL bg=#FF2E7D32 text=#FFFFFFFF | 99%↓ | up all night | 100% | moon "Moon 99% illuminated, waning" southern=false
+  plan: Fri 25 DEC | HLL bg=#FF2E7D32 text=#FFFFFFFF | 95%↓ | up all night | 100% | moon "Moon 95% illuminated, waning" southern=false
+  plan: Sat 26 DEC | HLL bg=#FF2E7D32 text=#FFFFFFFF | 88%↓ | up all night | 100% | moon "Moon 88% illuminated, waning" southern=false
+  plan: Sun 27 DEC | MIX bg=#FFF9A825 text=#FF000000 | 79%↓ | up all night | 75% | moon "Moon 79% illuminated, waning" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Sydney, Army standard, concealment
+location: Map point | -33.86880, 151.20930
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 26% of EENT–BMNT (2038L–0442L) is HLL · Army · Concealment
+banner moon: "Moon 41% illuminated, waxing" southern=true
+times zone: Times in L = UTC+11 (AEDT, daylight saving), local time at this point. Zulu underneath.
+  row: Sunset = 1937L{small:\n0837Z} | EENT = 2038L{small:\n0938Z}
+  row: BMNT = 0442L{small:\n1742Z} | Sunrise = 0543L{small:\n1843Z}
+  row: Moonrise = 1158L{small: @109°} | Moonset = 0109L{small: @249°}
+  row: Illum = 41% ↑{small:\nWaxing Crescent} | Moon max = 54°{small:\n@ 2038L}
+  row: Moonlight = 11.7 mlux{small:\npeak @ 2038L} | Window = 2038L–0442L{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 2038L–2123L  SHORT shadows (moon high).
+  • 2123L–2328L  MEDIUM shadows, pointing E.
+  • 2328L–0028L  LONG shadows, pointing E. Moon low in the W: NVG glare looking W.
+  • 0028L–0442L  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 2038L–2238L, 0438L–0442L (twilight). The rest of the window is LLL.
+  • Moon below 30° for 31% of the window: long shadows; NVGs degain looking toward the moon.
+  • Rated by moon illumination and elevation (≥23%, ≥30°); the lux curve is shown for reference.
+plan header: 7-NIGHT PLAN · times L
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 41%↑ | R 1158 / S 0109 | 26% | moon "Moon 41% illuminated, waxing" southern=true | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 51%↑ | R 1256 / S 0137 | 32% | moon "Moon 51% illuminated, waxing" southern=true
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 61%↑ | R -- / S 0204 | 36% | moon "Moon 61% illuminated, waxing" southern=true
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 70%↑ | R 1356 / S 0230 | 43% | moon "Moon 70% illuminated, waxing" southern=true
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 79%↑ | R 1456 / S 0257 | 47% | moon "Moon 79% illuminated, waxing" southern=true
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 88%↑ | R 1600 / S 0326 | 49% | moon "Moon 88% illuminated, waxing" southern=true
+  plan: Sun 22 NOV | MIX bg=#FFF9A825 text=#FF000000 | 94%↑ | R 1708 / S 0400 | 54% | moon "Moon 94% illuminated, waxing" southern=true
+standard: Army aviation rule of thumb: at least 23% moon illumination and the moon at least 30° above the horizon. Verify against your unit SOP.
+
+== Sydney, custom moon rule
+location: Map point | -33.86880, 151.20930
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 22% of EENT–BMNT (2038L–0442L) is HLL · Custom · NVG ops
+banner moon: "Moon 41% illuminated, waxing" southern=true
+times zone: Times in L = UTC+11 (AEDT, daylight saving), local time at this point. Zulu underneath.
+  row: Sunset = 1937L{small:\n0837Z} | EENT = 2038L{small:\n0938Z}
+  row: BMNT = 0442L{small:\n1742Z} | Sunrise = 0543L{small:\n1843Z}
+  row: Moonrise = 1158L{small: @109°} | Moonset = 0109L{small: @249°}
+  row: Illum = 41% ↑{small:\nWaxing Crescent} | Moon max = 54°{small:\n@ 2038L}
+  row: Moonlight = 11.7 mlux{small:\npeak @ 2038L} | Window = 2038L–0442L{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 2038L–2123L  SHORT shadows (moon high).
+  • 2123L–2328L  MEDIUM shadows, pointing E.
+  • 2328L–0028L  LONG shadows, pointing E. Moon low in the W: NVG glare looking W.
+  • 0028L–0442L  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 2038L–2043L (twilight), 2128L–2303L, 0438L–0442L (twilight). The rest of the window is LLL.
+  • Moon below 25° for 26% of the window: long shadows; NVGs degain looking toward the moon.
+  • Rated by moon illumination and elevation (≥40%, ≥25°); the lux curve is shown for reference.
+plan header: 7-NIGHT PLAN · times L
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 41%↑ | R 1158 / S 0109 | 22% | moon "Moon 41% illuminated, waxing" southern=true | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 51%↑ | R 1256 / S 0137 | 37% | moon "Moon 51% illuminated, waxing" southern=true
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 61%↑ | R -- / S 0204 | 42% | moon "Moon 61% illuminated, waxing" southern=true
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 70%↑ | R 1356 / S 0230 | 48% | moon "Moon 70% illuminated, waxing" southern=true
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 79%↑ | R 1456 / S 0257 | 52% | moon "Moon 79% illuminated, waxing" southern=true
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 88%↑ | R 1600 / S 0326 | 56% | moon "Moon 88% illuminated, waxing" southern=true
+  plan: Sun 22 NOV | MIX bg=#FFF9A825 text=#FF000000 | 94%↑ | R 1708 / S 0400 | 61% | moon "Moon 94% illuminated, waxing" southern=true
+standard: Custom: HLL when the moon is at least 40% illuminated and at least 25° up.
+
+== DC spring-forward night, custom 2200-0400
+location: Map point | 38.88950, -77.03530
+date: Night of Sat 13 MAR 27
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 13% of Custom (2200R–0500Q) is HLL · USAF · NVG ops
+banner moon: "Moon 34% illuminated, waxing" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point. Zulu underneath.
+  row: Sunset = 1813R{small:\n2313Z} | EENT = 1911R{small:\n0011Z}
+  row: BMNT = 0624Q{small:\n1024Z} | Sunrise = 0721Q{small:\n1121Z}
+  row: Moonrise = 1035Q{small: @055°} | Moonset = 0019R{small: @304°}
+  row: Illum = 34% ↑{small:\nWaxing Crescent} | Moon max = 23°{small:\n@ 2200R}
+  row: Moonlight = 3.7 mlux{small:\npeak @ 2200R} | Window = 2200R–0500Q{small:\nCustom}
+timeline: see timeline.txt
+shadows: SHADOWS: MODERATE: some long shadows color=#FFFFF176
+  • 2200R–2220R  MEDIUM shadows, pointing E.
+  • 2220R–2320R  LONG shadows, pointing E. Moon low in the W: NVG glare looking W.
+  • 2320R–0500Q  No moon shadows (moon down or too dim).
+notes:
+  • Clocks go forward 1 h at 0200R (0700Z), to 0300Q. Times after that are in Q (UTC−4).
+  • HLL: 2200R–2245R. The rest of the window is LLL.
+  • Moon below 30° for 38% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Wed 10 MAR | LLL bg=#FFC62828 text=#FFFFFFFF | 9%↑ | R 0739 / S 2050 | 0% | moon "Moon 9% illuminated, waxing" southern=false
+  plan: Thu 11 MAR | LLL bg=#FFC62828 text=#FFFFFFFF | 16%↑ | R 0810 / S 2159 | 0% | moon "Moon 16% illuminated, waxing" southern=false
+  plan: Fri 12 MAR | LLL bg=#FFC62828 text=#FFFFFFFF | 24%↑ | R 0848 / S 2309 | 0% | moon "Moon 24% illuminated, waxing" southern=false
+  plan: Sat 13 MAR | MIX bg=#FFF9A825 text=#FF000000 | 34%↑ | R 1035 / S 0019 | 13% | moon "Moon 34% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Sun 14 MAR | MIX bg=#FFF9A825 text=#FF000000 | 45%↑ | R 1132 / S 0227 | 54% | moon "Moon 45% illuminated, waxing" southern=false
+  plan: Mon 15 MAR | MIX bg=#FFF9A825 text=#FF000000 | 56%↑ | R 1239 / S 0327 | 76% | moon "Moon 56% illuminated, waxing" southern=false
+  plan: Tue 16 MAR | HLL bg=#FF2E7D32 text=#FFFFFFFF | 67%↑ | R -- / S 0418 | 94% | moon "Moon 67% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC fall-back night, sunset-sunrise
+location: Map point | 38.88950, -77.03530
+date: Night of Sat 31 OCT 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 63% of Sunset–Sunrise (1809Q–0635R) is HLL · USAF · NVG ops
+banner moon: "Moon 57% illuminated, waning" southern=false
+times zone: Times in Q = UTC−4 (EDT, daylight saving), local time at this point. Zulu underneath.
+  row: Sunset = 1809Q{small:\n2209Z} | EENT = 1908Q{small:\n2308Z}
+  row: BMNT = 0536R{small:\n1036Z} | Sunrise = 0635R{small:\n1135Z}
+  row: Moonrise = 2317Q{small: @061°} | Moonset = 1336Q{small: @301°}
+  row: Illum = 57% ↓{small:\nWaning Gibbous} | Moon max = 72°{small:\n@ 0549R}
+  row: Moonlight = 30.0 mlux{small:\npeak @ 0534R} | Window = 1809Q–0635R{small:\nSunset–Sunrise}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1809Q–2349Q  No moon shadows (moon down or too dim).
+  • 2349Q–0119Q  LONG shadows, pointing W. Moon low in the E: NVG glare looking E.
+  • 0119Q–0234R  MEDIUM shadows, pointing W.
+  • 0234R–0635R  SHORT shadows (moon high).
+notes:
+  • Clocks go back 1 h at 0200Q (0600Z), to 0100R. Times after that are in R (UTC−5).
+  • HLL: 1809Q–1914Q (twilight), 0014Q–0635R. The rest of the window is LLL.
+  • Moon below 30° for 21% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times Q
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Sat 31 OCT | MIX bg=#FFF9A825 text=#FF000000 | 57%↓ | R 2317 / S 1336 | 63% | moon "Moon 57% illuminated, waning" southern=false | row bg=#33FFFFFF
+  plan: Sun 01 NOV | MIX bg=#FFF9A825 text=#FF000000 | 46%↓ | R 2331 / S 1315 | 52% | moon "Moon 46% illuminated, waning" southern=false
+  plan: Mon 02 NOV | MIX bg=#FFF9A825 text=#FF000000 | 35%↓ | R 0042 / S 1346 | 41% | moon "Moon 35% illuminated, waning" southern=false
+  plan: Tue 03 NOV | MIX bg=#FFF9A825 text=#FF000000 | 25%↓ | R 0150 / S 1413 | 27% | moon "Moon 25% illuminated, waning" southern=false
+  plan: Wed 04 NOV | MIX bg=#FFF9A825 text=#FF000000 | 17%↓ | R 0256 / S 1437 | 16% | moon "Moon 17% illuminated, waning" southern=false
+  plan: Thu 05 NOV | MIX bg=#FFF9A825 text=#FF000000 | 10%↓ | R 0401 / S 1501 | 16% | moon "Moon 10% illuminated, waning" southern=false
+  plan: Fri 06 NOV | MIX bg=#FFF9A825 text=#FF000000 | 5%↓ | R 0505 / S 1524 | 15% | moon "Moon 5% illuminated, waning" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== London, dark stratus, night sky, USN
+location: Map point | 51.50740, -0.12780
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFC62828 text=#FFFFFFFF
+  title: RED · LLL
+  sub: 0% of EENT–BMNT (1728Z–0604Z) is HLL · USN/USMC · NVG ops
+banner moon: "Moon 45% illuminated, waxing" southern=false
+times zone: Times in Z = UTC+0, local time at this point. Zulu underneath.
+  row: Sunset = 1610Z{small:\n1610Z} | EENT = 1728Z{small:\n1728Z}
+  row: BMNT = 0604Z{small:\n0604Z} | Sunrise = 0722Z{small:\n0722Z}
+  row: Moonrise = 1259Z{small: @119°} | Moonset = 2216Z{small: @244°}
+  row: Illum = 45% ↑{small:\nFirst Quarter} | Moon max = 21°{small:\n@ 1738Z}
+  row: Moonlight = 0.5 mlux{small:\npeak @ 1743Z} | Window = 1728Z–0604Z{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: NONE: no moonlight to cast shadows color=#FFBDBDBD
+  • 1728Z–0604Z  No moon shadows (moon down or too dim).
+notes: hidden
+plan header: 7-NIGHT PLAN · times Z
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | LLL bg=#FFC62828 text=#FFFFFFFF | 45%↑ | R 1259 / S 2216 | 0% | moon "Moon 45% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | LLL bg=#FFC62828 text=#FFFFFFFF | 55%↑ | R 1314 / S 2329 | 0% | moon "Moon 55% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | LLL bg=#FFC62828 text=#FFFFFFFF | 65%↑ | R 1326 / S 0043 | 0% | moon "Moon 65% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 74%↑ | R 1338 / S 0159 | 40% | moon "Moon 74% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 83%↑ | R 1350 / S 0319 | 58% | moon "Moon 83% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 90%↑ | R 1404 / S 0443 | 73% | moon "Moon 90% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | MIX bg=#FFF9A825 text=#FF000000 | 96%↑ | R 1421 / S 0612 | 86% | moon "Moon 96% illuminated, waxing" southern=false
+standard: Navy/USMC (MCO 3500.14): HLL is 0.0022 lux or above; LLL is below 0.0022 lux. Planning tools do not account for low moon angle, terrain or shadows. Sky: Dark stratus. Includes 0.5 mlux starlight/airglow.
+
+== Kathmandu, custom lux 0.5 mlux, tolerance 0
+location: Map point | 27.71720, 85.32400
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 41% of EENT–BMNT (1804E*–0533E*) is HLL · Custom · NVG ops
+banner moon: "Moon 43% illuminated, waxing" southern=false
+times zone: Times in E* = UTC+5:45 (NPT), local time at this point. Zulu underneath.
+  row: Sunset = 1711E*{small:\n1126Z} | EENT = 1804E*{small:\n1219Z}
+  row: BMNT = 0533E*{small:\n2348Z} | Sunrise = 0626E*{small:\n0041Z}
+  row: Moonrise = 1157E*{small: @112°} | Moonset = 2257E*{small: @251°}
+  row: Illum = 43% ↑{small:\nWaxing Crescent} | Moon max = 43°{small:\n@ 1804E*}
+  row: Moonlight = 9.9 mlux{small:\npeak @ 1804E*} | Window = 1804E*–0533E*{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1804E*–2109E*  MEDIUM shadows, pointing NE.
+  • 2109E*–2219E*  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2219E*–0533E*  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1804E*–2234E*, 0524E*–0533E* (twilight). The rest of the window is LLL.
+  • Moon below 30° for 24% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times E*
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 43%↑ | R 1157 / S 2257 | 41% | moon "Moon 43% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 53%↑ | R 1229 / S 2353 | 49% | moon "Moon 53% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 63%↑ | R 1300 / S 0048 | 58% | moon "Moon 63% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 72%↑ | R 1330 / S 0144 | 67% | moon "Moon 72% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 81%↑ | R 1400 / S 0243 | 76% | moon "Moon 81% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 89%↑ | R 1432 / S 0345 | 85% | moon "Moon 89% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | MIX bg=#FFF9A825 text=#FF000000 | 95%↑ | R 1509 / S 0451 | 95% | moon "Moon 95% illuminated, waxing" southern=false
+standard: Custom: HLL at or above 0.50 millilux.
+
+== St. John's, thin clouds, 3-night plan
+location: Map point | 47.56150, -52.71260
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 20% of EENT–BMNT (1735P*–0558P*) is HLL · USAF · NVG ops
+banner moon: "Moon 47% illuminated, waxing" southern=false
+times zone: Times in P* = UTC−3:30 (NST), local time at this point. Zulu underneath.
+  row: Sunset = 1623P*{small:\n1953Z} | EENT = 1735P*{small:\n2105Z}
+  row: BMNT = 0558P*{small:\n0928Z} | Sunrise = 0709P*{small:\n1039Z}
+  row: Moonrise = 1249P*{small: @116°} | Moonset = 2238P*{small: @247°}
+  row: Illum = 47% ↑{small:\nFirst Quarter} | Moon max = 25°{small:\n@ 1745P*}
+  row: Moonlight = 3.2 mlux{small:\npeak @ 1750P*} | Window = 1735P*–0558P*{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1735P*–1950P*  MEDIUM shadows, pointing N.
+  • 1950P*–2115P*  LONG shadows, pointing NE. Moon low in the SW: NVG glare looking SW.
+  • 2115P*–0558P*  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1735P*–2005P*. The rest of the window is LLL.
+  • Moon below 30° for 40% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 3-NIGHT PLAN · times P*
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1249 / S 2238 | 20% | moon "Moon 47% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 56%↑ | R 1308 / S 2347 | 37% | moon "Moon 56% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 66%↑ | R 1324 / S 0057 | 49% | moon "Moon 66% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher. Sky: Thin clouds.
+
+== Phoenix midsummer
+location: Map point | 33.44840, -112.07400
+date: Night of Mon 21 JUN 27 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 80% of EENT–BMNT (2046T–0415T) is HLL · USAF · NVG ops
+banner moon: "Moon 91% illuminated, waning" southern=false
+times zone: Times in T = UTC−7 (MST), local time at this point. Zulu underneath.
+  row: Sunset = 1941T{small:\n0241Z} | EENT = 2046T{small:\n0346Z}
+  row: BMNT = 0415T{small:\n1115Z} | Sunrise = 0519T{small:\n1219Z}
+  row: Moonrise = 2154T{small: @114°} | Moonset = 0829T{small: @249°}
+  row: Illum = 91% ↓{small:\nWaning Gibbous} | Moon max = 37°{small:\n@ 0311T}
+  row: Moonlight = 46.9 mlux{small:\npeak @ 0306T} | Window = 2046T–0415T{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: MODERATE: some long shadows color=#FFFFF176
+  • 2046T–2206T  No moon shadows (moon down or too dim).
+  • 2206T–2356T  LONG shadows, pointing NW. Moon low in the SE: NVG glare looking SE.
+  • 2356T–0415T  MEDIUM shadows, pointing N.
+notes:
+  • HLL: 2046T–2051T (twilight), 2221T–0415T. The rest of the window is LLL.
+  • Moon below 30° for 42% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times T
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 21 JUN | MIX bg=#FFF9A825 text=#FF000000 | 91%↓ | R 2154 / S 0829 | 80% | moon "Moon 91% illuminated, waning" southern=false | row bg=#33FFFFFF
+  plan: Tue 22 JUN | MIX bg=#FFF9A825 text=#FF000000 | 84%↓ | R 2224 / S 0926 | 72% | moon "Moon 84% illuminated, waning" southern=false
+  plan: Wed 23 JUN | MIX bg=#FFF9A825 text=#FF000000 | 77%↓ | R 2251 / S 1022 | 66% | moon "Moon 77% illuminated, waning" southern=false
+  plan: Thu 24 JUN | MIX bg=#FFF9A825 text=#FF000000 | 68%↓ | R 2317 / S 1117 | 59% | moon "Moon 68% illuminated, waning" southern=false
+  plan: Fri 25 JUN | MIX bg=#FFF9A825 text=#FF000000 | 59%↓ | R 2342 / S -- | 51% | moon "Moon 59% illuminated, waning" southern=false
+  plan: Sat 26 JUN | MIX bg=#FFF9A825 text=#FF000000 | 49%↓ | R 0008 / S 1214 | 43% | moon "Moon 49% illuminated, waning" southern=false
+  plan: Sun 27 JUN | MIX bg=#FFF9A825 text=#FF000000 | 39%↓ | R 0036 / S 1312 | 34% | moon "Moon 39% illuminated, waning" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Open Pacific (no civil zone)
+location: Map point | 10.00000, -150.00000
+date: Night of Mon 16 NOV 26 (tonight)
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 44% of EENT–BMNT (1822W–0508W) is HLL · USAF · NVG ops
+banner moon: "Moon 49% illuminated, waxing" southern=false
+times zone: Times in W = UTC−10, military time zone at this longitude. Zulu underneath.
+  row: Sunset = 1735W{small:\n0335Z} | EENT = 1822W{small:\n0422Z}
+  row: BMNT = 0508W{small:\n1508Z} | Sunrise = 0555W{small:\n1555Z}
+  row: Moonrise = -- | Moonset = 2350W{small: @256°}
+  row: Illum = 49% ↑{small:\nFirst Quarter} | Moon max = 64°{small:\n@ 1822W}
+  row: Moonlight = 18.4 mlux{small:\npeak @ 1822W} | Window = 1822W–0508W{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1822W–2027W  SHORT shadows (moon high).
+  • 2027W–2222W  MEDIUM shadows, pointing NE.
+  • 2222W–2322W  LONG shadows, pointing E. Moon low in the W: NVG glare looking W.
+  • 2322W–0508W  No moon shadows (moon down or too dim).
+notes:
+  • HLL: 1822W–2302W, 0507W–0508W (twilight). The rest of the window is LLL.
+  • Moon below 30° for 20% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times W
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 49%↑ | R -- / S 2350 | 44% | moon "Moon 49% illuminated, waxing" southern=false | row bg=#33FFFFFF
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 59%↑ | R 1230 / S 0037 | 53% | moon "Moon 59% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 69%↑ | R 1308 / S 0124 | 62% | moon "Moon 69% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 78%↑ | R 1347 / S 0212 | 70% | moon "Moon 78% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 86%↑ | R 1428 / S 0304 | 78% | moon "Moon 86% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 93%↑ | R 1512 / S 0359 | 88% | moon "Moon 93% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 98%↑ | R 1600 / S 0459 | 98% | moon "Moon 98% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== Ushuaia midsummer
+location: Map point | -54.80190, -68.30300
+date: Night of Mon 21 DEC 26 (tonight)
+banner: bg=#FF616161 text=#FFFFFFFF
+  title: NO RATING
+  sub: No nautical darkness tonight (sun never 12° below the horizon) · USAF · NVG ops
+banner moon: "Moon 95% illuminated, waxing" southern=true
+times zone: Times in P = UTC−3 (ART), local time at this point. Zulu underneath.
+  row: Sunset = 2211P{small:\n0111Z} | EENT = ----
+  row: BMNT = ---- | Sunrise = 0452P{small:\n0752Z}
+  row: Moonrise = 2008P{small: @042°} | Moonset = 0240P{small: @320°}
+  row: Illum = 95% ↑{small:\nWaxing Gibbous} | Moon max = --
+  row: Moonlight = none | Window = none
+timeline: see timeline.txt
+shadows: hidden
+notes:
+  • The sun never gets 12° below the horizon tonight: no EENT/BMNT.
+plan header: 7-NIGHT PLAN · times P
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 21 DEC | N/A bg=#FF616161 text=#FFFFFFFF | 95%↑ | R 2008 / S 0240 | -- | moon "Moon 95% illuminated, waxing" southern=true | row bg=#33FFFFFF
+  plan: Tue 22 DEC | N/A bg=#FF616161 text=#FFFFFFFF | 99%↑ | R 2137 / S 0329 | -- | moon "Moon 99% illuminated, waxing" southern=true
+  plan: Wed 23 DEC | N/A bg=#FF616161 text=#FFFFFFFF | 100%↓ | R 2244 / S 0443 | -- | moon "Moon 100% illuminated, waning" southern=true
+  plan: Thu 24 DEC | N/A bg=#FF616161 text=#FFFFFFFF | 98%↓ | R 2326 / S 0618 | -- | moon "Moon 98% illuminated, waning" southern=true
+  plan: Fri 25 DEC | N/A bg=#FF616161 text=#FFFFFFFF | 93%↓ | R 2352 / S 0759 | -- | moon "Moon 93% illuminated, waning" southern=true
+  plan: Sat 26 DEC | N/A bg=#FF616161 text=#FFFFFFFF | 86%↓ | R 0009 / S 0936 | -- | moon "Moon 86% illuminated, waning" southern=true
+  plan: Sun 27 DEC | N/A bg=#FF616161 text=#FFFFFFFF | 77%↓ | R 0021 / S 1108 | -- | moon "Moon 77% illuminated, waning" southern=true
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC, date picked outside the plan
+location: Map point | 38.88950, -77.03530
+date: Night of Sat 26 DEC 26
+banner: bg=#FFF9A825 text=#FF000000
+  title: AMBER · MIXED
+  sub: 79% of EENT–BMNT (1756R–0622R) is HLL · USAF · NVG ops
+banner moon: "Moon 86% illuminated, waning" southern=false
+times zone: Times in R = UTC−5 (EST), local time at this point. Zulu underneath.
+  row: Sunset = 1652R{small:\n2152Z} | EENT = 1756R{small:\n2256Z}
+  row: BMNT = 0622R{small:\n1122Z} | Sunrise = 0726R{small:\n1226Z}
+  row: Moonrise = 2013R{small: @069°} | Moonset = 1016R{small: @286°}
+  row: Illum = 86% ↓{small:\nWaning Gibbous} | Moon max = 65°{small:\n@ 0321R}
+  row: Moonlight = 78.3 mlux{small:\npeak @ 0306R} | Window = 1756R–0622R{small:\nEENT–BMNT}
+timeline: see timeline.txt
+shadows: SHADOWS: LIGHT: mostly short shadows color=#FFAED581
+  • 1756R–2026R  No moon shadows (moon down or too dim).
+  • 2026R–2211R  LONG shadows, pointing W. Moon low in the E: NVG glare looking E.
+  • 2211R–0026R  MEDIUM shadows, pointing W.
+  • 0026R–0622R  SHORT shadows (moon high).
+notes:
+  • HLL: 1756R–1801R (twilight), 2041R–0622R. The rest of the window is LLL.
+  • Moon below 30° for 22% of the window: long shadows; NVGs degain looking toward the moon.
+plan header: 7-NIGHT PLAN · times R
+  plan: Night | Light bg=#00000000 text=#FFCCCCCC | Illum | Rise / Set | HLL
+  plan: Mon 16 NOV | MIX bg=#FFF9A825 text=#FF000000 | 47%↑ | R 1237 / S 2309 | 35% | moon "Moon 47% illuminated, waxing" southern=false
+  plan: Tue 17 NOV | MIX bg=#FFF9A825 text=#FF000000 | 57%↑ | R 1302 / S 0011 | 45% | moon "Moon 57% illuminated, waxing" southern=false
+  plan: Wed 18 NOV | MIX bg=#FFF9A825 text=#FF000000 | 67%↑ | R 1325 / S 0114 | 56% | moon "Moon 67% illuminated, waxing" southern=false
+  plan: Thu 19 NOV | MIX bg=#FFF9A825 text=#FF000000 | 76%↑ | R 1348 / S 0218 | 66% | moon "Moon 76% illuminated, waxing" southern=false
+  plan: Fri 20 NOV | MIX bg=#FFF9A825 text=#FF000000 | 85%↑ | R 1412 / S 0326 | 76% | moon "Moon 85% illuminated, waxing" southern=false
+  plan: Sat 21 NOV | MIX bg=#FFF9A825 text=#FF000000 | 92%↑ | R 1438 / S 0438 | 87% | moon "Moon 92% illuminated, waxing" southern=false
+  plan: Sun 22 NOV | HLL bg=#FF2E7D32 text=#FFFFFFFF | 97%↑ | R 1509 / S 0554 | 98% | moon "Moon 97% illuminated, waxing" southern=false
+standard: AFI 11-214: high illumination is at least 2.2 millilux, roughly a 20% moon disk at 30° or higher.
+
+== DC, computation failed
+location: Map point | 38.88950, -77.03530
+date: Night of Mon 16 NOV 26
+banner: bg=#FF616161 text=#FFFFFFFF
+  title: NO DATA
+  sub: Could not compute light data for this location.
+(rest of the pane unchanged)
+
