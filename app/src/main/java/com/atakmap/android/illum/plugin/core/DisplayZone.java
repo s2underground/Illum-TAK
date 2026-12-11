@@ -32,11 +32,7 @@ public abstract class DisplayZone {
         }
     };
 
-    /** The device's own zone, daylight saving aware. */
-    public static DisplayZone device() {
-        return new Device(TimeZone.getDefault());
-    }
-
+    /** A device's own zone (the host passes it in), daylight saving aware. */
     public static DisplayZone of(TimeZone tz) {
         return new Device(tz);
     }
